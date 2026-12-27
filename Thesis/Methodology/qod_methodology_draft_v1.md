@@ -10,7 +10,7 @@ This is a descriptive action research study in my own classroom. It covers the o
 
 The study took place in two Grade 3 English classes of 18 students each at a private elementary school in Seoul, South Korea. I described the students’ English using the WIDA framework, which describes the language development of multilingual learners. Overall, the classes were at about Level 4 (Expanding): students could understand abstract ideas and elaborate on them. Their writing was at about Level 3 (Developing), because the structured five-paragraph essay was new to them this year. [State whether these levels come from a WIDA test or from my own judgment.]
 
-Nine focal students took part. Eight were chosen to show a range of performance, four from each class. I later added a ninth student, who joined one of the classes with no earlier experience of QOD but began tasks and wrote readily on her own. [State when she joined and how many times she practiced the routine before she was first recorded.]
+Nine focal students took part. Eight were chosen to show a range of performance, four from each class. I also added a ninth student, who joined one of the classes with no earlier experience of QOD and did not practice the routine before I began recording. I included her as a point of contrast, because she began tasks and wrote readily on her own. She is only one student, so her records cannot show what practice does or does not change. [Add her student code and when she joined.]
 
 ## How participants were selected
 
@@ -22,7 +22,7 @@ From each class I selected one student from the higher range, two from the middl
 
 ## Ethical considerations
 
-I explained the study to both classes in English with a Korean translation. I told them that a few students would be observed and that anyone could be chosen, but I did not say who. Students who did not want to take part raised their hands, and I did not select them. [State whether parents and the school were informed, who approved this procedure, and when.]
+I explained the study to both classes with a Korean (Hangul) translation and visual aids on PowerPoint slides. I told them that a few students would be observed and that anyone could be chosen, but I did not say who. Students who did not want to take part raised their hands, and I did not select them. [State whether parents and the school were informed, who approved this procedure, and when.]
 
 This procedure has a limit. I am the students’ teacher, and raising a hand in front of classmates may have been difficult for some of them. Taking part or not taking part did not affect grades or classroom opportunities. [Confirm.] Students appear in the records and in this thesis only by code, such as S01.
 
@@ -42,9 +42,9 @@ A familiar routine can still be demanding. Students may know that they must writ
 
 In this study, familiar means that students had met and practiced the routine on several occasions. It does not mean that they performed it correctly. Practice gives students more opportunities to learn the structure, but it does not guarantee that the steps become easier.
 
-Dignath and Veenman (2021, p. 494) argue that students first need to be taught strategies explicitly before they can be expected to use them more independently. For this reason, I taught the procedures and expectations of each part directly, and students practiced the routine four to five times before I began recording.
+Dignath and Veenman (2021, p. 494) argue that students first need to be taught strategies explicitly before they can be expected to use them more independently. For this reason, I taught the procedures and expectations of each part directly, and the eight students chosen first practiced the routine four to five times before I began recording. The ninth student did not, so the routine was new to her when recording began.
 
-The three parts were not introduced at the same time. Structured peer interaction was added after the first three or four lessons, when about 90% of the students in each class were completing the first two parts accurately within 10 to 15 minutes. I used that pace to decide when to add the third part, not as proof of familiarity. As a result, students may have had less practice with peer interaction than with the other two parts when recording began. [State how many times each class practiced peer interaction before Session 1.]
+The three parts were not introduced at the same time. Structured peer interaction was added after the first three or four lessons, when about 90% of the students in each class were completing the first two parts accurately within 10 to 15 minutes. I used that pace to decide when to add the third part, not as proof of familiarity. As a result, students may have had less practice with peer interaction than with the other two parts when recording began. [State how many times each class practiced the speaking order and rotation before Session 1.]
 
 ## The observation instrument
 
@@ -76,13 +76,13 @@ In this study, independent task management means carrying out a step without add
 
 I observed four sessions between [month] and [month]. I was both the teacher and the only observer, and I recorded during the lesson. The first three sessions also served as a pilot of the instrument, and all four are included in the analysis. [State whether every session used the same version of the sheet.] In each opportunity, I noted how the student began, what difficulty I could see, who helped, and what happened next. When I saw an incorrect action, I could give a brief reminder and record whether the student corrected it. I used factual notes for anything the codes could not describe, including the order of events when both the teacher and a classmate helped.
 
-One purpose of the observations was to examine the peer help that occurs naturally in the routine. Once students were familiar with QOD, I did not add any permission or instruction encouraging them to help each other. Doing so could have changed how often they asked for or gave help, and what kind of help I saw.
+One purpose of the observations was to examine the peer help that occurs naturally in the routine. The roles, speaking order, and rotation were part of the routine, but helping a classmate was not. I did not teach students to help each other, tell them that I was looking for it, or encourage it for the observations. Doing so could have changed how often they asked for or gave help, and what kind of help I saw.
 
 ## Data analysis
 
 The records were entered in Airtable, organized by student, session, and component. Four sessions, nine students, and three components gave 108 opportunities. A script counted the entries using fixed rules and produced a report. The report is not a second source of evidence. It is an organized summary of the same observation records, so it cannot be used to confirm them.
 
-I used descriptive counts, reported as “x of y.” For each component I counted initial performance, kinds of difficulty, teacher support, peer support, and responses after support. I did not calculate averages or rank students. I treated a kind of difficulty as a pattern only when the component had at least four recorded difficulties, that kind appeared in more than half of them, and it appeared in at least two sessions. These limits are working rules, not statistical tests. When I compared sessions, I also considered the opportunities I could not observe, and I described a change only when those missing observations could not explain it.
+I used descriptive counts, reported as “x of y.” For each component I counted initial performance, kinds of difficulty, teacher support, peer support, and responses after support. I did not calculate averages or rank students. I treated a kind of difficulty as a pattern only when the component had at least four recorded difficulties, that kind appeared in more than half of them, and it appeared in at least two sessions. These limits are working rules, not statistical tests. When I compared sessions, I also considered the opportunities I could not observe, and I described a change only when those missing observations could not explain it. Because the ninth student had not practiced the routine, I also recounted the main patterns with one student left out at a time, to check that no single student accounted for them.
 
 I read the factual notes separately, as qualitative material that adds detail to the counts. For example, suppose a student completes individual response without help but receives repeated reminders during synthesis. I may say that the two parts seemed to place different demands on that student. I would then ask what to try next, such as whether clearer directions or a picture of the steps would help. That question is a next step, not a finding.
 
@@ -99,5 +99,7 @@ There are limits to the observations themselves. One teacher recorded nine stude
 ## Sentences saved for other chapters
 
 **Literature review, section 2.2.** The QOD worksheet, sentence starters, and participation directions are the same for every student. They can support learning, but they are not adaptive scaffolding, because they do not change in response to what an individual student understands.
+
+**Results, after the main patterns.** I recounted the two main patterns nine times, leaving out a different student each time. Possible misunderstanding of the instruction still appeared in more than half of the difficulties in individual response, and difficulty following the sequence still appeared in more than half of the difficulties in structured peer interaction. No single student, including the ninth, accounted for either pattern.
 
 **Discussion, next steps.** Before the next round of QOD, I could set a decision rule in advance. For example, if most focal students need help with the procedure during peer interaction in two sessions, I would add a visual rotation map and then observe again.
