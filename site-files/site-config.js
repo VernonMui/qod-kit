@@ -30,8 +30,9 @@ window.SITE = {
     "1-Enter-Data-in-Airtable": ["qod_airtable_build_guide", "qod_report_design_spec"],
     "2-Export-Data-and-Run": ["QOD_S4_Airtable", "generate_qod_report", "QOD_Entry_Change_Log"],
     "Project-Knowledge": ["qod_working_reference_guide", "QOD_Project_Instructions", "Literature Review",
-                          "qod_report_questions_scenarios", "qod_paper_reporting_process"],
-    "Thesis": ["Results/", "Analysis/", "Discussion/"]
+                          "qod_report_questions_scenarios", "qod_paper_reporting_process",
+                          "qod_issue_guide"],
+    "Thesis": ["Introduction/", "Methodology/", "Results/", "Analysis/", "Discussion/"]
   },
 
   /* The recommended reading order inside each results package (from its Start Here page):
@@ -95,11 +96,14 @@ window.SITE = {
     "3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/3_Backend_and_Checks/QOD_Data_Sheet_v9.html",
     "Project-Knowledge/Literature Review.md",
     "Project-Knowledge/QOD_Project_Instructions_v3.md",
+    "Project-Knowledge/qod_issue_guide_v1.md",
     "Project-Knowledge/qod_paper_reporting_process_v3.md",
     "Project-Knowledge/qod_report_questions_scenarios_v5.md",
     "Project-Knowledge/qod_working_reference_guide_v13.md",
     "Thesis/Analysis/qod_analysis_chapter_draft_v3.md",
     "Thesis/Discussion/qod_discussion_draft_v5.md",
+    "Thesis/Introduction/qod_introduction_draft_v1.md",
+    "Thesis/Methodology/qod_methodology_draft_v1.md",
     "Thesis/Results/qod_results_chapter_draft_v6.md"
   ]
 };

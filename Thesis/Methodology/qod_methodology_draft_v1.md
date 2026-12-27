@@ -1,0 +1,103 @@
+# Methodology
+
+This chapter describes who took part, how the Question of the Day (QOD) routine works, how I recorded what I saw, and how I analyzed the records. Text in [brackets] is a fact only I can add.
+
+## Research design
+
+This is a descriptive action research study in my own classroom. It covers the observing and reflecting stages of action research. I recorded how Grade 3 students managed a familiar routine and what help they received, and I used the records to consider what might be adjusted next. I did not test whether QOD or any change to it improved learning.
+
+## Setting and participants
+
+The study took place in two Grade 3 English classes of 18 students each at a private elementary school in Seoul, South Korea. I described the students’ English using the WIDA framework, which describes the language development of multilingual learners. Overall, the classes were at about Level 4 (Expanding): students could understand abstract ideas and elaborate on them. Their writing was at about Level 3 (Developing), because the structured five-paragraph essay was new to them this year. [State whether these levels come from a WIDA test or from my own judgment.]
+
+Nine focal students took part. Eight were chosen to show a range of performance, four from each class. I later added a ninth student, who joined one of the classes with no earlier experience of QOD but began tasks and wrote readily on her own. [State when she joined and how many times she practiced the routine before she was first recorded.]
+
+## How participants were selected
+
+I chose the first eight students using an assessment already given at the start of the school year. Its original purpose was to plan seating, by pairing students who worked confidently with students who needed more support. It looked at five behaviors: searching for information, accuracy, time to completion, contribution to group work, and making choices (see Appendix B). Each was rated on a three-point scale from emergent to independent.
+
+The assessment was timed, and students worked without help. When a student handed in work, I marked the errors, and the student revised and resubmitted it until it was approved. This produced two measures: how long the student took to reach approval, and how many revisions were needed (see Appendix C). It did not directly measure independence, executive function, or peer interaction.
+
+From each class I selected one student from the higher range, two from the middle, and one from the lower range. This was purposeful selection. I wanted students who were likely to manage the routine differently, not a group that represents all Grade 3 students.
+
+## Ethical considerations
+
+I explained the study to both classes in English with a Korean translation. I told them that a few students would be observed and that anyone could be chosen, but I did not say who. Students who did not want to take part raised their hands, and I did not select them. [State whether parents and the school were informed, who approved this procedure, and when.]
+
+This procedure has a limit. I am the students’ teacher, and raising a hand in front of classmates may have been difficult for some of them. Taking part or not taking part did not affect grades or classroom opportunities. [Confirm.] Students appear in the records and in this thesis only by code, such as S01.
+
+## The QOD routine
+
+QOD began as my school’s name for a daily warm-up and semester formative assessment. Students practice the same question and its answers during the week, and about twice a month or less a 40-minute lesson is given to the full routine (see Appendix G). The theme, questions, and answers change with each worksheet (see Appendix F), but the structure stays the same.
+
+| Component | What students do | What they must manage | What they decide |
+| --- | --- | --- | --- |
+| Individual response | Choose a practiced response, copy it, and extend it with more detail | Understanding the prompt and using the word bank | Which response to use and what detail to add |
+| Synthesis | Combine their own response with another one in complete sentences | Keeping the relevant information and comparing responses | Which response to add |
+| Structured peer interaction | Share sentences with a partner, say whether they are the same or different, and ask and answer follow-up questions | Blue and purple roles, speaking order, listening, and clockwise rotation | How to respond within the set structure |
+
+A familiar routine can still be demanding. Students may know that they must write a response first, but the question is new. They may know that they must combine responses, but the information is different. They may know the speaking order, but they still have to listen, respond, and move while each partner says something new.
+
+## Familiarity with the routine
+
+In this study, familiar means that students had met and practiced the routine on several occasions. It does not mean that they performed it correctly. Practice gives students more opportunities to learn the structure, but it does not guarantee that the steps become easier.
+
+Dignath and Veenman (2021, p. 494) argue that students first need to be taught strategies explicitly before they can be expected to use them more independently. For this reason, I taught the procedures and expectations of each part directly, and students practiced the routine four to five times before I began recording.
+
+The three parts were not introduced at the same time. Structured peer interaction was added after the first three or four lessons, when about 90% of the students in each class were completing the first two parts accurately within 10 to 15 minutes. I used that pace to decide when to add the third part, not as proof of familiarity. As a result, students may have had less practice with peer interaction than with the other two parts when recording began. [State how many times each class practiced peer interaction before Session 1.]
+
+## The observation instrument
+
+I recorded observations on a one-page sheet (see Appendix E). It is organized in three levels.
+
+| Level | What it is | In this study |
+| --- | --- | --- |
+| 1. Instructional components | The parts of the routine | Individual response, synthesis, structured peer interaction |
+| 2. Observation categories | What I recorded in each part | Initial performance, observable difficulty, teacher and peer support, response after support |
+| 3. Rating scales and codes | How I recorded it | Numbers and letters defined in Appendix H |
+
+Each entry describes one student, in one component, in one session. I call this an opportunity.
+
+**Initial performance** describes how the student started, before receiving any help during that activity. It does not mean before any teaching, because students had already been taught the routine. A 0 means an incorrect action or no relevant action, a 1 means a partial or unclear action, and a 2 means the expected action was carried out. It does not judge whether the content of an answer was right.
+
+**Observable difficulty** describes what I could see: a possible misunderstanding of the instruction (U), difficulty following the procedure or sequence (P), disengagement (E), or something other or unclear (O).
+
+**Support** was recorded separately for the teacher and for classmates. Teacher support ranges from 0 to 2, and I recorded the most intensive help given in that component. [Add the wording for levels 1 and 2 from Appendix H.] Peer support ranges from 0 to 3, where 3 means a classmate completed a substantial part of the task. Letters show what the help was about: task directions (T), task requirements (M), procedure (P), language (L), or re-engagement (E).
+
+**Response after support** describes what the student did next: 0 for not completed, 1 for partly completed, and 2 for completed. It does not show that the help caused the response.
+
+Two marks are easy to confuse. A support level of 0 means I could see that no help was given, and the response is marked with a loop because there was no help to respond to. NO means I could not observe what happened. Neither mark is treated as success or failure.
+
+These categories are recorded separately because each would hide something on its own. If I recorded only whether the task was finished, I would lose the difficulty at the start. If I recorded only that a student needed help, I would lose the fact that a small amount of help may have been enough. The numbers are never added into a single score.
+
+In this study, independent task management means carrying out a step without additional help from the teacher or a classmate at that point in the routine. It does not mean that a student is an independent learner in general.
+
+## Observation procedures and safeguards
+
+I observed four sessions between [month] and [month]. I was both the teacher and the only observer, and I recorded during the lesson. The first three sessions also served as a pilot of the instrument, and all four are included in the analysis. [State whether every session used the same version of the sheet.] In each opportunity, I noted how the student began, what difficulty I could see, who helped, and what happened next. When I saw an incorrect action, I could give a brief reminder and record whether the student corrected it. I used factual notes for anything the codes could not describe, including the order of events when both the teacher and a classmate helped.
+
+One purpose of the observations was to examine the peer help that occurs naturally in the routine. Once students were familiar with QOD, I did not add any permission or instruction encouraging them to help each other. Doing so could have changed how often they asked for or gave help, and what kind of help I saw.
+
+## Data analysis
+
+The records were entered in Airtable, organized by student, session, and component. Four sessions, nine students, and three components gave 108 opportunities. A script counted the entries using fixed rules and produced a report. The report is not a second source of evidence. It is an organized summary of the same observation records, so it cannot be used to confirm them.
+
+I used descriptive counts, reported as “x of y.” For each component I counted initial performance, kinds of difficulty, teacher support, peer support, and responses after support. I did not calculate averages or rank students. I treated a kind of difficulty as a pattern only when the component had at least four recorded difficulties, that kind appeared in more than half of them, and it appeared in at least two sessions. These limits are working rules, not statistical tests. When I compared sessions, I also considered the opportunities I could not observe, and I described a change only when those missing observations could not explain it.
+
+I read the factual notes separately, as qualitative material that adds detail to the counts. For example, suppose a student completes individual response without help but receives repeated reminders during synthesis. I may say that the two parts seemed to place different demands on that student. I would then ask what to try next, such as whether clearer directions or a picture of the steps would help. That question is a next step, not a finding.
+
+## Changes to the records
+
+After data collection, the entry rules were made more precise. Thirteen of the 108 rows differ from what was first recorded: 11 were corrected to follow the entry rules, and function letters were added to 2 after the sessions. Initial performance, observable difficulty, and factual notes were not changed. The corrections changed two findings: peer support was no longer clearly lower in Session 4, and the decline in NO entries did not continue. One peer support entry (S02, Session 1, structured peer interaction) has no function letter. [State whether I saw the help but could not tell what it was about.] A log of old and new values is provided in Appendix [X].
+
+## What this method cannot show
+
+The records show where a difficulty appeared, what help was given, and what happened next. They do not show why a student struggled, whether the student understood the instructions, or whether the worksheet or slides caused the difficulty. They cannot identify the best solution or show that changing the materials would improve learning. Finishing quickly is also not evidence of self-regulation, working memory, or the ability to get started on one’s own.
+
+There are limits to the observations themselves. One teacher recorded nine students in two classes, so some moments were missed, especially during peer interaction, when students were moving. My own help was also easier for me to see than help between classmates. No second observer has checked the coding. Other teachers could adapt the sheet to their own routines, but the patterns found here belong to these students in these sessions.
+
+## Sentences saved for other chapters
+
+**Literature review, section 2.2.** The QOD worksheet, sentence starters, and participation directions are the same for every student. They can support learning, but they are not adaptive scaffolding, because they do not change in response to what an individual student understands.
+
+**Discussion, next steps.** Before the next round of QOD, I could set a decision rule in advance. For example, if most focal students need help with the procedure during peer interaction in two sessions, I would add a visual rotation map and then observe again.

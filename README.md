@@ -14,4 +14,4 @@ This holds the QOD kit: how to record classroom observations in Airtable, turn t
 **For the researcher:**
 
 * **Project-Knowledge:** the rules, decisions, and background that every piece of work follows.
-* **Thesis:** the Analysis, Results, and Discussion chapter drafts.
+* **Thesis:** the Introduction, Methodology, Results, Analysis, and Discussion chapter drafts.
