@@ -46,7 +46,15 @@ Dignath and Veenman (2021, p. 494) argue that students first need to be taught s
 
 I taught these five lessons in the first semester. To keep them apart from the recorded ones, I call them practice lessons and I call the recorded lessons Sessions 1 to 4.
 
-In the first practice lesson, I introduced individual response and synthesis and told students that I expected them to work more quickly next time. In the second, they practiced both parts again, and I used the last few minutes to explain the speaking order for peer interaction. In the third, they completed the two writing parts, and I tried placing the two roles around the classroom. It did not work. Students teased each other, moved around, and went off task, and almost no one could use the routine. In the fourth, I gave peer interaction a clearer structure and showed students how to do it. [Describe what I changed.] This time it worked, and they spent time practicing and rotating. In the fifth, they completed the two writing parts and some of the peer interaction, which ran largely on its own. That left me free to walk around, observe, and correct the order of the steps.
+Both classes followed the same five lessons. In the first, I introduced individual response and synthesis and told students that I expected them to work more quickly next time. In the second, they practiced both parts again, and I used the last few minutes to explain the speaking order for peer interaction.
+
+In the third lesson, I set up peer interaction as an inner and an outer circle. The blue partners were to stand shoulder to shoulder in the inner circle, face outward, and stay in place. The purple partners were to face them and move to the next partner when I called out. The circles fell apart almost immediately. Purple partners gathered in front of their friends, so three or four of them sometimes faced one blue partner. I moved students into place one at a time, but while I helped some, others went back to their friends. Students teased each other and turned in different directions. When I called “rotate clockwise,” no one moved, because there were no longer two circles to rotate.
+
+In the fourth lesson, I changed the structure in four ways. First, the purple partners stayed and the blue partners moved. Second, each purple partner stood at a desk, so every pair had a clear place to be. There were eight of these stations. [Explain where the other two students went in a class of 18.] Third, I showed a slide of the classroom with numbered stations and an animation of a blue character moving from one to the next. Fourth, I checked understanding before we began by asking who moves and who stays, and I reviewed that the blue partner speaks first. This time it worked, and students spent time practicing and rotating.
+
+In the fifth lesson, they completed the two writing parts and some of the peer interaction, which ran largely on its own. That left me free to walk around, observe, and correct the order of the steps.
+
+I later added a story to the two roles. The purple partner became the Egg Guard, who stays at the station to protect an egg. The blue partner became the Egg Raider, who moves from station to station. Both characters also appeared on the worksheet, next to the lines where students wrote the sentences they would say. [State whether the story began before Session 1 or during the recorded sessions.]
 
 The change between the third and fourth lessons was a small cycle of action research. I saw a problem, changed the structure, and tried again. I did not record those lessons with the observation sheet, so they are background and not findings.
 
@@ -84,6 +92,18 @@ I observed four sessions between [month] and [month]. I was both the teacher and
 
 One purpose of the observations was to examine the peer help that occurs naturally in the routine. The roles, speaking order, and rotation were part of the routine, but helping a classmate was not. I did not teach students to help each other, tell them that I was looking for it, or encourage it for the observations. Doing so could have changed how often they asked for or gave help, and what kind of help I saw.
 
+## Differences between the recorded sessions
+
+Peer interaction did not run the same way in every session, and I describe the differences here because they affect what can be compared.
+
+In Session 1, students played rock, paper, scissors, and the winner chose a role. Blue partners were then told to stand at an empty station, one at each. In one class, about six blue partners did not go to a station, and others walked to a friend’s station instead of rotating clockwise. [Name the class.] Some purple partners had no one to talk to, even after four or five rotations. I was recording at the time and could not place every student. Peer interaction could not be recorded for four of the nine focal students in that session.
+
+Before peer interaction in Session 2, I walked the path from one station to the next, showed which way not to go, and made the rule strict. After that, I saw no major problem with the direction of movement. Difficulty with the speaking order continued.
+
+Time also differed. Sometimes only about five minutes were left for peer interaction before the bell. When that happened, I continued that part at the start of a lesson on another day so that I could observe all of the focal students. I did this with both classes, and it is the main reason the records for Session 3 are more complete. [List every session that was continued on another day.]
+
+For these reasons, a difference between sessions may come from the stricter rule, the extra time, or the different day, and not from a change in the students.
+
 ## Data analysis
 
 The records were entered in Airtable, organized by student, session, and component. Four sessions, nine students, and three components gave 108 opportunities. A script counted the entries using fixed rules and produced a report. The report is not a second source of evidence. It is an organized summary of the same observation records, so it cannot be used to confirm them.
@@ -110,6 +130,8 @@ There are limits to the observations themselves. One teacher recorded nine stude
 
 **Discussion, expectation and observation.** I chose one student because I expected her to begin tasks readily on her own. Her records showed difficulty in most of the opportunities in the first three sessions, and none in the two parts I observed in the fourth. She joined after the practice lessons, so the routine was new to her, but the records cannot show why the difficulty appeared or why it was absent later. What they do show is that my impression and my observations did not match. This is one way QOD can help a teacher: it offers a closer look than a general impression.
 
-**Discussion, order in peer interaction.** Following the sequence was the most common difficulty in structured peer interaction. Students had practiced that part in fewer lessons than the writing parts, and the first attempt had been chaotic. Less practice may be one reason for the difficulty, but this study did not test that.
+**Discussion, order in peer interaction.** Following the sequence was the most common difficulty in structured peer interaction. The code covers both the direction of movement and the speaking order. After I demonstrated the path in Session 2, the notes that describe a problem with order were about who speaks first and what to say first, not about where to walk. Students had practiced this part in fewer lessons than the writing parts, and the first attempt had been chaotic. Less practice may be one reason for the difficulty, but this study did not test that.
+
+**Discussion, section 5.3, why Session 3 has more complete records.** The clearest reason is time. In Session 3, I continued peer interaction on another day so that I could observe all nine focal students. My growing familiarity with the sheet may also have helped, but these records cannot separate the two.
 
 **Discussion, next steps.** Before the next round of QOD, I could set a decision rule in advance. For example, if most focal students need help with the procedure during peer interaction in two sessions, I would add a visual rotation map and then observe again.

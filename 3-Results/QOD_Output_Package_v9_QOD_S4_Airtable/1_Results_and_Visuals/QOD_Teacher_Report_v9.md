@@ -3,7 +3,7 @@
 **Dataset scope:** 108 opportunities across 4 sessions (Session 1, Session 2, Session 3, Session 4) and 9 focal students (S01, S02, S03, S04, S05, S06, S07, S08, S09) from `QOD_S4_Airtable.csv`.
 **Report version:** v9 (generate_qod_report_v9.py).
 **Coverage:** initial performance recorded in 94 of 108 (87%, Partial); teacher support judged in 91 of 108 (84%, Partial); peer support judged in 90 of 108 (83%, Partial). See section 1.
-**Routine practice:** the routine was practiced for 4 sessions before recording began (entered by the researcher in the script settings). QOD is intended for a routine that has been modeled and practiced before recording. This report assumes that and does not check it.
+**Routine practice:** the routine was practiced for 5 sessions before recording began (entered by the researcher in the script settings). QOD is intended for a routine that has been modeled and practiced before recording. This report assumes that and does not check it.
 **Units:** An *opportunity* is one focal student in one component and one session. A *difficulty event* is an opportunity with at least one difficulty code. A *support event* is a teacher support row at level 1 or 2, or a peer support row at level 1 to 3. A difficulty event is *followed by help* if either support level is 1 or higher; it has *no help recorded* if both support levels are 0; and *support not judged* means no help was recorded and at least one support level was NO.
 
 ## How to read this report

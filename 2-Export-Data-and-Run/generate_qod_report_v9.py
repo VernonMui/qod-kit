@@ -51,7 +51,7 @@ COVERAGE_HIGH = 0.90      # this share or more = High
 COVERAGE_PARTIAL = 0.75   # this share up to High = Partial; below it = Low
 
 # How many sessions the routine was practiced before recording began. None = do not print.
-SESSIONS_PRACTICED_BEFORE_RECORDING = 4
+SESSIONS_PRACTICED_BEFORE_RECORDING = 5
 
 # What each component asks of students. Written once by the researcher; printed in the report.
 # Edit these to describe your own routine.
