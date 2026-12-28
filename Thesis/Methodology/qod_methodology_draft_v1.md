@@ -50,11 +50,11 @@ Both classes followed the same five lessons. In the first, I introduced individu
 
 In the third lesson, I set up peer interaction as an inner and an outer circle. The blue partners were to stand shoulder to shoulder in the inner circle, face outward, and stay in place. The purple partners were to face them and move to the next partner when I called out. The circles fell apart almost immediately. Purple partners gathered in front of their friends, so three or four of them sometimes faced one blue partner. I moved students into place one at a time, but while I helped some, others went back to their friends. Students teased each other and turned in different directions. When I called “rotate clockwise,” no one moved, because there were no longer two circles to rotate.
 
-In the fourth lesson, I changed the structure in four ways. First, the purple partners stayed and the blue partners moved. Second, each purple partner stood at a desk, so every pair had a clear place to be. There were eight of these stations. [Explain where the other two students went in a class of 18.] Third, I showed a slide of the classroom with numbered stations and an animation of a blue character moving from one to the next. Fourth, I checked understanding before we began by asking who moves and who stays, and I reviewed that the blue partner speaks first. This time it worked, and students spent time practicing and rotating.
+In the fourth lesson, I changed the structure in four ways. First, the purple partners stayed and the blue partners moved. Second, each purple partner stood at a desk, so every pair had a clear place to be. There were nine of these stations, one for each pair. Third, I showed a slide of the classroom with numbered stations and an animation of a blue character moving from one to the next. Fourth, I checked understanding before we began by asking who moves and who stays, and I reviewed that the blue partner speaks first. This time it worked, and students spent time practicing and rotating.
 
 In the fifth lesson, they completed the two writing parts and some of the peer interaction, which ran largely on its own. That left me free to walk around, observe, and correct the order of the steps.
 
-I later added a story to the two roles. The purple partner became the Egg Guard, who stays at the station to protect an egg. The blue partner became the Egg Raider, who moves from station to station. Both characters also appeared on the worksheet, next to the lines where students wrote the sentences they would say. [State whether the story began before Session 1 or during the recorded sessions.]
+In that same lesson, I added a story to the two roles. The purple partner became the Egg Guard, who stays at the station to protect an egg. The blue partner became the Egg Raider, who moves from station to station. Both characters also appeared on the worksheet, next to the lines where students wrote the sentences they would say. The story was therefore in place before I began recording.
 
 The change between the third and fourth lessons was a small cycle of action research. I saw a problem, changed the structure, and tried again. I did not record those lessons with the observation sheet, so they are background and not findings.
 
@@ -96,13 +96,13 @@ One purpose of the observations was to examine the peer help that occurs natural
 
 Peer interaction did not run the same way in every session, and I describe the differences here because they affect what can be compared.
 
-In Session 1, students played rock, paper, scissors, and the winner chose a role. Blue partners were then told to stand at an empty station, one at each. In one class, about six blue partners did not go to a station, and others walked to a friend’s station instead of rotating clockwise. [Name the class.] Some purple partners had no one to talk to, even after four or five rotations. I was recording at the time and could not place every student. Peer interaction could not be recorded for four of the nine focal students in that session.
+In Session 1, students played rock, paper, scissors, and the winner chose a role. Blue partners were then told to stand at an empty station, one at each. In one class, about six blue partners did not go to a station, and others walked to a friend’s station instead of rotating clockwise. Some purple partners had no one to talk to, even after four or five rotations. I was recording at the time and could not place every student. Peer interaction could not be recorded for four of the nine focal students in that session, all of them from that class.
 
 Before peer interaction in Session 2, I walked the path from one station to the next, showed which way not to go, and made the rule strict. After that, I saw no major problem with the direction of movement. Difficulty with the speaking order continued.
 
-Time also differed. Sometimes only about five minutes were left for peer interaction before the bell. When that happened, I continued that part at the start of a lesson on another day so that I could observe all of the focal students. I did this with both classes, and it is the main reason the records for Session 3 are more complete. [List every session that was continued on another day.]
+Session 3 came after a holiday break, and students had a difficult time getting back into the routine. When there was not enough time left for peer interaction, I continued that part at the start of a lesson on another day so that I could observe all of the focal students. I did this with both classes, and only for Session 3. It is the main reason the records for that session are more complete.
 
-For these reasons, a difference between sessions may come from the stricter rule, the extra time, or the different day, and not from a change in the students.
+For these reasons, a difference between sessions may come from the stricter rule, the holiday break, the extra time, or the different day, and not from a lasting change in the students.
 
 ## Data analysis
 
@@ -132,6 +132,6 @@ There are limits to the observations themselves. One teacher recorded nine stude
 
 **Discussion, order in peer interaction.** Following the sequence was the most common difficulty in structured peer interaction. The code covers both the direction of movement and the speaking order. After I demonstrated the path in Session 2, the notes that describe a problem with order were about who speaks first and what to say first, not about where to walk. Students had practiced this part in fewer lessons than the writing parts, and the first attempt had been chaotic. Less practice may be one reason for the difficulty, but this study did not test that.
 
-**Discussion, section 5.3, why Session 3 has more complete records.** The clearest reason is time. In Session 3, I continued peer interaction on another day so that I could observe all nine focal students. My growing familiarity with the sheet may also have helped, but these records cannot separate the two.
+**Discussion, section 5.1, teacher help in Session 3.** I helped focal students in 15 of 27 opportunities in Session 3, compared with 6 of 27 in Session 2. Session 3 came after a holiday break, and students had a difficult time getting back into the routine, which may be one reason they received more help. The extra observation time may be another. The break alone does not explain the pattern, because I also helped in 15 of 27 opportunities in Session 4.
 
 **Discussion, next steps.** Before the next round of QOD, I could set a decision rule in advance. For example, if most focal students need help with the procedure during peer interaction in two sessions, I would add a visual rotation map and then observe again.
