@@ -8,7 +8,7 @@ This is a descriptive action research study in my own classroom. It covers the o
 
 ## Setting and participants
 
-The study took place in two Grade 3 English classes of 18 students each at a private elementary school in Seoul, South Korea. I described the students’ English using the WIDA framework, which describes the language development of multilingual learners. Overall, the classes were at about Level 4 (Expanding): students could understand abstract ideas and elaborate on them. Their writing was at about Level 3 (Developing), because the structured five-paragraph essay was new to them this year. [State whether these levels come from a WIDA test or from my own judgment.]
+The study took place in two Grade 3 English classes of 18 students each at a private elementary school in Seoul, South Korea. I described the students’ English using the WIDA framework, which describes the language development of multilingual learners. Overall, the classes were at about Level 4 (Expanding): students could understand abstract ideas and elaborate on them. Their writing was at about Level 3 (Developing), because the structured five-paragraph essay was new to them this year. [Keep the version that is true and delete the other. Version 1: These levels are my own estimate. I compared students’ classwork and speaking with the WIDA proficiency level descriptors for Grades 2-3 (WIDA, 2020). They are not test scores. Version 2: These levels come from (name of test), given by (who) in (month and year).]
 
 Nine focal students took part. Eight were chosen to show a range of performance, four from each class. I also added a ninth student, who enrolled in the school and joined my class at the beginning of the second semester. The practice lessons had already ended, so the routine was new to her when recording began. I chose her because I expected her to begin tasks readily on her own, and I wanted a point of contrast with students who had practiced. Her records showed more difficulty than I expected, which I return to in the Discussion. She is only one student, so her records cannot show what practice does or does not change. I do not give her code here, because her enrollment date could identify her.
 
@@ -22,7 +22,7 @@ From each class I selected one student from the higher range, two from the middl
 
 ## Ethical considerations
 
-I explained the study to both classes with a Korean (Hangul) translation and visual aids on PowerPoint slides. I told them that a few students would be observed and that anyone could be chosen, but I did not say who. Students who did not want to take part raised their hands, and I did not select them. [State whether parents and the school were informed, who approved this procedure, and when.]
+I explained the study to both classes with a Korean (Hangul) translation and visual aids on PowerPoint slides (see Appendix I). I told them that a few students would be observed and that anyone could be chosen, but I did not say who. Students who did not want to take part raised their hands, and I did not select them. [State whether parents and the school were informed, who approved this procedure, and when.]
 
 This procedure has a limit. I am the students’ teacher, and raising a hand in front of classmates may have been difficult for some of them. Taking part or not taking part did not affect grades or classroom opportunities. [Confirm.] Students appear in the records and in this thesis only by code, such as S01.
 
@@ -50,11 +50,11 @@ Both classes followed the same five lessons. In the first, I introduced individu
 
 In the third lesson, I set up peer interaction as an inner and an outer circle. The blue partners were to stand shoulder to shoulder in the inner circle, face outward, and stay in place. The purple partners were to face them and move to the next partner when I called out. The circles fell apart almost immediately. Purple partners gathered in front of their friends, so three or four of them sometimes faced one blue partner. I moved students into place one at a time, but while I helped some, others went back to their friends. Students teased each other and turned in different directions. When I called “rotate clockwise,” no one moved, because there were no longer two circles to rotate.
 
-In the fourth lesson, I changed the structure in four ways. First, the purple partners stayed and the blue partners moved. Second, each purple partner stood at a desk, so every pair had a clear place to be. There were nine of these stations, one for each pair. Third, I showed a slide of the classroom with numbered stations and an animation of a blue character moving from one to the next. Fourth, I checked understanding before we began by asking who moves and who stays, and I reviewed that the blue partner speaks first. This time it worked, and students spent time practicing and rotating.
+In the fourth lesson, I changed the structure in four ways. First, the purple partners stayed and the blue partners moved. Second, each purple partner stood at a desk, so every pair had a clear place to be. There were nine of these stations, one for each pair. Third, I showed a slide of the classroom with numbered stations and an animation of a blue character moving from one to the next (see Appendix J). Fourth, I checked understanding before we began by asking who moves and who stays, and I reviewed that the blue partner speaks first. This time it worked, and students spent time practicing and rotating.
 
 In the fifth lesson, they completed the two writing parts and some of the peer interaction, which ran largely on its own. That left me free to walk around, observe, and correct the order of the steps.
 
-In that same lesson, I added a story to the two roles. The purple partner became the Egg Guard, who stays at the station to protect an egg. The blue partner became the Egg Raider, who moves from station to station. Both characters also appeared on the worksheet, next to the lines where students wrote the sentences they would say. The story was therefore in place before I began recording.
+In that same lesson, I added a story to the two roles. The purple partner became the Egg Guard, who stays at the station to protect an egg. The blue partner became the Egg Raider, who moves from station to station (see Appendix K). Both characters also appeared on the worksheet, next to the lines where students wrote the sentences they would say (see Appendix F). The story was therefore in place before I began recording.
 
 The change between the third and fourth lessons was a small cycle of action research. I saw a problem, changed the structure, and tried again. I did not record those lessons with the observation sheet, so they are background and not findings.
 
@@ -100,7 +100,7 @@ In Session 1, students played rock, paper, scissors, and the winner chose a role
 
 Before peer interaction in Session 2, I walked the path from one station to the next, showed which way not to go, and made the rule strict. After that, I saw no major problem with the direction of movement. Difficulty with the speaking order continued.
 
-Session 3 came after a holiday break, and students had a difficult time getting back into the routine. When there was not enough time left for peer interaction, I continued that part at the start of a lesson on another day so that I could observe all of the focal students. I did this with both classes, and only for Session 3. It is the main reason the records for that session are more complete.
+Session 3 came after a holiday break, and there was not enough time left for peer interaction. I continued that part at the start of a lesson on another day so that I could observe all of the focal students. I did this with both classes, and only for Session 3. It is the main reason the records for that session are more complete.
 
 For these reasons, a difference between sessions may come from the stricter rule, the holiday break, the extra time, or the different day, and not from a lasting change in the students.
 
@@ -114,7 +114,7 @@ I read the factual notes separately, as qualitative material that adds detail to
 
 ## Changes to the records
 
-After data collection, the entry rules were made more precise. Thirteen of the 108 rows differ from what was first recorded: 11 were corrected to follow the entry rules, and function letters were added to 2 after the sessions. Initial performance, observable difficulty, and factual notes were not changed. The corrections changed two findings: peer support was no longer clearly lower in Session 4, and the decline in NO entries did not continue. One peer support entry (S02, Session 1, structured peer interaction) has no function letter. [State whether I saw the help but could not tell what it was about.] A log of old and new values is provided in Appendix [X].
+After data collection, the entry rules were made more precise. Thirteen of the 108 rows differ from what was first recorded: 11 were corrected to follow the entry rules, and function letters were added to 2 after the sessions. Initial performance, observable difficulty, and factual notes were not changed. The corrections changed two findings: peer support was no longer clearly lower in Session 4, and the decline in NO entries did not continue. One peer support entry (S02, Session 1, structured peer interaction) has no function letter. [State whether I saw the help but could not tell what it was about.] A log of old and new values is provided in Appendix L.
 
 ## What this method cannot show
 
@@ -131,7 +131,5 @@ There are limits to the observations themselves. One teacher recorded nine stude
 **Discussion, expectation and observation.** I chose one student because I expected her to begin tasks readily on her own. Her records showed difficulty in most of the opportunities in the first three sessions, and none in the two parts I observed in the fourth. She joined after the practice lessons, so the routine was new to her, but the records cannot show why the difficulty appeared or why it was absent later. What they do show is that my impression and my observations did not match. This is one way QOD can help a teacher: it offers a closer look than a general impression.
 
 **Discussion, order in peer interaction.** Following the sequence was the most common difficulty in structured peer interaction. The code covers both the direction of movement and the speaking order. After I demonstrated the path in Session 2, the notes that describe a problem with order were about who speaks first and what to say first, not about where to walk. Students had practiced this part in fewer lessons than the writing parts, and the first attempt had been chaotic. Less practice may be one reason for the difficulty, but this study did not test that.
-
-**Discussion, section 5.1, teacher help in Session 3.** I helped focal students in 15 of 27 opportunities in Session 3, compared with 6 of 27 in Session 2. Session 3 came after a holiday break, and students had a difficult time getting back into the routine, which may be one reason they received more help. The extra observation time may be another. The break alone does not explain the pattern, because I also helped in 15 of 27 opportunities in Session 4.
 
 **Discussion, next steps.** Before the next round of QOD, I could set a decision rule in advance. For example, if most focal students need help with the procedure during peer interaction in two sessions, I would add a visual rotation map and then observe again.

@@ -32,7 +32,7 @@ window.SITE = {
     "Project-Knowledge": ["qod_working_reference_guide", "QOD_Project_Instructions", "Literature Review",
                           "qod_report_questions_scenarios", "qod_paper_reporting_process",
                           "qod_issue_guide"],
-    "Thesis": ["Introduction/", "Methodology/", "Results/", "Analysis/", "Discussion/"]
+    "Thesis": ["Introduction/", "Methodology/", "Results/", "Analysis/", "Discussion/", "Appendices/"]
   },
 
   /* The recommended reading order inside each results package (from its Start Here page):
@@ -101,6 +101,7 @@ window.SITE = {
     "Project-Knowledge/qod_report_questions_scenarios_v5.md",
     "Project-Knowledge/qod_working_reference_guide_v13.md",
     "Thesis/Analysis/qod_analysis_chapter_draft_v3.md",
+    "Thesis/Appendices/qod_appendices_draft_v1.md",
     "Thesis/Discussion/qod_discussion_draft_v5.md",
     "Thesis/Introduction/qod_introduction_draft_v1.md",
     "Thesis/Methodology/qod_methodology_draft_v1.md",

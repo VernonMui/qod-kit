@@ -40,6 +40,7 @@ qod-kit/
   Thesis/                                       (researcher only)
     Introduction/qod_introduction_draft_v1.md
     Methodology/qod_methodology_draft_v1.md
+    Appendices/qod_appendices_draft_v1.md
     Analysis/qod_analysis_chapter_draft_v3.md
     Results/qod_results_chapter_draft_v6.md
     Discussion/qod_discussion_draft_v5.md
@@ -66,6 +67,7 @@ qod-kit/
 | [`qod_issue_guide_v1.md`](../Project-Knowledge/qod_issue_guide_v1.md) | Five classroom issues QOD can help a teacher notice, each in plain, advertisement, and academic wording | Helps you explain QOD to different readers; includes a teacher handout | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_introduction_draft_v1.md`](../Thesis/Introduction/qod_introduction_draft_v1.md) | Introduction chapter | The Introduction text | [`Thesis/Introduction/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Introduction) |
 | [`qod_methodology_draft_v1.md`](../Thesis/Methodology/qod_methodology_draft_v1.md) | Methodology chapter | The Methodology text, with [brackets] where a fact is still needed | [`Thesis/Methodology/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Methodology) |
+| [`qod_appendices_draft_v1.md`](../Thesis/Appendices/qod_appendices_draft_v1.md) | List of appendices and the pages for the slides | Shows what each appendix holds and what is still needed | [`Thesis/Appendices/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Appendices) |
 | [`qod_analysis_chapter_draft_v3.md`](../Thesis/Analysis/qod_analysis_chapter_draft_v3.md) | Analysis chapter, about 8 pages | Panel-by-panel reading, graded claims, teacher next steps | [`Thesis/Analysis/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Analysis) |
 | [`qod_results_chapter_draft_v6.md`](../Thesis/Results/qod_results_chapter_draft_v6.md) | Findings only | The Results text | [`Thesis/Results/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Results) |
 | [`qod_discussion_draft_v5.md`](../Thesis/Discussion/qod_discussion_draft_v5.md) | Interpretation | The Discussion text | [`Thesis/Discussion/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Discussion) |
