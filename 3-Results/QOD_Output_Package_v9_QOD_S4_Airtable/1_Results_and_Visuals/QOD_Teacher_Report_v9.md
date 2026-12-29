@@ -2,7 +2,7 @@
 
 **Dataset scope:** 108 opportunities across 4 sessions (Session 1, Session 2, Session 3, Session 4) and 9 focal students (S01, S02, S03, S04, S05, S06, S07, S08, S09) from `QOD_S4_Airtable.csv`.
 **Report version:** v9 (generate_qod_report_v9.py).
-**Coverage:** initial performance recorded in 94 of 108 (87%, Partial); teacher support judged in 91 of 108 (84%, Partial); peer support judged in 90 of 108 (83%, Partial). See section 1.
+**Coverage:** initial performance recorded in 94 of 108 (87%, Partial); teacher support judged in 92 of 108 (85%, Partial); peer support judged in 90 of 108 (83%, Partial). See section 1.
 **Routine practice:** the routine was practiced for 5 sessions before recording began (entered by the researcher in the script settings). QOD is intended for a routine that has been modeled and practiced before recording. This report assumes that and does not check it.
 **Units:** An *opportunity* is one focal student in one component and one session. A *difficulty event* is an opportunity with at least one difficulty code. A *support event* is a teacher support row at level 1 or 2, or a peer support row at level 1 to 3. A difficulty event is *followed by help* if either support level is 1 or higher; it has *no help recorded* if both support levels are 0; and *support not judged* means no help was recorded and at least one support level was NO.
 
@@ -37,11 +37,11 @@ A support level of **0** means that source was seen and gave no help. So "no hel
 * **How to read it:** the labels are conventions set in the script. High is 90% or more, Partial is 75% to just under 90%, and Low is under 75%. They describe the record. They do not rule any count out. A count from a Low cell describes only the part that could be seen; section 5 shows how far the unobserved opportunities could change each count.
 * **What it cannot tell you:** what happened in the opportunities that could not be observed.
 
-* Overall: initial performance recorded in 94 of 108 (87%, Partial); teacher support judged in 91 of 108 (84%, Partial); peer support judged in 90 of 108 (83%, Partial).
+* Overall: initial performance recorded in 94 of 108 (87%, Partial); teacher support judged in 92 of 108 (85%, Partial); peer support judged in 90 of 108 (83%, Partial).
 
 | Session | Initial performance recorded | Teacher support judged | Peer support judged |
 |---|---|---|---|
-| Session 1 | 21 of 27 (Partial) | 19 of 27 (Low) | 19 of 27 (Low) |
+| Session 1 | 21 of 27 (Partial) | 20 of 27 (Low) | 19 of 27 (Low) |
 | Session 2 | 22 of 27 (Partial) | 21 of 27 (Partial) | 20 of 27 (Low) |
 | Session 3 | 27 of 27 (High) | 27 of 27 (High) | 27 of 27 (High) |
 | Session 4 | 24 of 27 (Partial) | 24 of 27 (Partial) | 24 of 27 (Partial) |
@@ -50,9 +50,9 @@ A support level of **0** means that source was seen and gave no help. So "no hel
 |---|---|---|---|
 | Individual response | 36 of 36 (High) | 36 of 36 (High) | 35 of 36 (High) |
 | Synthesis | 34 of 36 (High) | 34 of 36 (High) | 32 of 36 (Partial) |
-| Structured peer interaction | 24 of 36 (Low) | 21 of 36 (Low) | 23 of 36 (Low) |
+| Structured peer interaction | 24 of 36 (Low) | 22 of 36 (Low) | 23 of 36 (Low) |
 
-* Low coverage in at least one measure: Synthesis in Session 1 (initial performance 7 of 9, teacher support 7 of 9, peer support 6 of 9), Structured peer interaction in Session 1 (initial performance 5 of 9, teacher support 3 of 9, peer support 4 of 9), Structured peer interaction in Session 2 (initial performance 4 of 9, teacher support 3 of 9, peer support 4 of 9), and Structured peer interaction in Session 4 (initial performance 6 of 9, teacher support 6 of 9, peer support 6 of 9).
+* Low coverage in at least one measure: Synthesis in Session 1 (initial performance 7 of 9, teacher support 7 of 9, peer support 6 of 9), Structured peer interaction in Session 1 (initial performance 5 of 9, teacher support 4 of 9, peer support 4 of 9), Structured peer interaction in Session 2 (initial performance 4 of 9, teacher support 3 of 9, peer support 4 of 9), and Structured peer interaction in Session 4 (initial performance 6 of 9, teacher support 6 of 9, peer support 6 of 9).
 
 ## 2. Where do students struggle?
 
@@ -98,7 +98,7 @@ A support level of **0** means that source was seen and gave no help. So "no hel
 
 A support event is a teacher support row at level 1 or 2, or a peer support row at level 1 to 3.
 
-* **All components:** teacher support was recorded in 41 of 91 (45%) opportunities where the teacher level could be judged, and peer support in 18 of 90 (20%) where the peer level could be judged. In 32 opportunities only the teacher helped, in 9 only a peer helped, and in 9 both did.
+* **All components:** teacher support was recorded in 41 of 92 (45%) opportunities where the teacher level could be judged, and peer support in 18 of 90 (20%) where the peer level could be judged. In 32 opportunities only the teacher helped, in 9 only a peer helped, and in 9 both did.
   * Support functions marked, by source: among 41 teacher support events, monitoring task requirements (M) in 17, procedural guidance (P) in 16, task directions (T) in 15, re-engagement (E) in 10, language/wording support (L) in 8; among 18 peer support events, task directions (T) in 8, language/wording support (L) in 8, procedural guidance (P) in 7, monitoring task requirements (M) in 6, re-engagement (E) in 3.
   * Initial performance was already 2 in 4 of 41 teacher support events and in 2 of 18 peer support events.
 * **Individual response:** teacher support was recorded in 18 of 36 (50%) opportunities where the teacher level could be judged, and peer support in 7 of 35 (20%) where the peer level could be judged. In 14 opportunities only the teacher helped, in 3 only a peer helped, and in 4 both did.
@@ -107,7 +107,7 @@ A support event is a teacher support row at level 1 or 2, or a peer support row 
 * **Synthesis:** teacher support was recorded in 10 of 34 (29%) opportunities where the teacher level could be judged, and peer support in 6 of 32 (19%) where the peer level could be judged. In 8 opportunities only the teacher helped, in 4 only a peer helped, and in 2 both did.
   * Support functions marked, by source: among 10 teacher support events, monitoring task requirements (M) in 5, re-engagement (E) in 4, task directions (T) in 3, language/wording support (L) in 2, procedural guidance (P) in 1; among 6 peer support events, monitoring task requirements (M) in 3, language/wording support (L) in 2, task directions (T) in 2, procedural guidance (P) in 1, re-engagement (E) in 1.
   * Initial performance was already 2 in 0 of 10 teacher support events and in 0 of 6 peer support events.
-* **Structured peer interaction:** teacher support was recorded in 13 of 21 (62%) opportunities where the teacher level could be judged, and peer support in 5 of 23 (22%) where the peer level could be judged. In 10 opportunities only the teacher helped, in 2 only a peer helped, and in 3 both did.
+* **Structured peer interaction:** teacher support was recorded in 13 of 22 (59%) opportunities where the teacher level could be judged, and peer support in 5 of 23 (22%) where the peer level could be judged. In 10 opportunities only the teacher helped, in 2 only a peer helped, and in 3 both did.
   * Support functions marked, by source: among 13 teacher support events, procedural guidance (P) in 11, monitoring task requirements (M) in 3, task directions (T) in 3, language/wording support (L) in 1; among 5 peer support events, procedural guidance (P) in 3, task directions (T) in 2, language/wording support (L) in 1.
   * Initial performance was already 2 in 3 of 13 teacher support events and in 2 of 5 peer support events.
 
@@ -150,13 +150,13 @@ A support event is a teacher support row at level 1 or 2, or a peer support row 
 | Measure | Session 1 | Session 2 | Session 3 | Session 4 |
 |---|---|---|---|---|
 | Opportunities with initial performance recorded | 21 of 27 | 22 of 27 | 27 of 27 | 24 of 27 |
-| Opportunities with at least one NO entry | 9 of 27 | 8 of 27 | 0 of 27 | 3 of 27 |
+| Opportunities with at least one NO entry | 8 of 27 | 8 of 27 | 0 of 27 | 3 of 27 |
 | Difficulty events | 11 of 27 (possible range 11 to 17) | 12 of 27 (possible range 12 to 17) | 16 of 27 (none unobserved) | 15 of 27 (possible range 15 to 18) |
 | Of the difficulty events, those with possible misunderstanding of the instruction (U) | 4 of 11 | 9 of 12 | 11 of 16 | 1 of 15 |
 | Of the difficulty events, those with following the procedure or sequence (P) | 2 of 11 | 7 of 12 | 7 of 16 | 9 of 15 |
 | Of the difficulty events, those with disengagement (E) | 4 of 11 | 2 of 12 | 5 of 16 | 6 of 15 |
 | Of the difficulty events, those with other or unclear (O) | 4 of 11 | 1 of 12 | 1 of 16 | 3 of 15 |
-| Teacher support events | 5 of 27 (possible range 5 to 13) | 6 of 27 (possible range 6 to 12) | 15 of 27 (none unobserved) | 15 of 27 (possible range 15 to 18) |
+| Teacher support events | 5 of 27 (possible range 5 to 12) | 6 of 27 (possible range 6 to 12) | 15 of 27 (none unobserved) | 15 of 27 (possible range 15 to 18) |
 | Peer support events | 4 of 27 (possible range 4 to 12) | 5 of 27 (possible range 5 to 12) | 6 of 27 (none unobserved) | 3 of 27 (possible range 3 to 6) |
 | Expected action completed after support (of observed responses) | 5 of 6 | 6 of 8 | 8 of 21 | 12 of 16 |
 | Responses that could not be observed (NO) | 3 | 3 | 0 | 2 |
@@ -166,7 +166,7 @@ A support event is a teacher support row at level 1 or 2, or a peer support row 
 | Measure | Session 1 to Session 2 | Session 2 to Session 3 | Session 3 to Session 4 |
 |---|---|---|---|
 | Difficulty events | Cannot tell: the ranges overlap (Session 1: 11 to 17; Session 2: 12 to 17) | Cannot tell: the ranges overlap (Session 2: 12 to 17; Session 3: 16) | Cannot tell: the ranges overlap (Session 3: 16; Session 4: 15 to 18) |
-| Teacher support events | Cannot tell: the ranges overlap (Session 1: 5 to 13; Session 2: 6 to 12) | Higher in Session 3, under any assumption (15 is above the most Session 2 could have had, 12) | Cannot tell: the ranges overlap (Session 3: 15; Session 4: 15 to 18) |
+| Teacher support events | Cannot tell: the ranges overlap (Session 1: 5 to 12; Session 2: 6 to 12) | Higher in Session 3, under any assumption (15 is above the most Session 2 could have had, 12) | Cannot tell: the ranges overlap (Session 3: 15; Session 4: 15 to 18) |
 | Peer support events | Cannot tell: the ranges overlap (Session 1: 4 to 12; Session 2: 5 to 12) | Cannot tell: the ranges overlap (Session 2: 5 to 12; Session 3: 6) | Cannot tell: the ranges overlap (Session 3: 6; Session 4: 3 to 6) |
 
 A change is called higher or lower only when the possible ranges of the two sessions do not overlap. Otherwise the counts alone cannot show whether anything changed.
@@ -212,12 +212,12 @@ A change is called higher or lower only when the possible ranges of the two sess
 | Measure | Session 1 | Session 2 | Session 3 | Session 4 |
 |---|---|---|---|---|
 | Opportunities with initial performance recorded | 5 of 9 | 4 of 9 | 9 of 9 | 6 of 9 |
-| Opportunities with at least one NO entry | 6 of 9 | 6 of 9 | 0 of 9 | 3 of 9 |
+| Opportunities with at least one NO entry | 5 of 9 | 6 of 9 | 0 of 9 | 3 of 9 |
 | Difficulty events | 2 of 9 (possible range 2 to 6) | 4 of 9 (possible range 4 to 9) | 6 of 9 (none unobserved) | 4 of 9 (possible range 4 to 7) |
 | Of the difficulty events, those with possible misunderstanding of the instruction (U) | 0 of 2 | 2 of 4 | 3 of 6 | 0 of 4 |
 | Of the difficulty events, those with following the procedure or sequence (P) | 1 of 2 | 3 of 4 | 6 of 6 | 4 of 4 |
 | Of the difficulty events, those with other or unclear (O) | 1 of 2 | 0 of 4 | 0 of 6 | 0 of 4 |
-| Teacher support events | 1 of 9 (possible range 1 to 7) | 2 of 9 (possible range 2 to 8) | 6 of 9 (none unobserved) | 4 of 9 (possible range 4 to 7) |
+| Teacher support events | 1 of 9 (possible range 1 to 6) | 2 of 9 (possible range 2 to 8) | 6 of 9 (none unobserved) | 4 of 9 (possible range 4 to 7) |
 | Peer support events | 1 of 9 (possible range 1 to 6) | 1 of 9 (possible range 1 to 6) | 2 of 9 (none unobserved) | 1 of 9 (possible range 1 to 4) |
 | Expected action completed after support (of observed responses) | 0 of 1 | 1 of 2 | 3 of 8 | 3 of 5 |
 | Responses that could not be observed (NO) | 1 | 1 | 0 | 0 |

@@ -31,7 +31,7 @@ window.SITE = {
     "2-Export-Data-and-Run": ["QOD_S4_Airtable", "generate_qod_report", "QOD_Entry_Change_Log"],
     "Project-Knowledge": ["qod_working_reference_guide", "QOD_Project_Instructions", "Literature Review",
                           "qod_report_questions_scenarios", "qod_paper_reporting_process",
-                          "qod_issue_guide"],
+                          "qod_issue_guide", "qod_evolution"],
     "Thesis": ["Introduction/", "Methodology/", "Results/", "Analysis/", "Discussion/", "Appendices/"]
   },
 
@@ -56,7 +56,7 @@ window.SITE = {
     "README_QOD_File_Map": "A map of every file, plus the log of decisions made along the way.",
     "qod_airtable_build_guide": "How to build the Airtable table so its export works with the results program.",
     "qod_report_design_spec": "The rules for filling in each box (what 0, NO, and Loop mean).",
-    "QOD_Entry_Change_Log": "The 13 entries that differ from what was first recorded, and why.",
+    "QOD_Entry_Change_Log": "The 14 entries that differ from what was first recorded, and why.",
     "00_START_HERE": "The front page of the results: what each file is for and the order to read them.",
     "QOD_Data_Checks": "Observation gaps and entries worth checking again against the paper sheets.",
     "QOD_OnePage_Class_Sheet": "The whole class on one page, with no student codes.",
@@ -70,6 +70,7 @@ window.SITE = {
     "Literature Review": "The literature review.",
     "qod_report_questions_scenarios": "The standards for the questions the report asks.",
     "qod_paper_reporting_process": "How to make the same report by hand from the paper sheets.",
+    "qod_evolution": "How QOD changed from October to December, with the noteworthy moments.",
     "qod_results_chapter_draft": "Results chapter draft: what was found.",
     "qod_analysis_chapter_draft": "Analysis chapter draft: reading the one-page class sheet.",
     "qod_discussion_draft": "Discussion chapter draft: what the findings may mean."
@@ -96,6 +97,7 @@ window.SITE = {
     "3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/3_Backend_and_Checks/QOD_Data_Sheet_v9.html",
     "Project-Knowledge/Literature Review.md",
     "Project-Knowledge/QOD_Project_Instructions_v3.md",
+    "Project-Knowledge/qod_evolution_v1.md",
     "Project-Knowledge/qod_issue_guide_v1.md",
     "Project-Knowledge/qod_paper_reporting_process_v3.md",
     "Project-Knowledge/qod_report_questions_scenarios_v5.md",

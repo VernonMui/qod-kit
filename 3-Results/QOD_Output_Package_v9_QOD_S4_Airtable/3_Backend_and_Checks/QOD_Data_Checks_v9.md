@@ -5,7 +5,7 @@
 These are the component-and-session cells with two or more opportunities where a NO entry occurred. For your Methods and limitations: what prevented observation in each, in your own words. NO means the observer could not observe or judge; it does not mean nothing happened, and the reason can differ from cell to cell (for example, students finishing at the same time).
 
 * Synthesis in Session 1: 3 of 9 opportunities had a NO entry (initial performance recorded in 7, teacher level judged in 7, peer level judged in 6)
-* Structured peer interaction in Session 1: 6 of 9 opportunities had a NO entry (initial performance recorded in 5, teacher level judged in 3, peer level judged in 4)
+* Structured peer interaction in Session 1: 5 of 9 opportunities had a NO entry (initial performance recorded in 5, teacher level judged in 4, peer level judged in 4)
 * Structured peer interaction in Session 2: 6 of 9 opportunities had a NO entry (initial performance recorded in 4, teacher level judged in 3, peer level judged in 4)
 * Structured peer interaction in Session 4: 3 of 9 opportunities had a NO entry (initial performance recorded in 6, teacher level judged in 6, peer level judged in 6)
 

@@ -1,6 +1,6 @@
 # QOD Entry Change Log
 
-Every entry that differs between what was first recorded and the current data (`QOD_S4_Airtable.csv`). 13 of 108 rows.
+Every entry that differs between what was first recorded and the current data (`QOD_S4_Airtable.csv`). 14 of 108 rows. One student's class was also corrected (see below).
 
 | # | Session | Student | Component | First recorded → now | Why |
 |---|---|---|---|---|---|
@@ -17,11 +17,15 @@ Every entry that differs between what was first recorded and the current data (`
 | 11 | 4 | S05 | Structured peer interaction | Teacher and peer level: 0 → NO; responses: Loop → NO | Initial performance was Not Recorded, so levels and responses must be NO |
 | 12 | 4 | S06 | Structured peer interaction | Teacher and peer level: 0 → NO; responses: Loop → NO | Initial performance was Not Recorded, so levels and responses must be NO |
 | 13 | 4 | S07 | Structured peer interaction | Teacher and peer level: 0 → NO; responses: Loop → NO | Initial performance was Not Recorded, so levels and responses must be NO |
+| 14 | 1 | S02 | Structured peer interaction | Teacher level: NO → 0; response: NO → Loop | The paper sheet shows no teacher help was given |
+
+**Class corrected.** S05's class was typed as OakB and is now OakA in all 12 rows. No rating or code changed. Difficulty events by class are now OakA 30 (5 students) and OakB 24 (4 students). They were OakB 32 and OakA 22.
 
 ## What these changes did to the counts
 
-* Teacher level judged: 89 to 91 of 108. Peer level judged: 91 to 90 of 108.
+* Teacher level judged: 89 to 92 of 108. Peer level judged: 91 to 90 of 108.
 * Difficulty events: the 2 that counted as "support not judged" now count as "no help recorded" (4 of 54 difficulty events had no help recorded; none had support not judged).
+* Opportunities with at least one NO entry in Session 1: 8 of 27 after row 14.
 * Opportunities with at least one NO entry in Session 4: 0 of 27 to 3 of 27.
 * Session 4 possible ranges: teacher support events 15 to 18, peer support events 3 to 6. The statement that peer support was lower in Session 4 under any assumption no longer holds.
 
