@@ -6,8 +6,8 @@ The Methodology points to these eleven appendices. Text in [brackets] still need
 | --- | --- |
 | B | The five behaviors and three-point scale used at the start of the year |
 | C | The start-of-year assessment |
-| E | The observation sheet, filled in with student codes to show how it is used |
-| F | A QOD worksheet |
+| E | The observation sheet, Version 4, filled in with student codes to show how it is used |
+| F | A QOD worksheet, with the student’s name covered. It uses an earlier name, Egg Defender, for the Egg Guard. |
 | G | An example of a QOD question and answers |
 | H | The rating scales and codes |
 | I | Slides used to explain the study to students |

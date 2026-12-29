@@ -110,7 +110,7 @@ Session 3 came after a holiday break, and there was not enough time left for pee
 
 In Session 3, I also introduced the theme before individual response, so that students would know what the orange questions were about and keep it in mind.
 
-Session 4 used the same worksheet structure and steps as Session 3, but the room had changed. The homeroom teacher had moved the desks from pairs into groups of four [in one class or both?]. Students still followed my seating chart, but two pairs now sat together. In one group, teasing delayed the start of the work, including writing names. Individual response took about 20 minutes instead of about 10. I ran out of time before I could observe three of the nine focal students in peer interaction.
+Session 4 used the same worksheet structure and steps as Session 3, but the room had changed. In both classes, the desks had been moved from pairs into groups of four. Students still followed my seating chart, but two pairs now sat together. The change was more disruptive in one class, where teasing in one group delayed the start of the work, including writing names. Individual response took about 20 minutes instead of about 10. I ran out of time before I could record three of the nine focal students in peer interaction.
 
 For these reasons, a difference between sessions may come from the stricter rule, the holiday break, the extra time, the different day, or the new desk arrangement, and not from a lasting change in the students.
 
