@@ -77,6 +77,8 @@ If you are both the teacher and the observer, you always know whether you helped
 
 **Step 4. Save it in [`2-Export-Data-and-Run`](https://github.com/VernonMui/qod-kit/tree/main/2-Export-Data-and-Run).** Give it a name with "QOD" or "Airtable" in it, such as [`QOD_S4_Airtable.csv`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/QOD_S4_Airtable.csv). Move older CSVs into a folder named `Archive` inside it (make the folder if it is not there). If two CSVs are in the folder, the script uses the most recently saved one and prints its name.
 
+**Before you put a new CSV on GitHub,** protect the notes. GitHub is public. In a copy of the file, replace each note in the Factual Notes column with `Note kept private`, and leave the empty cells empty. Upload only that copy. The counts will not change.
+
 ## Part D. Run the script
 
 **Step 5.** In VS Code, open the [`2-Export-Data-and-Run`](https://github.com/VernonMui/qod-kit/tree/main/2-Export-Data-and-Run) folder, click [`generate_qod_report_v9.py`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py), and click the Run button (the triangle, top right). *You should see* in the terminal: "Using data file: ...", "Output package written to: ...", and "Researcher checks: N entries flagged."

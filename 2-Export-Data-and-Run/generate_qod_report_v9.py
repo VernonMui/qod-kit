@@ -57,9 +57,9 @@ SESSIONS_PRACTICED_BEFORE_RECORDING = 5
 # Edit these to describe your own routine.
 COMPONENT_STEPS = {
     "Individual response": [
-        "Select a response from the previously practiced book response.",
-        "Transcribe the selected response onto the worksheet.",
-        "Extend the response with additional detail while keeping its core meaning.",
+        "Copy the practiced answer to the day's question onto the blue lines.",
+        "Fill in the blank that extends the answer, copying from the word bank or using an idea of their own.",
+        "Answer the three orange questions about the theme (2A to 2C), each with its own word bank.",
     ],
     "Synthesis": [
         "Choose one Orange answer.",
@@ -81,6 +81,11 @@ REPORT_MODE = "full"
 CUSTOM_SECTIONS = [1, 2, 3]
 SHORT_SECTIONS = [1, 2, 3, 7]
 MAKE_HTML = True   # also write the printable web page with charts
+
+# True  = the results count your notes but do not print their wording (use this for anything you put on GitHub).
+# False = the results print every note as written (use this only for a private copy on your own computer).
+HIDE_NOTE_TEXT = True
+PRIVATE_NOTE = "Note kept private"
 
 SCRIPT_VERSION = "v9"
 OUTPUT_NAME = f"QOD_Teacher_Report_{SCRIPT_VERSION}.md"
@@ -112,6 +117,8 @@ SECTION_INFO = {
     7: ("Questions to consider", "The most important questions from this report, gathered in one place."),
     8: ("Observer notes", "The notes as recorded, for you to read."),
 }
+if HIDE_NOTE_TEXT:
+    SECTION_INFO[8] = ("Observer notes", "How many notes were recorded. Their wording is kept private.")
 
 # Purpose, weight, and risk of each section. Printed in the "How to read" table and under each section heading.
 SECTION_META = {
@@ -553,6 +560,12 @@ READING_KEYS = {
         "cannot": "Nothing here is coded or analyzed. The notes are for the reader to review.",
     },
 }
+if HIDE_NOTE_TEXT:
+    READING_KEYS[8] = {
+        "shows": "How many observer notes were recorded.",
+        "read": "The wording is kept private to protect the students. The observer can read the notes in Airtable.",
+        "cannot": "What the notes say.",
+    }
 
 
 def reading_key(num):
@@ -949,6 +962,11 @@ def section_notes(opps, comps):
         return out
 
     noted = [o for o in opps if o["note"]]
+    if HIDE_NOTE_TEXT:
+        on_diff = sum(1 for o in noted if o["diff_codes"])
+        lines += [f"* Notes were recorded for {len(noted)} opportunities: {on_diff} on difficulty events and "
+                  f"{len(noted) - on_diff} on opportunities with no difficulty coded.", ""]
+        return lines
     lines.extend(group("Notes on difficulty events", [o for o in noted if o["diff_codes"]]))
     lines.extend(group("Notes on opportunities with no difficulty coded", [o for o in noted if not o["diff_codes"]]))
     return lines
@@ -1058,7 +1076,9 @@ def section_questions(opps, all_s, comp_s, comps, n_students):
         lines.append(f"* **{i}. {item['label']}.** {item['head']}")
         lines.append(f"  * **Question:** {item['question']}")
         if item["notes"] is not None:
-            if item["notes"]:
+            if item["notes"] and HIDE_NOTE_TEXT:
+                lines.append(f"  * **Your notes on these events ({len(item['notes'])}):** kept private. Read them in Airtable.")
+            elif item["notes"]:
                 lines.append(f"  * **Your notes on these events ({len(item['notes'])}), as recorded:**")
                 for o in item["notes"]:
                     lines.append(f"  * {o['student']} ({o['session']}): {o['note']}")
@@ -1564,7 +1584,7 @@ def build_datasheet(opps, sessions, csv_name):
                 f'<td{tno}>{_xml(o["t_str"])}</td><td class="c">{_xml(",".join(o["t_funcs_raw"]))}</td>'
                 f'<td class="c">{_xml(resp(o["t_resp"]))}</td>'
                 f'<td{pno}>{_xml(o["p_str"])}</td><td class="c">{_xml(",".join(o["p_funcs_raw"]))}</td>'
-                f'<td class="c">{_xml(resp(o["p_resp"]))}</td><td class="note">{_xml(o["note"])}</td></tr>'
+                f'<td class="c">{_xml(resp(o["p_resp"]))}</td><td class="note">{_xml(PRIVATE_NOTE if o["note"] and HIDE_NOTE_TEXT else o["note"])}</td></tr>'
             )
         out.append("</table>")
     out.append("</body></html>")

@@ -34,9 +34,11 @@ QOD began as my school’s name for a daily warm-up and semester formative asses
 
 | Component | What students do | What they must manage | What they decide |
 | --- | --- | --- | --- |
-| Individual response | Choose a practiced response, copy it, and extend it with more detail | Understanding the prompt and using the word bank | Which response to use and what detail to add |
-| Synthesis | Combine their own response with another one in complete sentences | Keeping the relevant information and comparing responses | Which response to add |
+| Individual response | Copy the answer they practiced during the week, extend it by filling in a blank, and answer three questions about the theme | Understanding each question and using the word banks | Whether to copy an idea from the word bank or use their own |
+| Synthesis | Write the practiced answer and one of their three theme answers together as complete sentences | Keeping the relevant information and comparing responses | Which theme answer to add |
 | Structured peer interaction | Share sentences with a partner, say whether they are the same or different, and ask and answer follow-up questions | Blue and purple roles, speaking order, listening, and clockwise rotation | How to respond within the set structure |
+
+The worksheet has two pages (see Appendix F). Page 1 is for individual response. The practiced answer and its extension are in blue, and the three theme questions (2A to 2C) are in orange, each with its own word bank. Page 2 is for synthesis and also guides students through peer interaction.
 
 A familiar routine can still be demanding. Students may know that they must write a response first, but the question is new. They may know that they must combine responses, but the information is different. They may know the speaking order, but they still have to listen, respond, and move while each partner says something new.
 
@@ -92,6 +94,8 @@ In this study, independent task management means carrying out a step without add
 
 I observed four sessions between October and December. I was both the teacher and the only observer, and I recorded during the lesson. The first three sessions also served as a pilot of the instrument, and all four are included in the analysis. I revised the sheet between sessions, and all four sessions are reported with the final set of categories. In each opportunity, I noted how the student began, what difficulty I could see, who helped, and what happened next. When I saw an incorrect action, I could give a brief reminder and record whether the student corrected it. I used factual notes for anything the codes could not describe, including the order of events when both the teacher and a classmate helped.
 
+I did not set a timer, because the sheet rates how students carried out each step and not how quickly they finished. When about 80 to 90% of the class had finished, I told students that they had two minutes left before we moved on.
+
 One purpose of the observations was to examine the peer help that occurs naturally in the routine. The roles, speaking order, and rotation were part of the routine, but helping a classmate was not. I did not teach students to help each other, tell them that I was looking for it, or encourage it for the observations. Doing so could have changed how often they asked for or gave help, and what kind of help I saw.
 
 ## Differences between the recorded sessions
@@ -104,7 +108,11 @@ Before peer interaction in Session 2, I walked the path from one station to the 
 
 Session 3 came after a holiday break, and there was not enough time left for peer interaction. I continued that part at the start of a lesson on another day so that I could observe all of the focal students. I did this with both classes, and only for Session 3. It is the main reason the records for that session are more complete.
 
-For these reasons, a difference between sessions may come from the stricter rule, the holiday break, the extra time, or the different day, and not from a lasting change in the students.
+In Session 3, I also introduced the theme before individual response, so that students would know what the orange questions were about and keep it in mind.
+
+Session 4 used the same worksheet structure and steps as Session 3, but the room had changed. The homeroom teacher had moved the desks from pairs into groups of four [in one class or both?]. Students still followed my seating chart, but two pairs now sat together. In one group, teasing delayed the start of the work, including writing names. Individual response took about 20 minutes instead of about 10. I ran out of time before I could observe three of the nine focal students in peer interaction.
+
+For these reasons, a difference between sessions may come from the stricter rule, the holiday break, the extra time, the different day, or the new desk arrangement, and not from a lasting change in the students.
 
 ## Data analysis
 
