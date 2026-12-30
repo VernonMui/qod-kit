@@ -82,9 +82,9 @@ CUSTOM_SECTIONS = [1, 2, 3]
 SHORT_SECTIONS = [1, 2, 3, 7]
 MAKE_HTML = True   # also write the printable web page with charts
 
-# True  = the results count your notes but do not print their wording (use this for anything you put on GitHub).
-# False = the results print every note as written (use this only for a private copy on your own computer).
-HIDE_NOTE_TEXT = True
+# False = the results print every note as it appears in the CSV.
+# True  = the results count your notes but do not print their wording.
+HIDE_NOTE_TEXT = False
 PRIVATE_NOTE = "Note kept private"
 
 SCRIPT_VERSION = "v9"

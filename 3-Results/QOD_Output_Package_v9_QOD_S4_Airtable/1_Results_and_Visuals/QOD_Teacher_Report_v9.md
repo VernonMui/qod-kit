@@ -241,11 +241,31 @@ These are the most important questions raised by this report, gathered in one pl
 
 * **1. Most frequent recurring difficulty.** In Individual response, 14 of 23 (61%) difficulty events were coded U (possible misunderstanding of the instruction), and U appeared in 4 of 4 sessions.
   * **Question:** Do your notes on these events say which step of Individual response the student struggled with? The steps are: (1) Copy the practiced answer to the day's question onto the blue lines. (2) Fill in the blank that extends the answer, copying from the word bank or using an idea of their own. (3) Answer the three orange questions about the theme (2A to 2C), each with its own word bank.
-  * **Your notes on these events (13):** kept private. Read them in Airtable.
+  * **Your notes on these events (13), as recorded:**
+  * S05 (Session 1): Delay performance. No work produced.
+  * S09 (Session 1): Didn't proceed to page 2.
+  * S03 (Session 2): Misunderstanding sentence’s grammar.
+  * S04 (Session 2): Misunderstood which of the two blue sentence clauses is where to write the book answer they wrote before and the new one that involves the word bank.
+  * S05 (Session 2): She wrote her friend’s name.
+  * S06 (Session 2): She completed it by looking at a peer’s paper.
+  * S07 (Session 2): No production. Unable to copy previously-written book-response onto the designated writing space instructed to copy to on the QOD worksheet.
+  * S01 (Session 3): Wrote question in the blue sentence writing area.
+  * S02 (Session 3): Misunderstood content
+  * S03 (Session 3): Misunderstood content of what "where" means.
+  * S05 (Session 3): Delay in response.
+  * S07 (Session 3): Delayed start. Turned around. After assist, he said thanks to me.
+  * S08 (Session 4): Note kept private
 
 * **2. Another recurring difficulty.** In Structured peer interaction, 14 of 16 difficulty events were coded P (following the procedure or sequence), and P appeared in 4 of 4 sessions.
   * **Question:** Do your notes on these events say which step of Structured peer interaction the student struggled with? The steps are: (1) Present the written sentences to a partner in the assigned speaking role. (2) Respond to the partner's sentences by stating similarity or difference, using the provided sentence frames. (3) Ask two follow-up questions, one of them an Orange question, and answer the partner's questions.
-  * **Your notes on these events (7):** kept private. Read them in Airtable.
+  * **Your notes on these events (7), as recorded:**
+  * S05 (Session 2): Peer assist point to order-hint. "Still had questions with peer".
+  * S01 (Session 3): Wrong order role. Read question first instead of sharing sentence first.
+  * S05 (Session 3): Note kept private
+  * S06 (Session 3): Slow to respond. Overwhelmed. Doesn't respond to finger-pointed hints.
+  * S01 (Session 4): High struggle. The procedure order was explained and practiced once, and she didn’t demonstrate adjustment to the correct procedure by the second observation.
+  * S02 (Session 4): Initially wrong order by asking first when they should say their answer first. He did excellent with support, asking two corner questions without prompting him.
+  * S08 (Session 4): Cheered up, helping others' procedural order.
 
 * **3. After help.** Help was followed by partial or no completion in Individual response (6 of 21), Synthesis (5 of 14), and Structured peer interaction (9 of 16) support events with an observed response.
   * **Question:** What remained unfinished after help? Do your notes name the same step each time?
@@ -256,11 +276,85 @@ These are the most important questions raised by this report, gathered in one pl
 
 > **Purpose:** Shows the observer's own words, for context the codes cannot hold. **Weight:** High. **Risk:** Notes are not coded or analyzed here, and they may include the observer's own reading.
 
-* **What this shows:** How many observer notes were recorded.
-* **How to read it:** The wording is kept private to protect the students. The observer can read the notes in Airtable.
-* **What it cannot tell you:** What the notes say.
+* **What this shows:** The observer's notes, as written.
+* **How to read it:** Notes on difficulty events come first. Notes on opportunities with no difficulty coded follow; these often describe pace, strengths, or helping others. Notes may include the observer's own reading.
+* **What it cannot tell you:** Nothing here is coded or analyzed. The notes are for the reader to review.
 
-* Notes were recorded for 54 opportunities: 40 on difficulty events and 14 on opportunities with no difficulty coded.
+### Notes on difficulty events
+
+**Individual response**
+
+* S02 (Session 1; difficulty codes: P): Took a long time to complete. Last to finish.
+* S05 (Session 1; difficulty codes: E,U): Delay performance. No work produced.
+* S06 (Session 1; difficulty codes: E,O): Not understanding content meaning. Writing incomplete sentences.
+* S07 (Session 1; difficulty codes: E): Not sufficient detail.
+* S09 (Session 1; difficulty codes: U): Didn't proceed to page 2.
+* S03 (Session 2; difficulty codes: U): Misunderstanding sentence’s grammar.
+* S04 (Session 2; difficulty codes: U): Misunderstood which of the two blue sentence clauses is where to write the book answer they wrote before and the new one that involves the word bank.
+* S05 (Session 2; difficulty codes: O,U): She wrote her friend’s name.
+* S06 (Session 2; difficulty codes: E,P,U): She completed it by looking at a peer’s paper.
+* S07 (Session 2; difficulty codes: E,P,U): No production. Unable to copy previously-written book-response onto the designated writing space instructed to copy to on the QOD worksheet.
+* S01 (Session 3; difficulty codes: U): Wrote question in the blue sentence writing area.
+* S02 (Session 3; difficulty codes: U): Misunderstood content
+* S03 (Session 3; difficulty codes: U): Misunderstood content of what "where" means.
+* S05 (Session 3; difficulty codes: E,P,U): Delay in response.
+* S06 (Session 3; difficulty codes: E): Takes a long time. Incomplete work.
+* S07 (Session 3; difficulty codes: E,U): Delayed start. Turned around. After assist, he said thanks to me.
+* S01 (Session 4; difficulty codes: E): Delayed, but completed it alone. As a comprehension strategy, she read the orange questions aloud to her peers. A peer showed S01 her orange answers and S01 copied some material but grasped what kind of material is expected.
+* S02 (Session 4; difficulty codes: E,P): Delayed response due to being off-task, followed by asking how to do it.
+* S04 (Session 4; difficulty codes: E): Sitting with certain peers cause slight delay of engagement.
+* S08 (Session 4; difficulty codes: O,P,U): Note kept private
+* S09 (Session 4; difficulty codes: E,P): Delay after support by pointing to the next step, but eventually completed it. Filled out page 1, accidently skipping first empty space.
+
+**Synthesis**
+
+* S05 (Session 1; difficulty codes: O): She is thinking about what to write for very long time. Processing. Quiet
+* S06 (Session 1; difficulty codes: O): Didn't proceed to page 2
+* S08 (Session 1; difficulty codes: U): Confused with instructions.
+* S06 (Session 2; difficulty codes: P,U): Looking at a partner’s paper.
+* S07 (Session 2; difficulty codes: P): No production until peer-interaction through another peer’s assistance.
+* S05 (Session 3; difficulty codes: O,U): Two peers helped her
+* S06 (Session 3; difficulty codes: E): Incomplete; roll-over from individual response.
+* S07 (Session 3; difficulty codes: E,U): Slow, but finished quickly at the end as we transitioned to Peer-interaction.
+* S01 (Session 4; difficulty codes: O): Delayed. I explained all the steps and how to find her answers.
+* S02 (Session 4; difficulty codes: P): Wrong order: blue says blue answer, not asks the question.
+* S08 (Session 4; difficulty codes: O): Note kept private
+
+**Structured peer interaction**
+
+* S05 (Session 1; difficulty codes: O): She just kind of froze. She went back to her sitting desk and rewrote her answers.
+* S05 (Session 2; difficulty codes: P): Peer assist point to order-hint. "Still had questions with peer".
+* S01 (Session 3; difficulty codes: P,U): Wrong order role. Read question first instead of sharing sentence first.
+* S05 (Session 3; difficulty codes: P,U): Note kept private
+* S06 (Session 3; difficulty codes: P,U): Slow to respond. Overwhelmed. Doesn't respond to finger-pointed hints.
+* S01 (Session 4; difficulty codes: P): High struggle. The procedure order was explained and practiced once, and she didn’t demonstrate adjustment to the correct procedure by the second observation.
+* S02 (Session 4; difficulty codes: P): Initially wrong order by asking first when they should say their answer first. He did excellent with support, asking two corner questions without prompting him.
+* S08 (Session 4; difficulty codes: P): Cheered up, helping others' procedural order.
+
+### Notes on opportunities with no difficulty coded
+
+**Individual response**
+
+* S01 (Session 1; difficulty codes: none): Leadership: support and guiding others.
+* S08 (Session 2; difficulty codes: none): Slow production.
+* S04 (Session 3; difficulty codes: none): Quiet
+* S08 (Session 3; difficulty codes: none): A little slow, steady paced.
+* S09 (Session 3; difficulty codes: none): Takes time to read and understand the parameters, then completes it.
+* S03 (Session 4; difficulty codes: none): Quickly finished within minutes.
+
+**Synthesis**
+
+* S03 (Session 1; difficulty codes: none): Independent
+* S08 (Session 3; difficulty codes: none): Steady paced.
+* S03 (Session 4; difficulty codes: none): Quickly finished a minute.
+* S04 (Session 4; difficulty codes: none): Quickly done.
+
+**Structured peer interaction**
+
+* S04 (Session 1; difficulty codes: none): Note kept private
+* S08 (Session 3; difficulty codes: none): Leadership: tutoring and helping others.
+* S03 (Session 4; difficulty codes: none): Well done.
+* S09 (Session 4; difficulty codes: none): Guided other students' procedures.
 
 ---
 **Footer:** This report presents descriptive observations from a small focal sample. Observations were recorded live by the teacher-researcher, as the only observer, and were not independently checked for inter-rater agreement. Recorded events do not necessarily represent different students. Performance, support, and response ratings are reported as separate ordinal categories and are not combined into averages or composite scores. Thresholds are reporting conventions, not statistical tests. Observed patterns do not establish the causes of student actions or difficulties.
