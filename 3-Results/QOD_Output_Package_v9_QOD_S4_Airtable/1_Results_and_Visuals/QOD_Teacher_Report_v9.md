@@ -254,14 +254,14 @@ These are the most important questions raised by this report, gathered in one pl
   * S03 (Session 3): Misunderstood content of what "where" means.
   * S05 (Session 3): Delay in response.
   * S07 (Session 3): Delayed start. Turned around. After assist, he said thanks to me.
-  * S08 (Session 4): Note kept private
+  * S08 (Session 4): Wrote blue answer then scratched it out, wasting time, incomplete for awhile. Bad mood today.
 
 * **2. Another recurring difficulty.** In Structured peer interaction, 14 of 16 difficulty events were coded P (following the procedure or sequence), and P appeared in 4 of 4 sessions.
   * **Question:** Do your notes on these events say which step of Structured peer interaction the student struggled with? The steps are: (1) Present the written sentences to a partner in the assigned speaking role. (2) Respond to the partner's sentences by stating similarity or difference, using the provided sentence frames. (3) Ask two follow-up questions, one of them an Orange question, and answer the partner's questions.
   * **Your notes on these events (7), as recorded:**
   * S05 (Session 2): Peer assist point to order-hint. "Still had questions with peer".
   * S01 (Session 3): Wrong order role. Read question first instead of sharing sentence first.
-  * S05 (Session 3): Note kept private
+  * S05 (Session 3): Doesn't read simple directions on the QOD paper. She's very dependent. Doesn't respond to hints.
   * S06 (Session 3): Slow to respond. Overwhelmed. Doesn't respond to finger-pointed hints.
   * S01 (Session 4): High struggle. The procedure order was explained and practiced once, and she didn’t demonstrate adjustment to the correct procedure by the second observation.
   * S02 (Session 4): Initially wrong order by asking first when they should say their answer first. He did excellent with support, asking two corner questions without prompting him.
@@ -303,7 +303,7 @@ These are the most important questions raised by this report, gathered in one pl
 * S01 (Session 4; difficulty codes: E): Delayed, but completed it alone. As a comprehension strategy, she read the orange questions aloud to her peers. A peer showed S01 her orange answers and S01 copied some material but grasped what kind of material is expected.
 * S02 (Session 4; difficulty codes: E,P): Delayed response due to being off-task, followed by asking how to do it.
 * S04 (Session 4; difficulty codes: E): Sitting with certain peers cause slight delay of engagement.
-* S08 (Session 4; difficulty codes: O,P,U): Note kept private
+* S08 (Session 4; difficulty codes: O,P,U): Wrote blue answer then scratched it out, wasting time, incomplete for awhile. Bad mood today.
 * S09 (Session 4; difficulty codes: E,P): Delay after support by pointing to the next step, but eventually completed it. Filled out page 1, accidently skipping first empty space.
 
 **Synthesis**
@@ -318,14 +318,14 @@ These are the most important questions raised by this report, gathered in one pl
 * S07 (Session 3; difficulty codes: E,U): Slow, but finished quickly at the end as we transitioned to Peer-interaction.
 * S01 (Session 4; difficulty codes: O): Delayed. I explained all the steps and how to find her answers.
 * S02 (Session 4; difficulty codes: P): Wrong order: blue says blue answer, not asks the question.
-* S08 (Session 4; difficulty codes: O): Note kept private
+* S08 (Session 4; difficulty codes: O): Refused to write more than minimal or one-word answers. Bad mood. Delayed start and progress.
 
 **Structured peer interaction**
 
 * S05 (Session 1; difficulty codes: O): She just kind of froze. She went back to her sitting desk and rewrote her answers.
 * S05 (Session 2; difficulty codes: P): Peer assist point to order-hint. "Still had questions with peer".
 * S01 (Session 3; difficulty codes: P,U): Wrong order role. Read question first instead of sharing sentence first.
-* S05 (Session 3; difficulty codes: P,U): Note kept private
+* S05 (Session 3; difficulty codes: P,U): Doesn't read simple directions on the QOD paper. She's very dependent. Doesn't respond to hints.
 * S06 (Session 3; difficulty codes: P,U): Slow to respond. Overwhelmed. Doesn't respond to finger-pointed hints.
 * S01 (Session 4; difficulty codes: P): High struggle. The procedure order was explained and practiced once, and she didn’t demonstrate adjustment to the correct procedure by the second observation.
 * S02 (Session 4; difficulty codes: P): Initially wrong order by asking first when they should say their answer first. He did excellent with support, asking two corner questions without prompting him.
@@ -351,7 +351,7 @@ These are the most important questions raised by this report, gathered in one pl
 
 **Structured peer interaction**
 
-* S04 (Session 1; difficulty codes: none): Note kept private
+* S04 (Session 1; difficulty codes: none): Issue with rotation: Students not rotating to him because no one wants to be at his station.
 * S08 (Session 3; difficulty codes: none): Leadership: tutoring and helping others.
 * S03 (Session 4; difficulty codes: none): Well done.
 * S09 (Session 4; difficulty codes: none): Guided other students' procedures.

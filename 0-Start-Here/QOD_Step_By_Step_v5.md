@@ -77,7 +77,7 @@ If you are both the teacher and the observer, you always know whether you helped
 
 **Step 4. Save it in [`2-Export-Data-and-Run`](https://github.com/VernonMui/qod-kit/tree/main/2-Export-Data-and-Run).** Give it a name with "QOD" or "Airtable" in it, such as [`QOD_S4_Airtable.csv`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/QOD_S4_Airtable.csv). Move older CSVs into a folder named `Archive` inside it (make the folder if it is not there). If two CSVs are in the folder, the script uses the most recently saved one and prints its name.
 
-**Before you put a new CSV on GitHub,** read the notes. GitHub is public. In a copy of the file, replace any note that could identify or hurt a student with `Note kept private`, and leave the empty cells empty. Upload only that copy. The counts will not change.
+**Before you put a new CSV on GitHub,** read the notes. GitHub is public, so check that no note contains a student's name.
 
 ## Part D. Run the script
 

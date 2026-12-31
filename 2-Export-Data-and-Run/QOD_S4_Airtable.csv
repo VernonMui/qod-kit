@@ -1,4 +1,4 @@
-Opportunities,Session,Student,Component,Initial Performance,Observable Difficulty,Teacher Support Level,Teacher Support Function,Teacher Response After Support,Peer Support Level,Peer Support Function,Peer Response After Support,Factual Notes,Teacher event,Peer event,Assistance status,"Below 2, no assistance",Difficulty Observed,Unsupported Difficulty,Entry check,Class
+﻿Opportunities,Session,Student,Component,Initial Performance,Observable Difficulty,Teacher Support Level,Teacher Support Function,Teacher Response After Support,Peer Support Level,Peer Support Function,Peer Response After Support,Factual Notes,Teacher event,Peer event,Assistance status,"Below 2, no assistance",Difficulty Observed,Unsupported Difficulty,Entry check,Class
 Session 1 - S01 - Individual response,Session 1,S01,Individual response,2,,0,,Loop,0,,Loop,Leadership: support and guiding others.,0,0,No assistance,0,0,0,OK,G3 OakA
 Session 1 - S02 - Individual response,Session 1,S02,Individual response,1,P,1,P,2,0,,Loop,Took a long time to complete. Last to finish.,1,0,Assistance,0,1,0,OK,G3 OakA
 Session 1 - S03 - Individual response,Session 1,S03,Individual response,2,,0,,Loop,0,,Loop,,0,0,No assistance,0,0,0,OK,G3 OakA
@@ -20,7 +20,7 @@ Session 1 - S09 - Synthesis,Session 1,S09,Synthesis,Not Recorded,,NO,,NO,NO,,NO,
 Session 1 - S01 - Structured peer interaction,Session 1,S01,Structured peer interaction,2,,0,,Loop,0,,Loop,,0,0,No assistance,0,0,0,OK,G3 OakA
 Session 1 - S02 - Structured peer interaction,Session 1,S02,Structured peer interaction,0,P,0,,Loop,2,,1,,0,1,Assistance,0,1,0,REVIEW: peer function blank (fine if it could not be observed),G3 OakA
 Session 1 - S03 - Structured peer interaction,Session 1,S03,Structured peer interaction,2,,0,,Loop,0,,Loop,,0,0,No assistance,0,0,0,OK,G3 OakA
-Session 1 - S04 - Structured peer interaction,Session 1,S04,Structured peer interaction,2,,NO,,NO,NO,,NO,Note kept private,0,0,Unable to judge,0,0,0,OK,G3 OakA
+Session 1 - S04 - Structured peer interaction,Session 1,S04,Structured peer interaction,2,,NO,,NO,NO,,NO,Issue with rotation: Students not rotating to him because no one wants to be at his station.,0,0,Unable to judge,0,0,0,OK,G3 OakA
 Session 1 - S05 - Structured peer interaction,Session 1,S05,Structured peer interaction,1,O,1,M,NO,0,,Loop,She just kind of froze. She went back to her sitting desk and rewrote her answers.,1,0,Assistance,0,1,0,OK,G3 OakA
 Session 1 - S06 - Structured peer interaction,Session 1,S06,Structured peer interaction,Not Recorded,,NO,,NO,NO,,NO,,0,0,Unable to judge,0,0,0,OK,G3 OakB
 Session 1 - S07 - Structured peer interaction,Session 1,S07,Structured peer interaction,Not Recorded,,NO,,NO,NO,,NO,,0,0,Unable to judge,0,0,0,OK,G3 OakB
@@ -75,7 +75,7 @@ Session 3 - S01 - Structured peer interaction,Session 3,S01,Structured peer inte
 Session 3 - S02 - Structured peer interaction,Session 3,S02,Structured peer interaction,1,P,2,P,2,0,,Loop,,1,0,Assistance,0,1,0,OK,G3 OakA
 Session 3 - S03 - Structured peer interaction,Session 3,S03,Structured peer interaction,2,,0,,Loop,0,,Loop,,0,0,No assistance,0,0,0,OK,G3 OakA
 Session 3 - S04 - Structured peer interaction,Session 3,S04,Structured peer interaction,1,P,1,P,2,0,,Loop,,1,0,Assistance,0,1,0,OK,G3 OakA
-Session 3 - S05 - Structured peer interaction,Session 3,S05,Structured peer interaction,1,"U,P",2,"T,P,L",0,0,,Loop,Note kept private,1,0,Assistance,0,1,0,OK,G3 OakA
+Session 3 - S05 - Structured peer interaction,Session 3,S05,Structured peer interaction,1,"U,P",2,"T,P,L",0,0,,Loop,Doesn't read simple directions on the QOD paper. She's very dependent. Doesn't respond to hints.,1,0,Assistance,0,1,0,OK,G3 OakA
 Session 3 - S06 - Structured peer interaction,Session 3,S06,Structured peer interaction,2,"U,P",2,"T,P",0,1,"T,L",0,Slow to respond. Overwhelmed. Doesn't respond to finger-pointed hints.,1,1,Assistance,0,1,0,OK,G3 OakB
 Session 3 - S07 - Structured peer interaction,Session 3,S07,Structured peer interaction,0,,0,,Loop,0,,Loop,,0,0,No assistance,1,0,0,OK,G3 OakB
 Session 3 - S08 - Structured peer interaction,Session 3,S08,Structured peer interaction,2,,0,,Loop,0,,Loop,Leadership: tutoring and helping others.,0,0,No assistance,0,0,0,OK,G3 OakB
@@ -87,7 +87,7 @@ Session 4 - S04 - Individual response,Session 4,S04,Individual response,1,E,1,E,
 Session 4 - S05 - Individual response,Session 4,S05,Individual response,2,,0,,Loop,0,,Loop,,0,0,No assistance,0,0,0,OK,G3 OakA
 Session 4 - S06 - Individual response,Session 4,S06,Individual response,2,,0,,Loop,0,,Loop,,0,0,No assistance,0,0,0,OK,G3 OakB
 Session 4 - S07 - Individual response,Session 4,S07,Individual response,1,P,1,P,2,0,,Loop,,1,0,Assistance,0,1,0,OK,G3 OakB
-Session 4 - S08 - Individual response,Session 4,S08,Individual response,0,"U,P,O",2,"T,M,E",NO,0,,Loop,Note kept private,1,0,Assistance,0,1,0,OK,G3 OakB
+Session 4 - S08 - Individual response,Session 4,S08,Individual response,0,"U,P,O",2,"T,M,E",NO,0,,Loop,"Wrote blue answer then scratched it out, wasting time, incomplete for awhile. Bad mood today.",1,0,Assistance,0,1,0,OK,G3 OakB
 Session 4 - S09 - Individual response,Session 4,S09,Individual response,1,"P,E",1,"T,M",1,0,,Loop,"Delay after support by pointing to the next step, but eventually completed it. Filled out page 1, accidently skipping first empty space.",1,0,Assistance,0,1,0,OK,G3 OakB
 Session 4 - S01 - Synthesis,Session 4,S01,Synthesis,1,O,2,"T,M",2,1,M,0,Delayed. I explained all the steps and how to find her answers.,1,1,Assistance,0,1,0,OK,G3 OakA
 Session 4 - S02 - Synthesis,Session 4,S02,Synthesis,1,P,2,P,2,0,,Loop,"Wrong order: blue says blue answer, not asks the question.",1,0,Assistance,0,1,0,OK,G3 OakA
@@ -96,7 +96,7 @@ Session 4 - S04 - Synthesis,Session 4,S04,Synthesis,2,,0,,Loop,0,,Loop,Quickly d
 Session 4 - S05 - Synthesis,Session 4,S05,Synthesis,2,,0,,Loop,0,,Loop,,0,0,No assistance,0,0,0,OK,G3 OakA
 Session 4 - S06 - Synthesis,Session 4,S06,Synthesis,1,E,1,E,2,0,,Loop,,1,0,Assistance,0,1,0,OK,G3 OakB
 Session 4 - S07 - Synthesis,Session 4,S07,Synthesis,2,,0,,Loop,0,,Loop,,0,0,No assistance,0,0,0,OK,G3 OakB
-Session 4 - S08 - Synthesis,Session 4,S08,Synthesis,1,O,1,"M,L",NO,0,,Loop,Note kept private,1,0,Assistance,0,1,0,OK,G3 OakB
+Session 4 - S08 - Synthesis,Session 4,S08,Synthesis,1,O,1,"M,L",NO,0,,Loop,Refused to write more than minimal or one-word answers. Bad mood. Delayed start and progress.,1,0,Assistance,0,1,0,OK,G3 OakB
 Session 4 - S09 - Synthesis,Session 4,S09,Synthesis,1,E,1,"M,E",2,0,,Loop,,1,0,Assistance,0,1,0,OK,G3 OakB
 Session 4 - S01 - Structured peer interaction,Session 4,S01,Structured peer interaction,2,P,2,P,0,0,,Loop,"High struggle. The procedure order was explained and practiced once, and she didn’t demonstrate adjustment to the correct procedure by the second observation.",1,0,Assistance,0,1,0,OK,G3 OakA
 Session 4 - S02 - Structured peer interaction,Session 4,S02,Structured peer interaction,1,P,2,P,2,0,,Loop,"Initially wrong order by asking first when they should say their answer first. He did excellent with support, asking two corner questions without prompting him. ",1,0,Assistance,0,1,0,OK,G3 OakA
