@@ -32,7 +32,7 @@ window.SITE = {
     "Project-Knowledge": ["qod_working_reference_guide", "QOD_Project_Instructions", "Literature Review",
                           "qod_report_questions_scenarios", "qod_paper_reporting_process",
                           "qod_issue_guide", "qod_how_to_analyze", "qod_evolution"],
-    "Thesis": ["Introduction/", "Methodology/", "Results/", "Analysis/", "Results_and_Analysis_Merged/", "Discussion/", "Appendices/"]
+    "Thesis": ["Introduction/", "Methodology/", "Results_Combined/", "Results/", "Analysis/", "Discussion/", "Appendices/"]
   },
 
   /* The recommended reading order inside each results package (from its Start Here page):
@@ -74,9 +74,9 @@ window.SITE = {
     "qod_paper_reporting_process": "How to make the same report by hand from the paper sheets.",
     "qod_evolution": "How QOD changed from October to December, with the noteworthy moments.",
     "QOD_Methodology_Chapter": "Methodology chapter: how the study was done.",
-    "QOD_Results_Chapter_APA": "Results chapter for the thesis: what was found, with APA tables and figures.",
-    "QOD_Analysis_Chapter_APA": "Analysis chapter for the thesis: the components, sessions, and students compared.",
-    "QOD_Results_and_Analysis_Merged_APA": "Results and Analysis in one chapter, for easier reading. The thesis uses the separate chapters.",
+    "QOD_Results_Chapter_APA": "Separate version, part 1: the results only. Use it if the program asks for two chapters.",
+    "QOD_Analysis_Chapter_APA": "Separate version, part 2: the analysis only. Use it if the program asks for two chapters.",
+    "QOD_Results_Combined_APA": "The Results chapter: results and analysis together, with classroom examples and color graphs.",
     "QOD_Appendices": "Appendices A to N. Some pictures are kept in the thesis.",
     "qod_how_to_analyze_class_sheet": "How to read the one-page class sheet and write about it, panel by panel.",
     "qod_discussion_draft": "Discussion chapter draft: what the findings may mean."
@@ -116,6 +116,6 @@ window.SITE = {
     "Thesis/Introduction/qod_introduction_draft_v1.md",
     "Thesis/Methodology/QOD_Methodology_Chapter_v2.md",
     "Thesis/Results/QOD_Results_Chapter_APA_v1.md",
-    "Thesis/Results_and_Analysis_Merged/QOD_Results_and_Analysis_Merged_APA_v1.md"
+    "Thesis/Results_Combined/QOD_Results_Combined_APA_v2.md"
   ]
 };

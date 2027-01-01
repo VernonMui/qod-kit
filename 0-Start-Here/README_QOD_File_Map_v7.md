@@ -44,7 +44,7 @@ qod-kit/
     Appendices/QOD_Appendices_v2.md
     Analysis/QOD_Analysis_Chapter_APA_v1.md (and .docx)
     Results/QOD_Results_Chapter_APA_v1.md (and .docx)
-    Results_and_Analysis_Merged/QOD_Results_and_Analysis_Merged_APA_v1.md (and .docx)
+    Results_Combined/QOD_Results_Combined_APA_v2.md (and .docx)
     Discussion/qod_discussion_draft_v5.md
 ```
 
@@ -72,9 +72,9 @@ qod-kit/
 | [`qod_introduction_draft_v1.md`](../Thesis/Introduction/qod_introduction_draft_v1.md) | Introduction chapter | The Introduction text | [`Thesis/Introduction/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Introduction) |
 | [`QOD_Methodology_Chapter_v2.md`](../Thesis/Methodology/QOD_Methodology_Chapter_v2.md) | Methodology chapter | The Methodology text. Consent details are in the thesis | [`Thesis/Methodology/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Methodology) |
 | [`QOD_Appendices_v2.md`](../Thesis/Appendices/QOD_Appendices_v2.md) | Appendices A to N | What each appendix shows. Some pictures are kept in the thesis | [`Thesis/Appendices/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Appendices) |
-| [`QOD_Analysis_Chapter_APA_v1.md`](../Thesis/Analysis/QOD_Analysis_Chapter_APA_v1.md) | Analysis chapter, with a Word version | Compares the components, sessions, and students, with APA tables and figures | [`Thesis/Analysis/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Analysis) |
-| [`QOD_Results_and_Analysis_Merged_APA_v1.md`](../Thesis/Results_and_Analysis_Merged/QOD_Results_and_Analysis_Merged_APA_v1.md) | Results and Analysis in one chapter, with a Word version | For easier reading. The thesis uses the separate chapters | [`Thesis/Results_and_Analysis_Merged/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Results_and_Analysis_Merged) |
-| [`QOD_Results_Chapter_APA_v1.md`](../Thesis/Results/QOD_Results_Chapter_APA_v1.md) | Results chapter, with a Word version | What was found, with APA tables and figures | [`Thesis/Results/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Results) |
+| [`QOD_Analysis_Chapter_APA_v1.md`](../Thesis/Analysis/QOD_Analysis_Chapter_APA_v1.md) | Separate version, part 2: the analysis only, with a Word version | Compares the components, sessions, and students, with APA tables and figures | [`Thesis/Analysis/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Analysis) |
+| [`QOD_Results_Combined_APA_v2.md`](../Thesis/Results_Combined/QOD_Results_Combined_APA_v2.md) | The Results chapter: results and analysis together, with a Word version | Classroom examples and color graphs in one place | [`Thesis/Results_Combined/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Results_Combined) |
+| [`QOD_Results_Chapter_APA_v1.md`](../Thesis/Results/QOD_Results_Chapter_APA_v1.md) | Separate version, part 1: the results only, with a Word version | What was found, with APA tables and figures | [`Thesis/Results/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Results) |
 | [`qod_discussion_draft_v5.md`](../Thesis/Discussion/qod_discussion_draft_v5.md) | Interpretation | The Discussion text | [`Thesis/Discussion/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Discussion) |
 
 **Inside the Output Package.** Group A, results and visuals ([`1_Results_and_Visuals`](https://github.com/VernonMui/qod-kit/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals)): the Teacher Report (`.md` and `.html`), the One-Page Class Sheet, the Student View (one card for each student), and the Question Explorer. Group B, how-to guides ([`2_How_To_Guides`](https://github.com/VernonMui/qod-kit/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides)): the Analysis Guide and the Classroom Use Guide. Group C, backend and checks ([`3_Backend_and_Checks`](https://github.com/VernonMui/qod-kit/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/3_Backend_and_Checks)): the Data Sheet and the Data Checks. The Start Here page gives the purpose, use, and home of each.

@@ -41,9 +41,9 @@ I recorded 54 difficulty events: 23 in individual response, 15 in synthesis, and
 
 *Kinds of Difficulty Recorded in Each QOD Component*
 
-![Grouped bar chart of difficulty events. Individual response: possible misunderstanding 14, procedure or sequence 8, disengagement 13, other or unclear 3. Synthesis: 6, 3, 4, 5. Structured peer interaction: 5, 14, 0, 1.](figures/Figure_2.png)
+![Bar chart of difficulty events in three panels, one for each component. Individual response: possible misunderstanding 14, procedure or sequence 8, disengagement 13, other or unclear 3. Synthesis: 6, 3, 4, 5. Structured peer interaction: 5, 14, 0, 1.](figures/Figure_2.png)
 
-*Note.* There were 23 difficulty events in individual response, 15 in synthesis, and 16 in structured peer interaction. One event can include more than one kind of difficulty. Twelve opportunities in structured peer interaction were not recorded, so its counts may be too low.
+*Note.* The pale bar behind each colored bar shows all of the difficulty events in that component. One event can include more than one kind of difficulty. Twelve opportunities in structured peer interaction were not recorded, so its counts may be too low.
 
 ## Support and Responses
 
