@@ -62,14 +62,13 @@
   };
 
   /* ---------- the file list (asks GitHub, falls back to the saved list) ---------- */
-  Q.getFiles = function () {
-    var S = window.SITE, key = "qod-files-all-" + S.branch;
-    try {
-      var cached = JSON.parse(sessionStorage.getItem(key) || "null");
-      if (cached && Date.now() - cached.t < 10 * 60 * 1000) return Promise.resolve(cached.files);
-    } catch (e) { /* ignore */ }
+  /* getFiles(true) always asks GitHub for the current list. Without it, a list up to 10 minutes old is used. */
+  Q.getFiles = function (fresh) {
+    var S = window.SITE, key = "qod-files-all-" + S.branch, cached = null;
+    try { cached = JSON.parse(sessionStorage.getItem(key) || "null"); } catch (e) { /* ignore */ }
+    if (!fresh && cached && Date.now() - cached.t < 10 * 60 * 1000) return Promise.resolve(cached.files);
     var url = "https://api.github.com/repos/" + S.owner + "/" + S.repo + "/git/trees/" + S.branch + "?recursive=1";
-    return fetch(url).then(function (r) {
+    return fetch(url, { cache: "no-cache" }).then(function (r) {
       if (!r.ok) throw new Error("GitHub said " + r.status);
       return r.json();
     }).then(function (j) {
@@ -79,7 +78,7 @@
       }).map(function (t) { return t.path; });
       try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), files: files })); } catch (e) { /* ignore */ }
       return files;
-    }).catch(function () { return S.fallbackFiles.slice(); });
+    }).catch(function () { return cached ? cached.files : S.fallbackFiles.slice(); });
   };
 
   /* Group and sort the files the way the Main Menu shows them. */

@@ -121,7 +121,10 @@
   }
   input.addEventListener("input", applyFilter);
 
-  Q.getFiles().then(function (files) {
+  // Coming back with the Back button can show an old copy of this page, so load the current list again.
+  window.addEventListener("pageshow", function (e) { if (e.persisted) location.reload(); });
+
+  Q.getFiles(true).then(function (files) {
     render(Q.organize(files));
     var n = files.length;
     document.getElementById("foot").textContent = n + " pages. New files you upload appear here by themselves.";

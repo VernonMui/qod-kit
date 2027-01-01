@@ -66,7 +66,22 @@
     document.title = (h1s.length === 1 ? h1s[0].textContent : Q.prettyName(file)) + " · QOD Workspace";
     if (location.hash) { var t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView(); }
   }).catch(function () {
-    fail("This file could not be opened. It may have been moved or renamed. Go back to the Main Menu to see the current list.");
+    fail("This file could not be opened. It may have been moved or renamed.");
+    Q.getFiles(true).then(function (files) {           // look up the current list and offer the files that replaced it
+      var box = doc.querySelector(".msg"), dir = parts.slice(0, -1).join("/") + "/";
+      if (files.indexOf(file) >= 0) { box.textContent = "The website is still updating this page. Wait two minutes, then refresh."; return; }
+      var now = files.filter(function (p) { return parts.length > 1 && p.indexOf(dir) === 0 && /\.(md|html)$/i.test(p); });
+      var p = document.createElement("p");
+      if (now.length && now.length <= 12) {
+        p.textContent = "Current files in the same folder:"; box.appendChild(p);
+        var ul = document.createElement("ul");
+        now.forEach(function (f) {
+          var li = document.createElement("li"), a = document.createElement("a");
+          a.href = Q.linkFor(f); a.textContent = Q.prettyName(f); li.appendChild(a); ul.appendChild(li);
+        });
+        box.appendChild(ul);
+      } else { p.textContent = "Go back to the Main Menu to see the current list."; box.appendChild(p); }
+    });
   });
 
   // Previous / Next: the results reading order inside a results package, otherwise the Main Menu order.

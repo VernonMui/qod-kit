@@ -26,7 +26,7 @@ window.SITE = {
   /* Files are matched by the start of their name, so a new version number still fits.
      Files not listed here come after these, in alphabetical order. */
   order: {
-    "0-Start-Here": ["QOD_Step_By_Step", "README_QOD_File_Map"],
+    "0-Start-Here": ["QOD_Step_By_Step", "README_QOD_File_Map", "QOD_Update_The_Website"],
     "1-Enter-Data-in-Airtable": ["qod_airtable_build_guide", "qod_report_design_spec"],
     "2-Export-Data-and-Run": ["QOD_S4_Airtable", "generate_qod_report", "QOD_Entry_Change_Log"],
     "Project-Knowledge": ["qod_working_reference_guide", "QOD_Project_Instructions", "Literature Review",
@@ -55,6 +55,7 @@ window.SITE = {
     "generate_qod_report": "The program that makes the results from the data file. Opens on GitHub.",
     "QOD_Step_By_Step": "A beginner walk-through from entering data to getting results.",
     "README_QOD_File_Map": "A map of every file, plus the log of decisions made along the way.",
+    "QOD_Update_The_Website": "How to add or rename a file and keep the links working.",
     "qod_airtable_build_guide": "How to build the Airtable table so its export works with the results program.",
     "qod_report_design_spec": "The rules for filling in each box (what 0, NO, and Loop mean).",
     "QOD_Entry_Change_Log": "The 14 entries that differ from what was first recorded, and why.",
@@ -87,6 +88,7 @@ window.SITE = {
     "README.md",
     "0-Start-Here/QOD_Step_By_Step_v5.md",
     "0-Start-Here/README_QOD_File_Map_v7.md",
+    "0-Start-Here/QOD_Update_The_Website_v1.md",
     "1-Enter-Data-in-Airtable/qod_airtable_build_guide_v8.md",
     "1-Enter-Data-in-Airtable/qod_report_design_spec_v15.md",
     "2-Export-Data-and-Run/QOD_Entry_Change_Log_v1.md",
