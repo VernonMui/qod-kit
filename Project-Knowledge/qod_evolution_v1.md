@@ -22,7 +22,7 @@ This document follows that change through the notes, from October 9 to December 
 | Dec 3 | QOD is described as a way to make classroom participation visible, not as a cycle that fixes teaching. | The study can show patterns. It cannot promise improvement. | Research Framework, Unsorted Dec3 |
 | Dec 8–14 | Python turns the Airtable records into a report. | A few sessions make hundreds of rows, which are hard to read as they are. | First Python move, Claude Input of Gemini’s PythonCode |
 | Dec 15–23 | Missed observations describe the record and are not a grade on the teacher. | The report seemed to point a finger at the observer. | Mitigate Factors of Variables |
-| Dec 23–29 | QOD gets a purpose any teacher can recognize: noticing five classroom issues. | The thesis needed to say why a teacher should care. | [QOD: Five Classroom Issues](qod_issue_guide_v1.md) |
+| Dec 23–29 | QOD gets a purpose any teacher can recognize: noticing five classroom issues. | The thesis needed to say why a teacher should care. | [QOD: Classroom Issues](qod_issue_guide_v1.md) |
 
 ## How each part changed
 

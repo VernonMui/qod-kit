@@ -10,7 +10,7 @@ It writes one organized package into the same folder. The folder name carries th
 file name, so packages made from different exports never overwrite each other:
   QOD_Output_Package_v9_<csv name>/
     00_START_HERE_v9.html                 what every file is for, and the order to read them
-    1_Results_and_Visuals/   Teacher Report (.md and .html), One-Page Class Sheet, Question Explorer (pick what you need)
+    1_Results_and_Visuals/   Teacher Report (.md and .html), One-Page Class Sheet, Student View (has student codes), Question Explorer
     2_How_To_Guides/         Analysis Guide, Classroom Use Guide (examples come from your data)
     3_Backend_and_Checks/    Data Sheet (has student codes), Data Checks (good to have, to verify)
 The script version is in every file name.
@@ -86,6 +86,9 @@ MAKE_HTML = True   # also write the printable web page with charts
 # True  = the results count your notes but do not print their wording.
 HIDE_NOTE_TEXT = False
 PRIVATE_NOTE = "Note kept private"
+
+# True = include the Student View: one card per student, in order of how often support was recorded. False = leave it out.
+MAKE_STUDENT_VIEW = True
 
 SCRIPT_VERSION = "v9"
 OUTPUT_NAME = f"QOD_Teacher_Report_{SCRIPT_VERSION}.md"
@@ -1683,10 +1686,15 @@ def build_start_here(csv_name, n_opps, n_sessions, n_students, files):
     L.append("1. **QOD_Data_Checks** (group C). Look at the observation gaps and flagged entries first. Compare them with the paper sheets. If you change anything in Airtable, export again and re-run.")
     L.append("2. **QOD_OnePage_Class_Sheet** (group A). Skim it to see the whole class in one view.")
     L.append("3. **QOD_Teacher_Report**, sections 1 to 8, in order (group A). Section 1 (coverage) first.")
-    L.append("4. **QOD_Question_Explorer** (group A). Pick the questions that fit the angle you want to take. Each sits next to its picture.")
-    L.append("5. **QOD_Analysis_Guide** (group B). Follow its steps to describe your results, with examples from your own data.")
-    L.append("6. **QOD_Classroom_Use_Guide** (group B). Ideas to consider for your class, tied to the patterns in your data.")
-    L.append("7. **QOD_Data_Sheet** (group C) whenever you need to check a number against the raw data.")
+    later = [
+        "**QOD_Question_Explorer** (group A). Pick the questions that fit the angle you want to take. Each sits next to its picture.",
+        "**QOD_Analysis_Guide** (group B). Follow its steps to describe your results, with examples from your own data.",
+        "**QOD_Classroom_Use_Guide** (group B). Ideas to consider for your class, tied to the patterns in your data.",
+        "**QOD_Data_Sheet** (group C) whenever you need to check a number against the raw data.",
+    ]
+    if MAKE_STUDENT_VIEW:
+        later.insert(0, "**QOD_Student_View** (group A). After the whole class, look at one student at a time.")
+    L.extend(f"{n}. {text}" for n, text in enumerate(later, 4))
     L.append("")
     L.append("## If something looks wrong")
     L.append("")
@@ -1866,7 +1874,7 @@ def build_classroom_guide(opps, all_s, comp_s, sess_s, comp_sess_s, comps, sessi
         L.append("")
         L.append("**Ideas to consider (proposals).**")
         L.append("")
-        L.append("* Use the private per-student page (when available) to see, for those students, which component, which code, which help, and what followed.")
+        L.append("* Use the QOD_Student_View page to see, for those students, which component, which code, which help, and what followed.")
         L.append("* Consider a short check-in with those students at the start of the component where their difficulty appears.")
         L.append("* Review pairings and seating before changing the routine for everyone.")
         L.append("* Do not label students. The data are small counts of recorded behavior.")
@@ -2410,6 +2418,7 @@ def add_site_navigation(pkg: Path) -> None:
     for name, rel in [("QOD_Data_Checks", f"{BACKEND_DIR}/{CHECKS_NAME}"),
                       ("QOD_OnePage_Class_Sheet", f"{RESULTS_DIR}/{ONEPAGE_NAME}"),
                       ("QOD_Teacher_Report", f"{RESULTS_DIR}/{HTML_NAME}"),
+                      ("QOD_Student_View", f"{RESULTS_DIR}/{STUDENT_VIEW_NAME}"),
                       ("QOD_Question_Explorer", f"{RESULTS_DIR}/{EXPLORER_NAME}"),
                       ("QOD_Analysis_Guide", f"{GUIDES_DIR}/{ANALYSIS_GUIDE_NAME}"),
                       ("QOD_Classroom_Use_Guide", f"{GUIDES_DIR}/{CLASSROOM_GUIDE_NAME}"),
@@ -2424,6 +2433,108 @@ def add_site_navigation(pkg: Path) -> None:
         if SITE_NAV_SCRIPT not in text:
             text = text.replace("</head>", f'<script src="{src}" defer></script></head>', 1)
             f.write_text(text, encoding="utf-8")
+
+
+# ----------------------------------------------------------------------
+# Student View: one card per student
+# ----------------------------------------------------------------------
+STUDENT_VIEW_NAME = f"QOD_Student_View_{SCRIPT_VERSION}.html"
+KIND_SHORT = {"U": "Misunderstanding", "P": "Procedure", "E": "Disengagement", "O": "Other or unclear"}
+STUDENT_VIEW_CSS = """
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#1a1a1a;font:16px/1.5 Arial,Helvetica,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 48px}h1{font-size:28px;margin:0 0 6px}h2{font-size:21px;margin:36px 0 8px}
+.private{background:#1f3a5f;color:#fff;padding:10px 16px;font-weight:bold}.muted{color:#555;font-size:14px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) 116px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #ddd}
+.bar{display:flex;height:20px;border:1px solid #333}.bar i{display:block;background:#1f3a5f}.bar b{display:block;background:repeating-linear-gradient(45deg,#fff,#fff 3px,#999 3px,#999 4px)}
+.card{border:1px solid #999;padding:14px;margin:18px 0;break-inside:avoid}.card h3{margin:0 0 4px;font-size:19px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}th,td{border:1px solid #bbb;padding:6px;text-align:left;vertical-align:top;min-width:92px}
+th{background:#f3f3f3}td b{display:block}.back{background:#fff3c4;border-left:4px solid #b7791f;padding:8px 12px;margin-top:10px}
+.done{background:#e3ecf7}.not{background:#f1f1f1}.gap{color:#666;font-style:italic}summary{cursor:pointer;margin-top:10px;padding:6px 0}
+"""
+
+
+def _completed(o):
+    return ((o["t_event"] and classify_response(o["t_resp"]) == "completed")
+            or (o["p_event"] and classify_response(o["p_resp"]) == "completed"))
+
+
+def returning_difficulties(opps, sessions, comps, student):
+    """Same student, component and kind of difficulty, recorded again in a later session
+    after support had been followed by the expected action."""
+    grid = {(o["component"], o["session"]): o for o in opps if o["student"] == student}
+    found = []
+    for c in comps:
+        for code in DIFF_LABELS:
+            hits = [x for x in sessions if (c, x) in grid and code in grid[c, x]["diff_codes"]]
+            first = next((x for x in hits if _completed(grid[c, x])), None)
+            if first is None:
+                continue
+            again = [x for x in hits if sessions.index(x) > sessions.index(first)]
+            if again:
+                found.append((c, code, first, again))
+    return found
+
+
+def build_student_view(opps, sessions, comps, students) -> str:
+    esc = html.escape
+    rows = []
+    for st in students:
+        mine = [o for o in opps if o["student"] == st]
+        s = summarize(mine)
+        strong = sum(1 for o in mine if (o["t_event"] and o["t_num"] == 2) or (o["p_event"] and (o["p_num"] or 0) >= 2))
+        rows.append({"st": st, "mine": mine, "s": s, "n": len(mine), "got": s["assist"], "gap": s["unable"],
+                     "strong": strong, "back": returning_difficulties(opps, sessions, comps, st)})
+    rows.sort(key=lambda r: (-r["got"], natural_key(r["st"])))
+    out = [f"<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
+           f"<title>QOD Student View</title><style>{STUDENT_VIEW_CSS}</style></head><body>"
+           "<div class='private'>For planning by the teacher who knows these students. Before you share this page, check that it uses codes and not names.</div><main>"
+           "<h1>QOD Student View</h1><p>One card for each student, starting with the student who received support most often.</p>"
+           "<h2>Who received support most often?</h2>"
+           "<p class='muted'>Dark: support was recorded. Striped: it was not observed or could not be judged. A student with a long striped part may belong higher on the list. "
+           "Students with the same number share a place. The order shows support that was recorded. It does not show ability or effort, so do not use it for grading.</p>"]
+    for r in rows:
+        place = 1 + sum(1 for q in rows if q["got"] > r["got"])
+        back = " &#8635;" if r["back"] else ""
+        out.append(f"<div class='row'><strong>{place}. {esc(r['st'])}</strong><div class='bar' role='img' aria-label='Support recorded in {r['got']} of {r['n']}, not judged in {r['gap']}'>"
+                   f"<i style='width:{100 * r['got'] / r['n']:.1f}%'></i><b style='width:{100 * r['gap'] / r['n']:.1f}%'></b></div>"
+                   f"<span>{r['got']} of {r['n']}{back}</span></div>")
+    out.append("<p class='muted'>&#8635; The same kind of difficulty was recorded again in a later session, after the student had finished the step with support.</p><h2>Student cards</h2>")
+    result = {"completed": "Finished after support", "partial": "Partly finished after support",
+              "not_completed": "Not finished after support", "not_observed": "Supported, result not seen"}
+    for r in rows:
+        grid = {(o["component"], o["session"]): o for o in r["mine"]}
+        out.append(f"<section class='card'><h3>{esc(r['st'])}</h3><div>Support recorded in {r['got']} of {r['n']} opportunities. "
+                   f"In {r['strong']}, the support was extended (teacher level 2, or peer level 2 or 3). Not judged: {r['gap']}.</div>")
+        for c, code, first, again in r["back"]:
+            out.append(f"<div class='back'><strong>&#8635; Came back:</strong> {KIND_SHORT[code].lower()} in {esc(c.lower())}. "
+                       f"Finished after support in {esc(first)}, then recorded again in {esc(and_join(again))}.</div>")
+        out.append("<div class='scroll'><table><tr><th>Component</th>" + "".join(f"<th>{esc(x)}</th>" for x in sessions) + "</tr>")
+        for c in comps:
+            out.append(f"<tr><th>{esc(c)}</th>")
+            for x in sessions:
+                o = grid.get((c, x))
+                if o is None or not o["init_recorded"]:
+                    out.append("<td class='gap'>Not observed</td>")
+                    continue
+                if not o["diff_codes"]:
+                    out.append("<td>No difficulty</td>")
+                    continue
+                kinds = ", ".join(KIND_SHORT.get(k, k) for k in o["diff_codes"])
+                kinds_seen = [classify_response(o[k]) for e, k in (("t_event", "t_resp"), ("p_event", "p_resp")) if o[e]]
+                best = next((k for k in ("completed", "partial", "not_completed", "not_observed") if k in kinds_seen), None)
+                label = result[best] if best else "No support seen"
+                out.append(f"<td class='{'done' if best == 'completed' else 'not'}'><b>{esc(kinds)}</b>{label}</td>")
+            out.append("</tr>")
+        out.append("</table></div>")
+        notes = [o for o in r["mine"] if o["note"]]
+        if notes and not HIDE_NOTE_TEXT:
+            notes.sort(key=lambda o: (natural_key(o["session"]), comps.index(o["component"])))
+            out.append("<details><summary>Observer notes</summary>" + "".join(
+                f"<p class='muted'><strong>{esc(o['session'])}, {esc(o['component'].lower())}:</strong> {esc(o['note'])}</p>" for o in notes) + "</details>")
+        out.append("</section>")
+    out.append("<p class='muted'>\"Came back\" means the same kind of difficulty was recorded again in the same component. "
+               "It may not be the same mistake, and it does not measure what the student remembers.</p></main></body></html>")
+    return "".join(out)
 
 
 def generate_report(csv_path: Path, out_dir: Path) -> None:
@@ -2480,6 +2591,8 @@ def generate_report(csv_path: Path, out_dir: Path) -> None:
     if MAKE_HTML:
         (d_results / HTML_NAME).write_text(md_to_html(lines, REPORT_TITLE), encoding="utf-8")
         (d_results / ONEPAGE_NAME).write_text(build_onepage(all_s, comp_s, sess_s, comps, sessions, n_students), encoding="utf-8")
+        if MAKE_STUDENT_VIEW:
+            (d_results / STUDENT_VIEW_NAME).write_text(build_student_view(opps, sessions, comps, students), encoding="utf-8")
         (d_results / EXPLORER_NAME).write_text(
             build_explorer(opps, all_s, comp_s, sess_s, comp_sess_s, comps, sessions, n_students, csv_path.name), encoding="utf-8")
         (d_back / DATASHEET_NAME).write_text(build_datasheet(opps, sessions, csv_path.name), encoding="utf-8")
@@ -2499,6 +2612,10 @@ def generate_report(csv_path: Path, out_dir: Path) -> None:
              "The whole class on one page, with no student codes.",
              "Lets you skim coverage, difficulty, help, and sessions in one view.",
              "A quick look before planning, or a handout for colleagues."),
+            *([(f"{RESULTS_DIR}/{STUDENT_VIEW_NAME}", R, "Teacher (has student codes)",
+                "One card for each student: what was difficult, what followed the support, and which difficulties came back.",
+                "Shows one student at a glance across every component and session.",
+                "Planning support for one student. Not for grading, and not for sharing if it has names.")] if MAKE_STUDENT_VIEW else []),
             (f"{RESULTS_DIR}/{EXPLORER_NAME}", R, "Researcher",
              "Analysis questions, each next to the chart or table that answers it.",
              "You pick the questions that fit the angle you want to take, and the picture answers them without hunting through the report.",

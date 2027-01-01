@@ -68,6 +68,6 @@ Thresholds are reporting conventions; store them in a Settings table and print t
 
 **Also built (v9):** the Question Explorer ([`1_Results_and_Visuals/QOD_Question_Explorer_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Question_Explorer_v9.html)): 14 questions in 7 angles (trust, struggle, help, what followed, change, spread, notes). Each has why it is asked, what to look at, what the data show, what they cannot tell you, and what it is good for, beside the chart or table that answers it. It states findings and limits only. It does not ask the teacher to change anything.
 
-**Not built yet:** D4 (source contrast), D6 (peer completed the task), D7 (difficulty without help), a Templates table in Airtable, and a private per-student page.
+**Not built yet:** D4 (source contrast), D6 (peer completed the task), D7 (difficulty without help), and a Templates table in Airtable.
 
 **Rules that stay:** keep every report component-level; student-level detail stays in your own view; questions ask and never recommend an action; they do not ask the teacher to change how QOD is run.

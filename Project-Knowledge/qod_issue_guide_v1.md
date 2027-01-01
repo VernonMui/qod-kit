@@ -1,9 +1,9 @@
-# QOD: Five Classroom Issues, Explained Three Ways
+# QOD: Classroom Issues, Explained Three Ways
 
 
 ## Where each version belongs
 
-The five issues stay the same everywhere. Only the voice changes, depending on who is listening.
+The issues stay the same everywhere. Only the voice changes, depending on who is listening.
 
 | Version | Who it is for | Where it goes |
 | --- | --- | --- |
@@ -12,17 +12,18 @@ The five issues stay the same everywhere. Only the voice changes, depending on w
 | Academic | Thesis readers | The introduction |
 | Teacher handout | Teachers running QOD themselves | An appendix, or a page you hand out |
 
-## The five issues, in order of impact
+## The issues, in order of impact
 
-The order is a judgment about which issues matter most to teachers and are easiest to miss. It is not a research finding.
+The order is a judgment about which issues matter most to teachers and are easiest to miss. It is not a research finding. QOD can look at each issue in two ways: across the whole class, and one student at a time. The list is open, so add to it when you see a use for QOD that is not here.
 
-| Rank | Issue | The question a teacher asks | How well QOD can see it |
-| --- | --- | --- | --- |
-| 1 | Silent strugglers | Who is stuck but quiet? | Well |
-| 2 | Help that backfires | Am I helping too soon? | Partly |
-| 3 | Quiet inattention | Who drifts off? | Partly |
-| 4 | Lost instructions | Who loses the steps? | Partly |
-| 5 | Groups that aren’t groups | Are partners really working together? | Well |
+| Rank | Issue | Whole class | One student | How well QOD can see it |
+| --- | --- | --- | --- | --- |
+| 1 | Silent strugglers | How often does difficulty pass with no support? | Who is stuck but quiet? | Well |
+| 2 | Help that backfires | Am I helping too soon? | Who did I help after a correct start? | Partly |
+| 3 | Quiet inattention | Which part of the routine loses students? | Who drifts off, and when? | Partly |
+| 4 | Lost instructions | Which steps do students lose most often? | Who loses the steps? | Partly |
+| 5 | Groups that aren’t groups | Are partners really working together? | Who misses turns or needs a partner’s support? | Well |
+| 6 | Support that doesn’t stick | Which kind of difficulty keeps coming back? | Who needs the same support again? | Partly |
 
 ## Each issue in three voices
 
@@ -78,6 +79,31 @@ Read the plain version first, then say it back in your own words. The numbers co
 
 **What QOD shows.** Missed turns, the help classmates gave, and the one time a classmate did a substantial part of someone else’s work. The missed turns are the same difficulties counted under issue 4. QOD does not judge the quality of the conversation.
 
+### 6. Support that doesn’t stick
+
+**Plain words.** You help a child, and the child gets it right. Next time, the same kind of trouble is back. Getting it right today does not always mean it was learned.
+
+**Advertisement.** “Didn’t we fix this last week? QOD shows you which student had the same kind of trouble again, and in which part of the routine, so you can change the support and not just repeat it.”
+
+**Academic.** What students can do during or right after instruction is often an unreliable sign of lasting learning (Soderstrom & Bjork, 2015). In 14 US middle and high school math classes that used tutoring software, students whom the teacher had helped before were more likely to need help again (Jin et al., 2026).
+
+**What QOD shows.** Times the same kind of difficulty came back in a later session after a child had finished the step with support. This happened in 8 of 23 cases and involved 6 of 9 students. QOD cannot show how much a child remembers, and the same kind of difficulty may not be the same mistake.
+
+## Add your own issue
+
+QOD can be used in other subjects, so your list may look different from this one. Choose a routine that repeats and has clear steps. Then write the issue as a question that you can answer by watching.
+
+**Sentence to fill in:** “During ___, who ___, and what support follows?”
+
+| Subject | A question you could add |
+| --- | --- |
+| Mathematics | During problem solving, who skips the step of checking the answer? |
+| Science | During a lab, who stops working when materials are shared? |
+| Physical education | During a team drill, who needs the rules explained again? |
+| Art or music | During practice, who waits for a classmate to start first? |
+
+These are ideas. I have used QOD only in English classes, so they were not tested in this study.
+
 ## Teacher handout: what to look for when you run QOD
 
 Teach and practice the routine first. Then run it several times and look for what repeats, because one bad day is not a pattern. QOD shows you where to look, not why it happened. The suggestions below are ideas to try and were not tested in this study.
@@ -91,6 +117,8 @@ Teach and practice the routine first. Then run it several times and look for wha
 **Who loses the steps?** Look for steps done in the wrong order, or a child who seems unsure what to do. Next time, put a small step card on the desk and watch that part again.
 
 **Are partners really working together?** Look for missed turns, or a classmate doing the work for someone else. Next time, practice the turns before the activity starts.
+
+**Does the support last?** Open the Student View and look for the ↻ mark. Next time, try a different kind of support for that step, and watch whether the difficulty comes back.
 
 ## If someone questions you
 
@@ -108,8 +136,12 @@ Calarco, J. M. (2014, Winter). Help-seekers and silent strugglers: Student probl
 
 Jaroslawska, A. J., Gathercole, S. E., Logie, M. R., & Holmes, J. (2016). Following instructions in a virtual school: Does working memory play a role? *Memory & Cognition, 44*(4), 580–589. <https://doi.org/10.3758/s13421-015-0579-2>
 
+Jin, Q., Jackson, S., Yu, Y., Borchers, C., Agarwal, S., Maheshwary, P., Gurung, A., Wang, C., & Aleven, V. (2026). Sticky help, bounded effects: Session-by-session analytics of teacher interventions in K-12 classrooms. In *LAK 2026*. <https://doi.org/10.1145/3785022.3785128>
+
 Merrell, C., Sayal, K., Tymms, P., & Kasim, A. (2017). A longitudinal study of the association between inattention, hyperactivity and impulsivity and children’s academic attainment at age 11. *Learning and Individual Differences, 53*, 156–161. <https://doi.org/10.1016/j.lindif.2016.04.003>
 
 Sierksma, J., & Brummelman, E. (2025). “Here, let me do it for you”: Psychological consequences of receiving direct and indirect help in childhood. *Child Development, 96*(5), 1660–1674. <https://doi.org/10.1111/cdev.14259>
 
-Coverage: Baines, Calarco, and Merrell were read through an automatic summary of the full text, so check those sentences against the articles before submitting.
+Soderstrom, N. C., & Bjork, R. A. (2015). Learning versus performance: An integrative review. *Perspectives on Psychological Science, 10*(2), 176–199. <https://doi.org/10.1177/1745691615569000>
+
+Coverage: Baines, Calarco, Jin, Merrell, and most of Soderstrom were read through an automatic summary of the full text, so check those sentences against the articles before submitting.

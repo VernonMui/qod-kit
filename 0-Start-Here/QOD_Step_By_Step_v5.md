@@ -95,6 +95,7 @@ The package has three groups. **Group A is what you pick from. Group B teaches y
 |---|---|---|
 | Skim the whole class in one page | [`QOD_OnePage_Class_Sheet_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_OnePage_Class_Sheet_v9.html) | Coverage, difficulty, help, and sessions on one page, with no student codes |
 | See every result with a reading key | [`QOD_Teacher_Report_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Teacher_Report_v9.html) (and `.md`) | Eight sections, each with a purpose, a weight, a risk, and what it cannot tell you |
+| Look at one student at a time | [`QOD_Student_View_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Student_View_v9.html) | One card for each student, in order of how often support was recorded, with the difficulties that came back. It has student codes, so check for names before you share it |
 | Pick one question and see its picture | [`QOD_Question_Explorer_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Question_Explorer_v9.html) | 14 questions in 7 angles, each beside the chart or table that answers it |
 
 **The 7 angles in the Question Explorer:** A. Can I trust the record? B. Where do students struggle? C. Who helped, and with what? D. What followed help? E. Did anything change across sessions? F. How widely was it spread? G. What do the notes add?
@@ -121,11 +122,13 @@ The package has three groups. **Group A is what you pick from. Group B teaches y
 
 **Step 9. Read.** Open [`QOD_Teacher_Report_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Teacher_Report_v9.html), sections 1 to 8, in order. Section 1 (coverage) always comes first, because every count depends on how much could be observed. Read the box "What 0, NO, and Not Recorded mean" at the top once. Use **Print or Save as PDF** from the browser if you want paper.
 
-**Step 10. Ask.** Open [`QOD_Question_Explorer_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Question_Explorer_v9.html). Pick the angles you care about and read only those questions.
+**Step 10. Look at one student.** Open [`QOD_Student_View_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Student_View_v9.html). Each student has one card. The ↻ mark shows a kind of difficulty that came back after the student had finished the step with support. Use the order to decide whom to check on first, not to grade.
 
-**Step 11. Describe.** Open [`QOD_Analysis_Guide_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides/QOD_Analysis_Guide_v9.html) and follow its eight steps. Copy tables and charts from the Teacher Report. Keep "what it may mean" for a discussion section, not a results section.
+**Step 11. Ask.** Open [`QOD_Question_Explorer_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals/QOD_Question_Explorer_v9.html). Pick the angles you care about and read only those questions.
 
-**Step 12. Plan for class.** Open [`QOD_Classroom_Use_Guide_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides/QOD_Classroom_Use_Guide_v9.html). Read only the blocks that appear. Pick one idea, change one thing, and run QOD again with the same kind of question. Compare using coverage and possible ranges.
+**Step 12. Describe.** Open [`QOD_Analysis_Guide_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides/QOD_Analysis_Guide_v9.html) and follow its eight steps. Copy tables and charts from the Teacher Report. Keep "what it may mean" for a discussion section, not a results section.
+
+**Step 13. Plan for class.** Open [`QOD_Classroom_Use_Guide_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides/QOD_Classroom_Use_Guide_v9.html). Read only the blocks that appear. Pick one idea, change one thing, and run QOD again with the same kind of question. Compare using coverage and possible ranges.
 
 ## Part G. Every time you add a session: what to check
 

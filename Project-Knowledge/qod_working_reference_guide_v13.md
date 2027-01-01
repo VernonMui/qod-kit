@@ -129,7 +129,7 @@ Rules, principles, connections, and rationales from our working sessions. v13 ad
 * **Help is counted out of opportunities where it could be judged,** because teacher help is easier for the teacher-observer to see than peer help.
 * **Component steps** are written once by the researcher and printed beside the counts. The report asks whether the observer notes place a difficulty at one of the steps. It prints no guesses about causes. The practice count before recording is entered once and printed as a prerequisite.
 * **Notes** are grouped by whether the opportunity had a difficulty event. They are never reworded.
-* **Outputs:** the Teacher Report (for teachers and researchers who run QOD), a one-page class sheet (to skim), a data sheet (the raw data, organized), and a researcher checks file. The Teacher Report is not the Results chapter.
+* **Outputs:** the Teacher Report (for teachers and researchers who run QOD), a one-page class sheet (to skim), a Student View (one card for each student, for planning and not for grading), a data sheet (the raw data, organized), and a researcher checks file. The Teacher Report is not the Results chapter.
 * **Observer feasibility is a Discussion topic, not a study aim.** Falling NO counts across sessions may reflect growing familiarity with the instrument (INF), a different question each session, or classroom conditions. How many focal students one teacher-observer can track live is a feasibility question for a future study (several observers, a recorded reason for each NO, a second observer on a subset).
 
 ## 9\. Results versus Discussion
