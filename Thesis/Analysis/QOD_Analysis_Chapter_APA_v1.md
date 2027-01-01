@@ -50,7 +50,7 @@ I then compared each student with that student’s own earlier records. In some 
 
 ![Stacked bar chart of 23 cases. Disengagement: 3 returned, 1 did not. Procedure or sequence: 3 returned, 5 did not. Possible misunderstanding: 2 returned, 7 did not. Other or unclear: 0 returned, 2 did not.](figures/Figure_4.png)
 
-*Note.* N = 23 cases in which support was followed by the expected action and the same student was observed in the same component again.
+*Note.* N = 23 cases in which support was followed by the expected action and the same student was observed in the same component again. The darker part of each bar shows the cases that returned.
 
 **Table 7**
 

@@ -91,7 +91,7 @@ Comparing sessions requires caution, because I observed more in some sessions th
 
 ![Three bar charts by session. Difficulty recorded: 11, 12, 16, 15, with 6, 5, 0, and 3 more not observed. Teacher support: 5, 6, 15, 15, with 7, 6, 0, and 3 not observed. Peer support: 4, 5, 6, 3, with 8, 7, 0, and 3 not observed.](figures/Figure_3.png)
 
-*Note.* Each session had 27 opportunities. The dotted area shows the opportunities that I could not observe or judge. The top of each bar is the highest count that was possible.
+*Note.* Each session had 27 opportunities. The striped area shows the opportunities that I could not observe or judge. The top of each bar is the highest count that was possible.
 
 Teacher support did increase. I recorded it in six opportunities in Session 2 and 15 in Session 3. Even if every opportunity that I could not judge in Session 2 had included teacher support, the count would have been 12. This increase remained in all nine recounts with one student left out. All 13 events of extended teacher support, in which I repeated instructions or guided a student step by step, also occurred in Sessions 3 and 4. Session 4 also had 15 events and cannot be separated from Session 3. An increase in recorded support does not mean that students needed more support, because the time available and the instrument itself changed between these sessions.
 
@@ -104,6 +104,8 @@ The difficulty was spread across the group. All nine students had at least three
 Following each student across the sessions showed another pattern. In some cases, a student completed the expected action after support, but the same kind of difficulty was recorded again in the same component in a later session. I refer to this as a returning difficulty. There were 23 cases in which support was followed by completion and I could observe the same student in the same component again. The difficulty returned in eight of these cases, which involved six of the nine students (see Table 5). In the other 15 cases, it was not recorded again. Disengagement returned most often (three of four cases), followed by difficulty with the procedure (three of eight) and possible misunderstanding (two of nine). The two cases in the “other or unclear” category did not return.
 
 Returning difficulties show why one successful response after support should not be treated as a final result. For example, S03 misunderstood the grammar of the sentence in Session 2 and completed the work after support, but misunderstood the word “where” in Session 3. S02 and S04 both had difficulty with the procedure in structured peer interaction in Session 3, completed the action after support, and had the same kind of difficulty again in Session 4. The number of cases is small, the questions changed in every session, and the codes describe a general kind of difficulty and not the same mistake. The records can therefore show that a difficulty was observed again, but they cannot measure how much a student remembered.
+
+A student’s record could also change within a short time. In Session 3, S08 worked at a steady pace, had no recorded difficulty in any component, and tutored classmates during peer interaction. In Session 4, the same student had a difficulty in all three components. S08 wrote the blue answer and then scratched it out, started the synthesis late, and wrote only minimal or one-word answers. By peer interaction, I noted that S08 had cheered up and was supporting classmates with the order of the procedure.
 
 **Table 5**
 
@@ -121,8 +123,6 @@ Returning difficulties show why one successful response after support should not
 | Structured peer interaction | Procedure or sequence | S04 | Session 3 | Session 4 |
 
 *Note.* Completed after support shows the first session in which support for this difficulty was followed by the expected action. Synthesis had no returning difficulties.
-
-A student’s record could also change within a short time. In Session 3, S08 worked at a steady pace, had no recorded difficulty in any component, and tutored classmates during peer interaction. In Session 4, the same student had a difficulty in all three components. S08 wrote the blue answer and then scratched it out, started the synthesis late, and wrote only minimal or one-word answers. By peer interaction, I noted that S08 had cheered up and was supporting classmates with the order of the procedure.
 
 ## Factual Notes
 

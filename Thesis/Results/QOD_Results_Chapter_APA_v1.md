@@ -73,7 +73,7 @@ Figure 3 shows the difficulty events, teacher support, and peer support in each 
 
 ![Three bar charts by session. Difficulty recorded: 11, 12, 16, 15, with 6, 5, 0, and 3 more not observed. Teacher support: 5, 6, 15, 15, with 7, 6, 0, and 3 not observed. Peer support: 4, 5, 6, 3, with 8, 7, 0, and 3 not observed.](figures/Figure_3.png)
 
-*Note.* Each session had 27 opportunities. The dotted area shows the opportunities that I could not observe or judge. The top of each bar is the highest count that was possible.
+*Note.* Each session had 27 opportunities. The striped area shows the opportunities that I could not observe or judge. The top of each bar is the highest count that was possible.
 
 Table 5 shows the kinds of difficulty in each session. Possible misunderstanding was recorded most often in Session 3 and least often in Session 4. Difficulty with the procedure was recorded least often in Session 1 and most often in Session 4.
 
