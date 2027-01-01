@@ -18,6 +18,7 @@ qod-kit/
   0-Start-Here/                                 (read these first)
     README_QOD_File_Map_v7.md
     QOD_Step_By_Step_v5.md
+    qod_issue_guide_v1.md
   1-Enter-Data-in-Airtable/                     (step 1: build Airtable, learn the entry rules)
     qod_airtable_build_guide_v8.md
     qod_report_design_spec_v15.md
@@ -36,7 +37,6 @@ qod-kit/
     QOD_Project_Instructions_v3.md
     qod_report_questions_scenarios_v5.md
     qod_paper_reporting_process_v3.md
-    qod_issue_guide_v1.md
     qod_how_to_analyze_class_sheet_v1.md
   Thesis/                                       (researcher only)
     Introduction/qod_introduction_draft_v1.md
@@ -56,6 +56,7 @@ qod-kit/
 |---|---|---|---|
 | [`README_QOD_File_Map_v7.md`](README_QOD_File_Map_v7.md) | Map and decisions log | Tells you which file is current and what each is for | [`0-Start-Here/`](https://github.com/VernonMui/qod-kit/tree/main/0-Start-Here) |
 | [`QOD_Step_By_Step_v5.md`](QOD_Step_By_Step_v5.md) | Instructions from Airtable to results and visuals, for a first-time reader | Removes guessing at each step; separates files you pick from files that are only good to have | [`0-Start-Here/`](https://github.com/VernonMui/qod-kit/tree/main/0-Start-Here) |
+| [`qod_issue_guide_v1.md`](qod_issue_guide_v1.md) | Classroom issues QOD can help a teacher notice, each in plain, advertisement, and academic wording | Helps you explain QOD to different readers; includes a teacher handout | [`0-Start-Here/`](https://github.com/VernonMui/qod-kit/tree/main/0-Start-Here) |
 | [`qod_airtable_build_guide_v8.md`](../1-Enter-Data-in-Airtable/qod_airtable_build_guide_v8.md) | Builds the Airtable, the Entry check formula, optional automations | Field names, formulas, and a test set whose counts were checked with the script | [`1-Enter-Data-in-Airtable/`](https://github.com/VernonMui/qod-kit/tree/main/1-Enter-Data-in-Airtable) |
 | [`qod_report_design_spec_v15.md`](../1-Enter-Data-in-Airtable/qod_report_design_spec_v15.md) | The report and data rules, including the six entry rules | Lets anyone rebuild the Airtable and report the same way | [`1-Enter-Data-in-Airtable/`](https://github.com/VernonMui/qod-kit/tree/main/1-Enter-Data-in-Airtable) |
 | [`generate_qod_report_v9.py`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py) | The report script | Turns the CSV into the whole output package with one click | [`2-Export-Data-and-Run/`](https://github.com/VernonMui/qod-kit/tree/main/2-Export-Data-and-Run) |
@@ -66,7 +67,6 @@ qod-kit/
 | [`QOD_Project_Instructions_v3.md`](../Project-Knowledge/QOD_Project_Instructions_v3.md) | Short rules to paste into the Claude Project's Instructions field | Makes every chat in the project start with the talking and repository rules | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_report_questions_scenarios_v5.md`](../Project-Knowledge/qod_report_questions_scenarios_v5.md) | Rules for the report's questions | Shows what triggers each question and what is built | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_paper_reporting_process_v3.md`](../Project-Knowledge/qod_paper_reporting_process_v3.md) | By-hand counting | Checks the script's counts on a sample. Covers sections 1 to 6 only | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
-| [`qod_issue_guide_v1.md`](../Project-Knowledge/qod_issue_guide_v1.md) | Classroom issues QOD can help a teacher notice, each in plain, advertisement, and academic wording | Helps you explain QOD to different readers; includes a teacher handout | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_how_to_analyze_class_sheet_v1.md`](../Project-Knowledge/qod_how_to_analyze_class_sheet_v1.md) | How to read the one-page class sheet and write about it | A worked example, panel by panel | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_evolution_v1.md`](../Project-Knowledge/qod_evolution_v1.md) | How QOD changed from October to December, with the turning points and noteworthy moments | Shows how the study developed, and where each idea could go in the thesis | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_introduction_draft_v1.md`](../Thesis/Introduction/qod_introduction_draft_v1.md) | Introduction chapter | The Introduction text | [`Thesis/Introduction/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Introduction) |

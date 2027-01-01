@@ -239,13 +239,12 @@ These are my rules, in my words. I have not verified from this chat that the rep
 
 ```
 qod-kit/
-  0-Start-Here/               README_QOD_File_Map_v7.md, QOD_Step_By_Step_v5.md
+  0-Start-Here/               README_QOD_File_Map_v7.md, QOD_Step_By_Step_v5.md, qod_issue_guide_v1.md
   1-Enter-Data-in-Airtable/   qod_airtable_build_guide_v8.md, qod_report_design_spec_v15.md
   2-Export-Data-and-Run/      generate_qod_report_v9.py, QOD_S4_Airtable.csv, QOD_Entry_Change_Log_v1.md
   3-Results/                  QOD_Output_Package_v9_QOD_S4_Airtable/ (moved here from folder 2 after each run)
   Project-Knowledge/          this guide, QOD_Project_Instructions_v3.md,
-                              qod_report_questions_scenarios_v5.md, qod_paper_reporting_process_v3.md,
-                              qod_issue_guide_v1.md
+                              qod_report_questions_scenarios_v5.md, qod_paper_reporting_process_v3.md
   Thesis/                     Introduction/, Methodology/, Results/, Analysis/, Results_Combined/, Discussion/, Appendices/
 ```
 

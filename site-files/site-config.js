@@ -10,7 +10,7 @@ window.SITE = {
 
   folders: [
     { dir: "0-Start-Here", step: "0", title: "Start Here",
-      blurb: "Read these first: the step-by-step walk-through and the map of every file." },
+      blurb: "Read these first: what QOD can show you, the step-by-step walk-through, and the map of every file." },
     { dir: "1-Enter-Data-in-Airtable", step: "1", title: "Enter Data in Airtable",
       blurb: "Build the Airtable table and learn the rules for filling it in." },
     { dir: "2-Export-Data-and-Run", step: "2", title: "Export Data and Run",
@@ -26,12 +26,12 @@ window.SITE = {
   /* Files are matched by the start of their name, so a new version number still fits.
      Files not listed here come after these, in alphabetical order. */
   order: {
-    "0-Start-Here": ["QOD_Step_By_Step", "README_QOD_File_Map"],
+    "0-Start-Here": ["qod_issue_guide", "QOD_Step_By_Step", "README_QOD_File_Map"],
     "1-Enter-Data-in-Airtable": ["qod_airtable_build_guide", "qod_report_design_spec"],
     "2-Export-Data-and-Run": ["QOD_S4_Airtable", "generate_qod_report", "QOD_Entry_Change_Log"],
     "Project-Knowledge": ["qod_working_reference_guide", "QOD_Project_Instructions", "Literature Review",
                           "qod_report_questions_scenarios", "qod_paper_reporting_process",
-                          "qod_issue_guide", "qod_how_to_analyze", "qod_evolution"],
+                          "qod_how_to_analyze", "qod_evolution"],
     "Thesis": ["Introduction/", "Methodology/", "Results_Combined/", "Results/", "Analysis/", "Discussion/", "Appendices/"]
   },
 
@@ -53,6 +53,7 @@ window.SITE = {
     "README": "The welcome page for this workspace.",
     "QOD_S4_Airtable": "Your latest Airtable export, the data the results are made from. Opens on GitHub.",
     "generate_qod_report": "The program that makes the results from the data file. Opens on GitHub.",
+    "qod_issue_guide": "Six classroom issues QOD can help you notice, each in plain, advertisement, and academic words.",
     "QOD_Step_By_Step": "A beginner walk-through from entering data to getting results.",
     "README_QOD_File_Map": "A map of every file, plus the log of decisions made along the way.",
     "qod_airtable_build_guide": "How to build the Airtable table so its export works with the results program.",
@@ -87,6 +88,7 @@ window.SITE = {
     "README.md",
     "0-Start-Here/QOD_Step_By_Step_v5.md",
     "0-Start-Here/README_QOD_File_Map_v7.md",
+    "0-Start-Here/qod_issue_guide_v1.md",
     "1-Enter-Data-in-Airtable/qod_airtable_build_guide_v8.md",
     "1-Enter-Data-in-Airtable/qod_report_design_spec_v15.md",
     "2-Export-Data-and-Run/QOD_Entry_Change_Log_v1.md",
@@ -105,7 +107,6 @@ window.SITE = {
     "Project-Knowledge/Literature Review.md",
     "Project-Knowledge/QOD_Project_Instructions_v3.md",
     "Project-Knowledge/qod_evolution_v1.md",
-    "Project-Knowledge/qod_issue_guide_v1.md",
     "Project-Knowledge/qod_how_to_analyze_class_sheet_v1.md",
     "Project-Knowledge/qod_paper_reporting_process_v3.md",
     "Project-Knowledge/qod_report_questions_scenarios_v5.md",
