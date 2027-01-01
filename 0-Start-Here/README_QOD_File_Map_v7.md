@@ -18,7 +18,6 @@ qod-kit/
   0-Start-Here/                                 (read these first)
     README_QOD_File_Map_v7.md
     QOD_Step_By_Step_v5.md
-    QOD_Update_The_Website_v1.md
   1-Enter-Data-in-Airtable/                     (step 1: build Airtable, learn the entry rules)
     qod_airtable_build_guide_v8.md
     qod_report_design_spec_v15.md
@@ -57,7 +56,6 @@ qod-kit/
 |---|---|---|---|
 | [`README_QOD_File_Map_v7.md`](README_QOD_File_Map_v7.md) | Map and decisions log | Tells you which file is current and what each is for | [`0-Start-Here/`](https://github.com/VernonMui/qod-kit/tree/main/0-Start-Here) |
 | [`QOD_Step_By_Step_v5.md`](QOD_Step_By_Step_v5.md) | Instructions from Airtable to results and visuals, for a first-time reader | Removes guessing at each step; separates files you pick from files that are only good to have | [`0-Start-Here/`](https://github.com/VernonMui/qod-kit/tree/main/0-Start-Here) |
-| [`QOD_Update_The_Website_v1.md`](QOD_Update_The_Website_v1.md) | How to add or rename a file on the website | Keeps the menu and links working after a change | [`0-Start-Here/`](https://github.com/VernonMui/qod-kit/tree/main/0-Start-Here) |
 | [`qod_airtable_build_guide_v8.md`](../1-Enter-Data-in-Airtable/qod_airtable_build_guide_v8.md) | Builds the Airtable, the Entry check formula, optional automations | Field names, formulas, and a test set whose counts were checked with the script | [`1-Enter-Data-in-Airtable/`](https://github.com/VernonMui/qod-kit/tree/main/1-Enter-Data-in-Airtable) |
 | [`qod_report_design_spec_v15.md`](../1-Enter-Data-in-Airtable/qod_report_design_spec_v15.md) | The report and data rules, including the six entry rules | Lets anyone rebuild the Airtable and report the same way | [`1-Enter-Data-in-Airtable/`](https://github.com/VernonMui/qod-kit/tree/main/1-Enter-Data-in-Airtable) |
 | [`generate_qod_report_v9.py`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py) | The report script | Turns the CSV into the whole output package with one click | [`2-Export-Data-and-Run/`](https://github.com/VernonMui/qod-kit/tree/main/2-Export-Data-and-Run) |
