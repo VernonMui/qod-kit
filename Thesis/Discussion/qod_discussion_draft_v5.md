@@ -18,6 +18,10 @@ With Session 4 included, the main patterns came from most of the focal students 
 
 **Order in peer interaction.** Following the sequence was the most common difficulty in structured peer interaction. The code covers both the direction of movement and the speaking order. After I demonstrated the path in Session 2, the notes that describe a problem with order were about who speaks first and what to say first, not about where to walk. Students had practiced this part in fewer lessons than the writing parts, and the first attempt had been chaotic. Less practice may be one reason for the difficulty, but this study did not test that.
 
+**How to read a difficulty that returns.** QOD keeps the same structure while the questions change. A difficulty that returns across sessions may therefore point to the routine itself or to something stable about the students. A difficulty that appears in only one session may point to that day's question or conditions.
+
+**Peer support during individual response.** Peer support was recorded 7 times during individual response, in all four sessions and with 5 of the 9 students. Even the component designed for students to complete alone included support from classmates. This suggests that task management can vary within a routine, and that individual response should not be treated as proof of independence.
+
 **A first-timer's records.** One student usually began other tasks on her own, but QOD was new to her. Her records showed difficulty in most of the opportunities in the first three sessions, and none in the two parts I observed in the fourth. The records cannot show why the difficulty appeared or why it was absent later. They do show that a general impression of a student may not match what happens in a particular routine. This is one way QOD can help a teacher: it offers a closer look. By the fourth session, I also saw her helping classmates during peer interaction. The sheet records only the help a student receives, so this is my own recollection and not part of the results.
 
 ## 5.2 Connecting to the four Big Ideas

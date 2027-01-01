@@ -15,11 +15,3 @@ Teachers are not the only source of help in this routine. A student might remind
 The study asks: How do Grade 3 students’ observable task-management performance and the teacher and peer support they receive vary across the three components of a recurring, structured instructional routine and across successive observations?
 
 I do not claim that this study measures student independence as a complete psychological or educational construct. It does not directly measure agency, executive function, or self-regulation, and the records do not show why a difficulty occurred. They provide one structured source of observational evidence that, alongside other sources, can contribute to a fuller understanding of student participation and learning.
-
-## Sentences saved for other chapters
-
-**Literature review, end of section 3.2.** Peer help can serve different purposes. Some of it may be procedural, such as pointing out whose turn it is. Some may support thinking, such as asking a classmate for a reason, and some may encourage a classmate to take part.
-
-**Methodology.** The QOD report is not a second source of evidence. It is an organized summary of the same observation records, so it cannot be used to confirm them.
-
-**Discussion.** Peer support was recorded in all three parts of the routine. This is consistent with peer scaffolding, but the records cannot show whether the support was co-regulation.

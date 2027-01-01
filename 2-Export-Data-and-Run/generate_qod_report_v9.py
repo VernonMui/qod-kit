@@ -2448,7 +2448,7 @@ main{max-width:860px;margin:0 auto;padding:24px 16px 48px}h1{font-size:28px;marg
 .bar{display:flex;height:20px;border:1px solid #333}.bar i{display:block;background:#1f3a5f}.bar b{display:block;background:repeating-linear-gradient(45deg,#fff,#fff 3px,#999 3px,#999 4px)}
 .card{border:1px solid #999;padding:14px;margin:18px 0;break-inside:avoid}.card h3{margin:0 0 4px;font-size:19px}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}th,td{border:1px solid #bbb;padding:6px;text-align:left;vertical-align:top;min-width:92px}
-th{background:#f3f3f3}td b{display:block}.back{background:#fff3c4;border-left:4px solid #b7791f;padding:8px 12px;margin-top:10px}
+th{background:#f3f3f3}td b{display:block}.know{border:2px solid #1f3a5f;padding:12px 16px;margin:12px 0}.know ul{margin:8px 0;padding-left:20px}.know li{margin:4px 0}.back{background:#fff3c4;border-left:4px solid #b7791f;padding:8px 12px;margin-top:10px}
 .done{background:#e3ecf7}.not{background:#f1f1f1}.gap{color:#666;font-style:italic}summary{cursor:pointer;margin-top:10px;padding:6px 0}
 """
 
@@ -2485,13 +2485,24 @@ def build_student_view(opps, sessions, comps, students) -> str:
         rows.append({"st": st, "mine": mine, "s": s, "n": len(mine), "got": s["assist"], "gap": s["unable"],
                      "strong": strong, "back": returning_difficulties(opps, sessions, comps, st)})
     rows.sort(key=lambda r: (-r["got"], natural_key(r["st"])))
+    low, high = min(r["gap"] for r in rows), max(r["gap"] for r in rows)
+    if high == 0:
+        gap_text = "In these records, support could be judged every time, but this may not be true in every set of records."
+    elif low == high:
+        gap_text = f"In these records, support could not be judged {high} time{'s' if high != 1 else ''} for each student."
+    else:
+        gap_text = f"In these records, support could not be judged between {low} and {high} times for each student."
     out = [f"<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
            f"<title>QOD Student View</title><style>{STUDENT_VIEW_CSS}</style></head><body>"
            "<div class='private'>For planning by the teacher who knows these students. Before you share this page, check that it uses codes and not names.</div><main>"
            "<h1>QOD Student View</h1><p>One card for each student, starting with the student who received support most often.</p>"
            "<h2>Who received support most often?</h2>"
-           "<p class='muted'>Dark: support was recorded. Striped: it was not observed or could not be judged. A student with a long striped part may belong higher on the list. "
-           "Students with the same number share a place. The order shows support that was recorded. It does not show ability or effort, so do not use it for grading.</p>"]
+           "<div class='know'><strong>Please read this first.</strong> This order is a quick look and not a finding. It has gaps and limits:<ul>"
+           f"<li><strong>Students were not observed equally.</strong> {gap_text} A student's place may show how much was missed and not how much support the student received.</li>"
+           "<li><strong>More support does not mean lower ability or effort.</strong> It shows only what was recorded.</li>"
+           "<li><strong>The numbers are small.</strong> One more observation could change a student's place.</li></ul>"
+           "Use the order to decide whom to look at more closely. Do not use it to grade students or to report a ranking.</div>"
+           "<p class='muted'>Dark: support was recorded. Striped: it was not observed or could not be judged. Students with the same number share a place.</p>"]
     for r in rows:
         place = 1 + sum(1 for q in rows if q["got"] > r["got"])
         back = " &#8635;" if r["back"] else ""
