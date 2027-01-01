@@ -246,7 +246,7 @@ qod-kit/
   Project-Knowledge/          this guide, QOD_Project_Instructions_v3.md,
                               qod_report_questions_scenarios_v5.md, qod_paper_reporting_process_v3.md,
                               qod_issue_guide_v1.md
-  Thesis/                     Introduction/, Methodology/, Analysis/, Results/, Discussion/, Appendices/
+  Thesis/                     Introduction/, Methodology/, Results/, Analysis/, Results_and_Analysis_Merged/, Discussion/, Appendices/
 ```
 
 **In the repository (set up 2026-12-20).** The rules and background files are the core reference context, so they sit in [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge). The thesis drafts sit in [`Thesis/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis). The script writes each new output package next to itself, in [`2-Export-Data-and-Run/`](https://github.com/VernonMui/qod-kit/tree/main/2-Export-Data-and-Run); move it into [`3-Results/`](https://github.com/VernonMui/qod-kit/tree/main/3-Results). Folder names have no spaces so that they work in Git and in VS Code.

@@ -1,6 +1,6 @@
 # Discussion: draft (v5)
 
-**How to use this draft.** This is where interpretation lives. The Results chapter (the Results chapter draft) reports what was found; this chapter says what it may mean. Every interpretation carries "may" and a limit. It is written from the four-session data in the corrected export ([`QOD_S4_Airtable.csv`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/QOD_S4_Airtable.csv)). Rewrite each sentence in your own voice. Text in [brackets] is yours to supply. Citations are from your literature review and must be checked against the articles before you use them.
+**How to use this draft.** This is where interpretation lives. The Results chapter ([`QOD_Results_Chapter_APA_v1.md`](../Results/QOD_Results_Chapter_APA_v1.md)) reports what was found; this chapter says what it may mean. Every interpretation carries "may" and a limit. It is written from the four-session data in the corrected export ([`QOD_S4_Airtable.csv`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/QOD_S4_Airtable.csv)). Rewrite each sentence in your own voice. Text in [brackets] is yours to supply. Citations are from your literature review and must be checked against the articles before you use them.
 
 ## 5.1 Answering the research question
 
@@ -51,7 +51,7 @@ Opportunities with at least one NO entry numbered 8 of 27 in Session 1, 8 of 27 
 
 * One teacher-observer, recorded live, no second observer yet (planned on a subset).
 * Nine focal students in two classes; claims are about these components in these observations.
-* Uneven coverage across sessions and components (section 4.1), including three students not recorded in structured peer interaction in Session 4.
+* Uneven coverage across sessions and components (see the Results chapter), including three students not recorded in structured peer interaction in Session 4.
 * Whether a support level was 0 or NO depended on whether I could see whether that source helped. I made that judgment live, as the only observer.
 * Fourteen entries differ from what was first recorded: 11 were corrected to follow the six entry rules, 1 was corrected to match the paper sheet, and function letters were added to 2 after the sessions. One student's class was also corrected (the list, with old and new values and reasons, is in [`QOD_Entry_Change_Log_v1.md`](../../2-Export-Data-and-Run/QOD_Entry_Change_Log_v1.md)) [attach the log, with the reasons from the paper sheet, as an appendix if your program allows].
 * Function letters were marked without a limit and counted once each.

@@ -31,8 +31,8 @@ window.SITE = {
     "2-Export-Data-and-Run": ["QOD_S4_Airtable", "generate_qod_report", "QOD_Entry_Change_Log"],
     "Project-Knowledge": ["qod_working_reference_guide", "QOD_Project_Instructions", "Literature Review",
                           "qod_report_questions_scenarios", "qod_paper_reporting_process",
-                          "qod_issue_guide", "qod_evolution"],
-    "Thesis": ["Introduction/", "Methodology/", "Results/", "Analysis/", "Discussion/", "Appendices/"]
+                          "qod_issue_guide", "qod_how_to_analyze", "qod_evolution"],
+    "Thesis": ["Introduction/", "Methodology/", "Results/", "Analysis/", "Results_and_Analysis_Merged/", "Discussion/", "Appendices/"]
   },
 
   /* The recommended reading order inside each results package (from its Start Here page):
@@ -73,8 +73,12 @@ window.SITE = {
     "qod_report_questions_scenarios": "The standards for the questions the report asks.",
     "qod_paper_reporting_process": "How to make the same report by hand from the paper sheets.",
     "qod_evolution": "How QOD changed from October to December, with the noteworthy moments.",
-    "qod_results_chapter_draft": "Results chapter draft: what was found.",
-    "qod_analysis_chapter_draft": "Analysis chapter draft: reading the one-page class sheet.",
+    "QOD_Methodology_Chapter": "Methodology chapter: how the study was done.",
+    "QOD_Results_Chapter_APA": "Results chapter for the thesis: what was found, with APA tables and figures.",
+    "QOD_Analysis_Chapter_APA": "Analysis chapter for the thesis: the components, sessions, and students compared.",
+    "QOD_Results_and_Analysis_Merged_APA": "Results and Analysis in one chapter, for easier reading. The thesis uses the separate chapters.",
+    "QOD_Appendices": "Appendices A to N. Some pictures are kept in the thesis.",
+    "qod_how_to_analyze_class_sheet": "How to read the one-page class sheet and write about it, panel by panel.",
     "qod_discussion_draft": "Discussion chapter draft: what the findings may mean."
   },
 
@@ -102,14 +106,16 @@ window.SITE = {
     "Project-Knowledge/QOD_Project_Instructions_v3.md",
     "Project-Knowledge/qod_evolution_v1.md",
     "Project-Knowledge/qod_issue_guide_v1.md",
+    "Project-Knowledge/qod_how_to_analyze_class_sheet_v1.md",
     "Project-Knowledge/qod_paper_reporting_process_v3.md",
     "Project-Knowledge/qod_report_questions_scenarios_v5.md",
     "Project-Knowledge/qod_working_reference_guide_v13.md",
-    "Thesis/Analysis/qod_analysis_chapter_draft_v3.md",
-    "Thesis/Appendices/qod_appendices_draft_v1.md",
+    "Thesis/Analysis/QOD_Analysis_Chapter_APA_v1.md",
+    "Thesis/Appendices/QOD_Appendices_v2.md",
     "Thesis/Discussion/qod_discussion_draft_v5.md",
     "Thesis/Introduction/qod_introduction_draft_v1.md",
-    "Thesis/Methodology/qod_methodology_draft_v1.md",
-    "Thesis/Results/qod_results_chapter_draft_v6.md"
+    "Thesis/Methodology/QOD_Methodology_Chapter_v2.md",
+    "Thesis/Results/QOD_Results_Chapter_APA_v1.md",
+    "Thesis/Results_and_Analysis_Merged/QOD_Results_and_Analysis_Merged_APA_v1.md"
   ]
 };

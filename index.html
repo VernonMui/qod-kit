@@ -82,7 +82,7 @@
           // In Thesis, show the chapter subfolder as a small heading.
           var parts = p.split("/");
           if (parts.length > 2) {
-            var s = parts.slice(1, -1).join(" / ");
+            var s = parts.slice(1, -1).join(" / ").replace(/_/g, " ");
             if (s !== sub) { sub = s; card.appendChild(ul); ul = el("ul", "files"); card.appendChild(el("h3", null, s)); }
           }
           ul.appendChild(row(p));

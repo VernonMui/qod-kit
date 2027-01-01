@@ -37,12 +37,14 @@ qod-kit/
     qod_report_questions_scenarios_v5.md
     qod_paper_reporting_process_v3.md
     qod_issue_guide_v1.md
+    qod_how_to_analyze_class_sheet_v1.md
   Thesis/                                       (researcher only)
     Introduction/qod_introduction_draft_v1.md
-    Methodology/qod_methodology_draft_v1.md
-    Appendices/qod_appendices_draft_v1.md
-    Analysis/qod_analysis_chapter_draft_v3.md
-    Results/qod_results_chapter_draft_v6.md
+    Methodology/QOD_Methodology_Chapter_v2.md
+    Appendices/QOD_Appendices_v2.md
+    Analysis/QOD_Analysis_Chapter_APA_v1.md (and .docx)
+    Results/QOD_Results_Chapter_APA_v1.md (and .docx)
+    Results_and_Analysis_Merged/QOD_Results_and_Analysis_Merged_APA_v1.md (and .docx)
     Discussion/qod_discussion_draft_v5.md
 ```
 
@@ -65,12 +67,14 @@ qod-kit/
 | [`qod_report_questions_scenarios_v5.md`](../Project-Knowledge/qod_report_questions_scenarios_v5.md) | Rules for the report's questions | Shows what triggers each question and what is built | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_paper_reporting_process_v3.md`](../Project-Knowledge/qod_paper_reporting_process_v3.md) | By-hand counting | Checks the script's counts on a sample. Covers sections 1 to 6 only | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_issue_guide_v1.md`](../Project-Knowledge/qod_issue_guide_v1.md) | Classroom issues QOD can help a teacher notice, each in plain, advertisement, and academic wording | Helps you explain QOD to different readers; includes a teacher handout | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
+| [`qod_how_to_analyze_class_sheet_v1.md`](../Project-Knowledge/qod_how_to_analyze_class_sheet_v1.md) | How to read the one-page class sheet and write about it | A worked example, panel by panel | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_evolution_v1.md`](../Project-Knowledge/qod_evolution_v1.md) | How QOD changed from October to December, with the turning points and noteworthy moments | Shows how the study developed, and where each idea could go in the thesis | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_introduction_draft_v1.md`](../Thesis/Introduction/qod_introduction_draft_v1.md) | Introduction chapter | The Introduction text | [`Thesis/Introduction/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Introduction) |
-| [`qod_methodology_draft_v1.md`](../Thesis/Methodology/qod_methodology_draft_v1.md) | Methodology chapter | The Methodology text, with [brackets] where a fact is still needed | [`Thesis/Methodology/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Methodology) |
-| [`qod_appendices_draft_v1.md`](../Thesis/Appendices/qod_appendices_draft_v1.md) | List of appendices and the pages for the slides | Shows what each appendix holds and what is still needed | [`Thesis/Appendices/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Appendices) |
-| [`qod_analysis_chapter_draft_v3.md`](../Thesis/Analysis/qod_analysis_chapter_draft_v3.md) | Analysis chapter, about 8 pages | Panel-by-panel reading, graded claims, teacher next steps | [`Thesis/Analysis/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Analysis) |
-| [`qod_results_chapter_draft_v6.md`](../Thesis/Results/qod_results_chapter_draft_v6.md) | Findings only | The Results text | [`Thesis/Results/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Results) |
+| [`QOD_Methodology_Chapter_v2.md`](../Thesis/Methodology/QOD_Methodology_Chapter_v2.md) | Methodology chapter | The Methodology text. Consent details are in the thesis | [`Thesis/Methodology/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Methodology) |
+| [`QOD_Appendices_v2.md`](../Thesis/Appendices/QOD_Appendices_v2.md) | Appendices A to N | What each appendix shows. Some pictures are kept in the thesis | [`Thesis/Appendices/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Appendices) |
+| [`QOD_Analysis_Chapter_APA_v1.md`](../Thesis/Analysis/QOD_Analysis_Chapter_APA_v1.md) | Analysis chapter, with a Word version | Compares the components, sessions, and students, with APA tables and figures | [`Thesis/Analysis/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Analysis) |
+| [`QOD_Results_and_Analysis_Merged_APA_v1.md`](../Thesis/Results_and_Analysis_Merged/QOD_Results_and_Analysis_Merged_APA_v1.md) | Results and Analysis in one chapter, with a Word version | For easier reading. The thesis uses the separate chapters | [`Thesis/Results_and_Analysis_Merged/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Results_and_Analysis_Merged) |
+| [`QOD_Results_Chapter_APA_v1.md`](../Thesis/Results/QOD_Results_Chapter_APA_v1.md) | Results chapter, with a Word version | What was found, with APA tables and figures | [`Thesis/Results/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Results) |
 | [`qod_discussion_draft_v5.md`](../Thesis/Discussion/qod_discussion_draft_v5.md) | Interpretation | The Discussion text | [`Thesis/Discussion/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Discussion) |
 
 **Inside the Output Package.** Group A, results and visuals ([`1_Results_and_Visuals`](https://github.com/VernonMui/qod-kit/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/1_Results_and_Visuals)): the Teacher Report (`.md` and `.html`), the One-Page Class Sheet, the Student View (one card for each student), and the Question Explorer. Group B, how-to guides ([`2_How_To_Guides`](https://github.com/VernonMui/qod-kit/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/2_How_To_Guides)): the Analysis Guide and the Classroom Use Guide. Group C, backend and checks ([`3_Backend_and_Checks`](https://github.com/VernonMui/qod-kit/tree/main/3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/3_Backend_and_Checks)): the Data Sheet and the Data Checks. The Start Here page gives the purpose, use, and home of each.
