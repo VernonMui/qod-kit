@@ -31,7 +31,7 @@ window.SITE = {
     "2-Export-Data-and-Run": ["QOD_S4_Airtable", "generate_qod_report", "QOD_Entry_Change_Log"],
     "Project-Knowledge": ["qod_working_reference_guide", "QOD_Project_Instructions", "Literature Review",
                           "qod_report_questions_scenarios", "qod_paper_reporting_process",
-                          "qod_how_to_analyze", "qod_evolution"],
+                          "qod_how_to_analyze", "qod_how_to_write_discussion", "qod_evolution"],
     "Thesis": ["Introduction/", "Methodology/", "Results_Combined/", "Results/", "Analysis/", "Discussion/", "References/", "Appendices/"]
   },
 
@@ -70,7 +70,7 @@ window.SITE = {
     "QOD_Data_Sheet": "The full data table with student codes. Researcher only.",
     "qod_working_reference_guide": "All the rules, decisions, and writing principles in one place.",
     "QOD_Project_Instructions": "The short version of the rules, to paste into a Claude Project.",
-    "Literature Review": "The literature review.",
+    "Literature Review": "The literature review, ending with the layers diagram of QOD.",
     "qod_report_questions_scenarios": "The standards for the questions the report asks.",
     "qod_paper_reporting_process": "How to make the same report by hand from the paper sheets.",
     "qod_evolution": "How QOD changed from October to December, with the noteworthy moments.",
@@ -81,6 +81,7 @@ window.SITE = {
     "QOD_References": "The reference list for the whole thesis, in APA style.",
     "QOD_Appendices": "Appendices A to N. Some pictures are kept in the thesis.",
     "qod_how_to_analyze_class_sheet": "How to read the one-page class sheet and write about it, panel by panel.",
+    "qod_how_to_write_discussion": "How to write a Discussion: question, method, answer, and how to connect findings to the literature.",
     "qod_discussion_draft": "Discussion chapter draft: what the findings may mean."
   },
 
@@ -109,6 +110,7 @@ window.SITE = {
     "Project-Knowledge/QOD_Project_Instructions_v3.md",
     "Project-Knowledge/qod_evolution_v1.md",
     "Project-Knowledge/qod_how_to_analyze_class_sheet_v1.md",
+    "Project-Knowledge/qod_how_to_write_discussion_v1.md",
     "Project-Knowledge/qod_paper_reporting_process_v3.md",
     "Project-Knowledge/qod_report_questions_scenarios_v5.md",
     "Project-Knowledge/qod_working_reference_guide_v13.md",

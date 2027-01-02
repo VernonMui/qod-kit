@@ -23,25 +23,25 @@ I recorded initial performance in 94 of 108 opportunities. As shown in Table 3, 
 
 ## Initial Performance
 
-Figure 1 shows how students began each component before receiving any support. In individual response, they began with the correct action in 13 of 36 opportunities. In synthesis, they did so in 19 of the 34 recorded opportunities. In structured peer interaction, they did so in 11 of the 24 recorded opportunities. Nine opportunities across the three components began with an incorrect action or no action.
+Figure 2 shows how students began each component before receiving any support. In individual response, they began with the correct action in 13 of 36 opportunities. In synthesis, they did so in 19 of the 34 recorded opportunities. In structured peer interaction, they did so in 11 of the 24 recorded opportunities. Nine opportunities across the three components began with an incorrect action or no action.
 
-**Figure 1**
+**Figure 2**
 
 *Initial Performance in Each QOD Component*
 
-![Stacked bar chart. Individual response: 13 correct, 19 partial or unclear, 4 incorrect or no action. Synthesis: 19, 13, 2, and 2 not recorded. Structured peer interaction: 11, 10, 3, and 12 not recorded.](figures/Figure_1.png)
+![Stacked bar chart. Individual response: 13 correct, 19 partial or unclear, 4 incorrect or no action. Synthesis: 19, 13, 2, and 2 not recorded. Structured peer interaction: 11, 10, 3, and 12 not recorded.](figures/Figure_2.png)
 
 *Note.* Each component had 36 opportunities. Not Recorded means that I did not observe how the student began.
 
 ## Kinds of Difficulty
 
-I recorded 54 difficulty events: 23 in individual response, 15 in synthesis, and 16 in structured peer interaction. Of these events, 49 occurred when a student began below the correct action. Figure 2 shows the kinds of difficulty in each component. Possible misunderstanding was recorded with all nine students in individual response, and disengagement was recorded with seven. Difficulty with the procedure or sequence was recorded with all nine students in structured peer interaction. I did not record disengagement in structured peer interaction.
+I recorded 54 difficulty events: 23 in individual response, 15 in synthesis, and 16 in structured peer interaction. Of these events, 49 occurred when a student began below the correct action. Figure 3 shows the kinds of difficulty in each component. Possible misunderstanding was recorded with all nine students in individual response, and disengagement was recorded with seven. Difficulty with the procedure or sequence was recorded with all nine students in structured peer interaction. I did not record disengagement in structured peer interaction.
 
-**Figure 2**
+**Figure 3**
 
 *Kinds of Difficulty Recorded in Each QOD Component*
 
-![Bar chart of difficulty events in three panels, one for each component. Individual response: possible misunderstanding 14, procedure or sequence 8, disengagement 13, other or unclear 3. Synthesis: 6, 3, 4, 5. Structured peer interaction: 5, 14, 0, 1.](figures/Figure_2.png)
+![Bar chart of difficulty events in three panels, one for each component. Individual response: possible misunderstanding 14, procedure or sequence 8, disengagement 13, other or unclear 3. Synthesis: 6, 3, 4, 5. Structured peer interaction: 5, 14, 0, 1.](figures/Figure_3.png)
 
 *Note.* The pale bar behind each colored bar shows all of the difficulty events in that component. One event can include more than one kind of difficulty. Twelve opportunities in structured peer interaction were not recorded, so its counts may be too low.
 
@@ -65,13 +65,13 @@ In structured peer interaction, 11 of 13 teacher support events guided the stude
 
 ## Results by Session
 
-Figure 3 shows the difficulty events, teacher support, and peer support in each session, together with the opportunities that I could not observe or judge. I recorded 11, 12, 16, and 15 difficulty events in Sessions 1 to 4. Teacher support was recorded in five, six, 15, and 15 opportunities, and peer support in four, five, six, and three. All 13 events of extended teacher support, in which I repeated instructions or guided a student step by step, occurred in Sessions 3 and 4.
+Figure 4 shows the difficulty events, teacher support, and peer support in each session, together with the opportunities that I could not observe or judge. I recorded 11, 12, 16, and 15 difficulty events in Sessions 1 to 4. Teacher support was recorded in five, six, 15, and 15 opportunities, and peer support in four, five, six, and three. All 13 events of extended teacher support, in which I repeated instructions or guided a student step by step, occurred in Sessions 3 and 4.
 
-**Figure 3**
+**Figure 4**
 
 *Difficulty, Teacher Support, and Peer Support Across the Four Sessions*
 
-![Three bar charts by session. Difficulty recorded: 11, 12, 16, 15, with 6, 5, 0, and 3 more not observed. Teacher support: 5, 6, 15, 15, with 7, 6, 0, and 3 not observed. Peer support: 4, 5, 6, 3, with 8, 7, 0, and 3 not observed.](figures/Figure_3.png)
+![Three bar charts by session. Difficulty recorded: 11, 12, 16, 15, with 6, 5, 0, and 3 more not observed. Teacher support: 5, 6, 15, 15, with 7, 6, 0, and 3 not observed. Peer support: 4, 5, 6, 3, with 8, 7, 0, and 3 not observed.](figures/Figure_4.png)
 
 *Note.* Each session had 27 opportunities. The striped area shows the opportunities that I could not observe or judge. The top of each bar is the highest count that was possible.
 

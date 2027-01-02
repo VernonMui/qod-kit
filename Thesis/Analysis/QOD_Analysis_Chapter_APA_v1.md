@@ -32,7 +32,7 @@ I repeated the counts nine times, leaving out one student each time. Difficulty 
 
 ## Comparing the Four Sessions
 
-I compared the sessions by asking whether the amount of difficulty, the amount of support, and the kind of difficulty were similar or different from one session to the next. This comparison requires caution, because I observed more in some sessions than in others. I therefore describe a difference only when the unobserved opportunities could not account for it (see Figure 3 in the Results).
+I compared the sessions by asking whether the amount of difficulty, the amount of support, and the kind of difficulty were similar or different from one session to the next. This comparison requires caution, because I observed more in some sessions than in others. I therefore describe a difference only when the unobserved opportunities could not account for it (see Figure 4 in the Results).
 
 By this rule, two results remained similar. The amount of difficulty did not clearly change, because Sessions 1 and 2 could each have had as many as 17 difficulty events if every unobserved opportunity had included one. Peer support also did not clearly change.
 
@@ -42,13 +42,13 @@ Two results were different. First, teacher support increased from six opportunit
 
 The difficulty was spread across the group. All nine students had at least three difficulty events, and no student had more than eight. The main patterns therefore describe the group in this routine and not only a few of its members.
 
-I then compared each student with that student’s own earlier records. In some cases, a student completed the expected action after support, but the same kind of difficulty was recorded again in the same component in a later session. I refer to this as a returning difficulty. There were 23 cases in which support was followed by completion and I could observe the same student in the same component again. The difficulty returned in eight of these cases, which involved six of the nine students. Figure 4 compares the kinds of difficulty, and Table 7 lists the eight cases.
+I then compared each student with that student’s own earlier records. In some cases, a student completed the expected action after support, but the same kind of difficulty was recorded again in the same component in a later session. I refer to this as a returning difficulty. There were 23 cases in which support was followed by completion and I could observe the same student in the same component again. The difficulty returned in eight of these cases, which involved six of the nine students. Figure 5 compares the kinds of difficulty, and Table 7 lists the eight cases.
 
-**Figure 4**
+**Figure 5**
 
 *Difficulties That Returned and Did Not Return in a Later Session*
 
-![Stacked bar chart of 23 cases. Disengagement: 3 returned, 1 did not. Procedure or sequence: 3 returned, 5 did not. Possible misunderstanding: 2 returned, 7 did not. Other or unclear: 0 returned, 2 did not.](figures/Figure_4.png)
+![Stacked bar chart of 23 cases. Disengagement: 3 returned, 1 did not. Procedure or sequence: 3 returned, 5 did not. Possible misunderstanding: 2 returned, 7 did not. Other or unclear: 0 returned, 2 did not.](figures/Figure_5.png)
 
 *Note.* N = 23 cases in which support was followed by the expected action and the same student was observed in the same component again. The darker part of each bar shows the cases that returned.
 
