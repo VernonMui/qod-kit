@@ -57,7 +57,7 @@ Read the plain version first, then say it back in your own words. The numbers co
 
 **Academic.** Among more than 46,000 children in England, more inattentive behavior in the first year of school was associated with lower attainment in English and mathematics at age 11, even when the inattention was mild (Merrell et al., 2017).
 
-**What QOD shows.** Where children stopped or never started: 13 of 23 difficulties in individual response, 4 of 15 in synthesis, and 0 of 16 in partner talk, which was observed less completely. QOD does not measure attention or interest, and it diagnoses nothing.
+**What QOD shows.** Where children stopped or never started: 13 of 23 difficulties in individual response, 4 of 15 in synthesis, and 0 of 16 in structured peer interaction, which was observed less completely. QOD does not measure attention or interest, and it diagnoses nothing.
 
 ### 4. Lost instructions
 
@@ -67,7 +67,7 @@ Read the plain version first, then say it back in your own words. The numbers co
 
 **Academic.** Verbal working memory is closely linked to children’s ability to follow spoken instructions (Jaroslawska et al., 2016), so a student who appears careless may have lost track of the steps.
 
-**What QOD shows.** Where the order broke down. Following the order of steps was involved in 14 of 16 difficulties in partner talk. QOD cannot show whether memory, language, or something else was the reason.
+**What QOD shows.** Where the order broke down. Following the order of steps was involved in 14 of 16 difficulties in structured peer interaction. QOD cannot show whether memory, language, or something else was the reason.
 
 ### 5. Groups that aren’t groups
 
