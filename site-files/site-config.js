@@ -32,7 +32,7 @@ window.SITE = {
     "Project-Knowledge": ["qod_working_reference_guide", "QOD_Project_Instructions", "Literature Review",
                           "qod_report_questions_scenarios", "qod_paper_reporting_process",
                           "qod_how_to_analyze", "qod_evolution"],
-    "Thesis": ["Introduction/", "Methodology/", "Results_Combined/", "Results/", "Analysis/", "Discussion/", "Appendices/"]
+    "Thesis": ["Introduction/", "Methodology/", "Results_Combined/", "Results/", "Analysis/", "Discussion/", "References/", "Appendices/"]
   },
 
   /* The recommended reading order inside each results package (from its Start Here page):
@@ -78,6 +78,7 @@ window.SITE = {
     "QOD_Results_Chapter_APA": "Separate version, part 1: the results only. Use it if the program asks for two chapters.",
     "QOD_Analysis_Chapter_APA": "Separate version, part 2: the analysis only. Use it if the program asks for two chapters.",
     "QOD_Results_Combined_APA": "The Results chapter: results and analysis together, with classroom examples and color graphs.",
+    "QOD_References": "The reference list for the whole thesis, in APA style.",
     "QOD_Appendices": "Appendices A to N. Some pictures are kept in the thesis.",
     "qod_how_to_analyze_class_sheet": "How to read the one-page class sheet and write about it, panel by panel.",
     "qod_discussion_draft": "Discussion chapter draft: what the findings may mean."
@@ -116,6 +117,7 @@ window.SITE = {
     "Thesis/Discussion/qod_discussion_draft_v5.md",
     "Thesis/Introduction/qod_introduction_draft_v1.md",
     "Thesis/Methodology/QOD_Methodology_Chapter_v2.md",
+    "Thesis/References/QOD_References_v1.md",
     "Thesis/Results/QOD_Results_Chapter_APA_v1.md",
     "Thesis/Results_Combined/QOD_Results_Combined_APA_v2.md"
   ]

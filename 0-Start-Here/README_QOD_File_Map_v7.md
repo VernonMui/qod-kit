@@ -41,6 +41,7 @@ qod-kit/
   Thesis/                                       (researcher only)
     Introduction/qod_introduction_draft_v1.md
     Methodology/QOD_Methodology_Chapter_v2.md
+    References/QOD_References_v1.md
     Appendices/QOD_Appendices_v2.md
     Analysis/QOD_Analysis_Chapter_APA_v1.md (and .docx)
     Results/QOD_Results_Chapter_APA_v1.md (and .docx)
@@ -71,6 +72,7 @@ qod-kit/
 | [`qod_evolution_v1.md`](../Project-Knowledge/qod_evolution_v1.md) | How QOD changed from October to December, with the turning points and noteworthy moments | Shows how the study developed, and where each idea could go in the thesis | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_introduction_draft_v1.md`](../Thesis/Introduction/qod_introduction_draft_v1.md) | Introduction chapter | The Introduction text | [`Thesis/Introduction/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Introduction) |
 | [`QOD_Methodology_Chapter_v2.md`](../Thesis/Methodology/QOD_Methodology_Chapter_v2.md) | Methodology chapter | The Methodology text. Consent details are in the thesis | [`Thesis/Methodology/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Methodology) |
+| [`QOD_References_v1.md`](../Thesis/References/QOD_References_v1.md) | Reference list for the whole thesis | Every source cited in the chapters, in APA style | [`Thesis/References/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/References) |
 | [`QOD_Appendices_v2.md`](../Thesis/Appendices/QOD_Appendices_v2.md) | Appendices A to N | What each appendix shows. Some pictures are kept in the thesis | [`Thesis/Appendices/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Appendices) |
 | [`QOD_Analysis_Chapter_APA_v1.md`](../Thesis/Analysis/QOD_Analysis_Chapter_APA_v1.md) | Separate version, part 2: the analysis only, with a Word version | Compares the components, sessions, and students, with APA tables and figures | [`Thesis/Analysis/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Analysis) |
 | [`QOD_Results_Combined_APA_v2.md`](../Thesis/Results_Combined/QOD_Results_Combined_APA_v2.md) | The Results chapter: results and analysis together, with a Word version | Classroom examples and color graphs in one place | [`Thesis/Results_Combined/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Results_Combined) |
