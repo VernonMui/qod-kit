@@ -163,5 +163,6 @@ The folders follow the order of the work:
 | [`1-Enter-Data-in-Airtable`](https://github.com/VernonMui/qod-kit/tree/main/1-Enter-Data-in-Airtable) | Build the Airtable and learn the entry rules (build guide and design spec). |
 | [`2-Export-Data-and-Run`](https://github.com/VernonMui/qod-kit/tree/main/2-Export-Data-and-Run) | Save the exported CSV and run the script. |
 | [`3-Results`](https://github.com/VernonMui/qod-kit/tree/main/3-Results) | Move the package the script made here, then open it. |
-| [`Project-Knowledge`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) | Researcher only: the rules, decisions, and by-hand checks. |
+| [`4-How-To-Guides`](https://github.com/VernonMui/qod-kit/tree/main/4-How-To-Guides) | Learn to read the numbers, decide what they may mean, and write about them. |
+| [`Project-Knowledge`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) | For AI: the rules and decisions behind QOD. |
 | [`Thesis`](https://github.com/VernonMui/qod-kit/tree/main/Thesis) | Researcher only: the Analysis, Results, and Discussion drafts. |

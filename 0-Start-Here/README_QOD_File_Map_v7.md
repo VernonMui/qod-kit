@@ -7,7 +7,7 @@ The **QOD System Package** is the whole kit. It has four parts:
 1. **The routine and the sheet:** the three components (Individual response, Synthesis, Structured peer interaction) and the paper observation sheet (instrument v4).
 2. **The data entry:** the Airtable ([`qod_airtable_build_guide_v8.md`](../1-Enter-Data-in-Airtable/qod_airtable_build_guide_v8.md)) and the entry rules ([`qod_report_design_spec_v15.md`](../1-Enter-Data-in-Airtable/qod_report_design_spec_v15.md), section 3).
 3. **The report engine:** the script ([`generate_qod_report_v9.py`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py)), the exported CSV, and the Output Package.
-4. **The rules and writing:** the reference guide, the question rules, the by-hand process, and the thesis drafts.
+4. **The rules and writing:** the reference guide, the question rules, the how-to guides, and the thesis drafts.
 
 The **Output Package** is only the folder the script writes for one run, named after the CSV.
 
@@ -32,14 +32,15 @@ qod-kit/
       1_Results_and_Visuals/                    (pick what you need)
       2_How_To_Guides/
       3_Backend_and_Checks/                     (good to have; has student codes)
-  Project-Knowledge/                            (researcher only: rules and background)
+  4-How-To-Guides/                              (for you: beginner guides for the analysis and the writing)
+    qod_how_to_analyze_class_sheet_v1.md
+    qod_how_to_interpret_abc_lens_v1.md
+    qod_how_to_write_discussion_v1.md
+    qod_how_to_count_by_hand_v3.md
+  Project-Knowledge/                            (for AI: rules and background)
     qod_working_reference_guide_v13.md
     QOD_Project_Instructions_v3.md
     qod_report_questions_scenarios_v5.md
-    qod_paper_reporting_process_v3.md
-    qod_how_to_analyze_class_sheet_v1.md
-    qod_how_to_analyze_abc_lens_v1.md
-    qod_how_to_write_discussion_v1.md
   Thesis/                                       (researcher only)
     Introduction/qod_introduction_draft_v1.md
     Methodology/QOD_Methodology_Chapter_v2.md
@@ -51,7 +52,7 @@ qod-kit/
     Discussion/qod_discussion_draft_v5.md
 ```
 
-**The workflow, in four steps.** (1) Enter your observations in Airtable using the entry rules (folder 1). (2) Export the table as a CSV and save it next to the script (folder 2). (3) Run the script (folder 2). The script writes its package next to itself, in folder 2; move that package into folder 3. (4) Open [`00_START_HERE_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/00_START_HERE_v9.html) in the package (folder 3). [`Project-Knowledge`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) and [`Thesis`](https://github.com/VernonMui/qod-kit/tree/main/Thesis) are for the researcher.
+**The workflow, in four steps.** (1) Enter your observations in Airtable using the entry rules (folder 1). (2) Export the table as a CSV and save it next to the script (folder 2). (3) Run the script (folder 2). The script writes its package next to itself, in folder 2; move that package into folder 3. (4) Open [`00_START_HERE_v9.html`](../3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/00_START_HERE_v9.html) in the package (folder 3). The beginner guides for analysis and writing are in [`4-How-To-Guides`](https://github.com/VernonMui/qod-kit/tree/main/4-How-To-Guides). [`Project-Knowledge`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) and [`Thesis`](https://github.com/VernonMui/qod-kit/tree/main/Thesis) are for the researcher.
 
 ## Every file: purpose, how it helps, where it serves
 
@@ -69,10 +70,10 @@ qod-kit/
 | [`qod_working_reference_guide_v13.md`](../Project-Knowledge/qod_working_reference_guide_v13.md) | Rules, decisions, writing principles, talking rules, repository rules, folder structure, and the file list for a new chat | Brings a new chat or reader up to date | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) (researcher only) |
 | [`QOD_Project_Instructions_v3.md`](../Project-Knowledge/QOD_Project_Instructions_v3.md) | Short rules to paste into the Claude Project's Instructions field | Makes every chat in the project start with the talking and repository rules | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_report_questions_scenarios_v5.md`](../Project-Knowledge/qod_report_questions_scenarios_v5.md) | Rules for the report's questions | Shows what triggers each question and what is built | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
-| [`qod_paper_reporting_process_v3.md`](../Project-Knowledge/qod_paper_reporting_process_v3.md) | By-hand counting | Checks the script's counts on a sample. Covers sections 1 to 6 only | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
-| [`qod_how_to_analyze_class_sheet_v1.md`](../Project-Knowledge/qod_how_to_analyze_class_sheet_v1.md) | How to read the one-page class sheet and write about it | A worked example, panel by panel | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
-| [`qod_how_to_analyze_abc_lens_v1.md`](../Project-Knowledge/qod_how_to_analyze_abc_lens_v1.md) | The A-B-C lens for analysis | Turns a number into what students may have needed and what a teacher could do | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
-| [`qod_how_to_write_discussion_v1.md`](../Project-Knowledge/qod_how_to_write_discussion_v1.md) | How to write a Discussion section | Explains question, method, answer, and how to connect each finding to the literature | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
+| [`qod_how_to_count_by_hand_v3.md`](../4-How-To-Guides/qod_how_to_count_by_hand_v3.md) | By-hand counting | Checks the script's counts on a sample. Covers sections 1 to 6 only | [`4-How-To-Guides/`](https://github.com/VernonMui/qod-kit/tree/main/4-How-To-Guides) |
+| [`qod_how_to_analyze_class_sheet_v1.md`](../4-How-To-Guides/qod_how_to_analyze_class_sheet_v1.md) | How to read the one-page class sheet and write about it | A worked example, panel by panel | [`4-How-To-Guides/`](https://github.com/VernonMui/qod-kit/tree/main/4-How-To-Guides) |
+| [`qod_how_to_interpret_abc_lens_v1.md`](../4-How-To-Guides/qod_how_to_interpret_abc_lens_v1.md) | The A-B-C lens for interpretation | Turns a number into what students may have needed and what a teacher could do | [`4-How-To-Guides/`](https://github.com/VernonMui/qod-kit/tree/main/4-How-To-Guides) |
+| [`qod_how_to_write_discussion_v1.md`](../4-How-To-Guides/qod_how_to_write_discussion_v1.md) | How to write a Discussion section | Explains question, method, answer, and how to connect each finding to the literature | [`4-How-To-Guides/`](https://github.com/VernonMui/qod-kit/tree/main/4-How-To-Guides) |
 | [`qod_evolution_v1.md`](../Project-Knowledge/qod_evolution_v1.md) | How QOD changed from October to December, with the turning points and noteworthy moments | Shows how the study developed, and where each idea could go in the thesis | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_introduction_draft_v1.md`](../Thesis/Introduction/qod_introduction_draft_v1.md) | Introduction chapter | The Introduction text | [`Thesis/Introduction/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Introduction) |
 | [`QOD_Methodology_Chapter_v2.md`](../Thesis/Methodology/QOD_Methodology_Chapter_v2.md) | Methodology chapter | The Methodology text. Consent details are in the thesis | [`Thesis/Methodology/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Methodology) |
@@ -89,7 +90,7 @@ qod-kit/
 
 * **Always:** [`qod_working_reference_guide_v13.md`](../Project-Knowledge/qod_working_reference_guide_v13.md), [`qod_report_design_spec_v15.md`](../1-Enter-Data-in-Airtable/qod_report_design_spec_v15.md), [`qod_airtable_build_guide_v8.md`](../1-Enter-Data-in-Airtable/qod_airtable_build_guide_v8.md), this README, [`generate_qod_report_v9.py`](https://github.com/VernonMui/qod-kit/blob/main/2-Export-Data-and-Run/generate_qod_report_v9.py), and the latest CSV. The reference guide carries the talking rules (section 14) and the repository rules (section 15).
 * **When you run QOD:** [`QOD_Step_By_Step_v5.md`](QOD_Step_By_Step_v5.md).
-* **When you work on question wording or check counts by hand:** [`qod_report_questions_scenarios_v5.md`](../Project-Knowledge/qod_report_questions_scenarios_v5.md) and [`qod_paper_reporting_process_v3.md`](../Project-Knowledge/qod_paper_reporting_process_v3.md).
+* **When you work on question wording or check counts by hand:** [`qod_report_questions_scenarios_v5.md`](../Project-Knowledge/qod_report_questions_scenarios_v5.md) and [`qod_how_to_count_by_hand_v3.md`](../4-How-To-Guides/qod_how_to_count_by_hand_v3.md).
 * **When you write chapters:** the three drafts in [`Thesis`](https://github.com/VernonMui/qod-kit/tree/main/Thesis), [`QOD_Entry_Change_Log_v1.md`](../2-Export-Data-and-Run/QOD_Entry_Change_Log_v1.md), and the literature review.
 * **Not needed:** the Output Package (the script rebuilds it from the CSV).
 * **Also:** paste [`QOD_Project_Instructions_v3.md`](../Project-Knowledge/QOD_Project_Instructions_v3.md) into the Project's Instructions field, so the rules apply to every chat without anyone attaching them. The field was empty when last checked.

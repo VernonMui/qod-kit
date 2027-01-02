@@ -1,4 +1,4 @@
-# QOD Paper Reporting Process, by hand (v3)
+# How to count by hand (QOD paper reporting process, v3)
 
 Turns filled v4 observation sheets into the same report the Python script writes, by hand. Use it to check the script's counts or when no software is available. Work on **one component at a time**. Use student codes only (S01, S02...), never names, and include only students whose consent is confirmed. Do all of it from the sheets, then compare with `QOD_Teacher_Report.md`.
 

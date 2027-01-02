@@ -10,8 +10,9 @@ This holds the QOD kit: how to record classroom observations in Airtable, turn t
 2. **1-Enter-Data-in-Airtable:** build the Airtable table and learn the rules for filling it in.
 3. **2-Export-Data-and-Run:** save your Airtable export (the CSV file) here and run the results program.
 4. **3-Results:** move the new results folder here from folder 2, then open its [`00_START_HERE`](3-Results/QOD_Output_Package_v9_QOD_S4_Airtable/00_START_HERE_v9.html) page.
+5. **4-How-To-Guides:** short beginner guides for reading the numbers, deciding what they may mean, and writing the Discussion.
 
 **For the researcher:**
 
-* **Project-Knowledge:** the rules, decisions, and background that every piece of work follows.
+* **Project-Knowledge:** the rules, decisions, and background that AI follows when it works on QOD.
 * **Thesis:** the Introduction, Methodology, Results, Analysis, and Discussion chapter drafts, and the appendices.

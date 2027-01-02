@@ -209,7 +209,7 @@ Put this section in front of a new chat. A short copy is in [`QOD_Project_Instru
 **New rules (add below this line)**
 
 13. Use everyday words for actions. Say "delete", not "clear out" or "clear"; say "open", not "pull up"; say "change", not "modify". If a word could be read two ways, use the plainer one.
-14. Before showing numbers, say which question they answer and why it matters. Then give what was recorded, what students may have needed, and what a teacher could do. See [the A-B-C lens](qod_how_to_analyze_abc_lens_v1.md).
+14. Before showing numbers, say which question they answer and why it matters. Then give what was recorded, what students may have needed, and what a teacher could do. See [the A-B-C lens](../4-How-To-Guides/qod_how_to_interpret_abc_lens_v1.md).
 15. Use my terms exactly: individual response, synthesis, and structured peer interaction. Say "support", not "help" or "assistance".
 16. Read [`Literature Review.md`](Literature%20Review.md) before writing or changing anything for QOD. It is the anchor for the ideas and the academic voice. Say in one line which files in this folder were used.
 
@@ -246,8 +246,9 @@ qod-kit/
   1-Enter-Data-in-Airtable/   qod_airtable_build_guide_v8.md, qod_report_design_spec_v15.md
   2-Export-Data-and-Run/      generate_qod_report_v9.py, QOD_S4_Airtable.csv, QOD_Entry_Change_Log_v1.md
   3-Results/                  QOD_Output_Package_v9_QOD_S4_Airtable/ (moved here from folder 2 after each run)
+  4-How-To-Guides/            beginner guides for the user: analyze the class sheet, interpret, write the Discussion, count by hand
   Project-Knowledge/          this guide, QOD_Project_Instructions_v3.md,
-                              qod_report_questions_scenarios_v5.md, qod_paper_reporting_process_v3.md
+                              qod_report_questions_scenarios_v5.md
   Thesis/                     Introduction/, Methodology/, Results/, Analysis/, Results_Combined/, Discussion/, References/, Appendices/
 ```
 
@@ -257,6 +258,6 @@ qod-kit/
 
 * **Always:** this guide (v13), the design spec (v15), the Airtable build guide (v8), the README (v7), the script (v9), and the latest CSV. The guide carries the talking rules (section 14), so the chat starts with them.
 * **When you run QOD:** [`QOD_Step_By_Step_v5.md`](../0-Start-Here/QOD_Step_By_Step_v5.md).
-* **When you work on the question wording or check counts by hand:** [`qod_report_questions_scenarios_v5.md`](qod_report_questions_scenarios_v5.md) and [`qod_paper_reporting_process_v3.md`](qod_paper_reporting_process_v3.md).
+* **When you work on the question wording or check counts by hand:** [`qod_report_questions_scenarios_v5.md`](qod_report_questions_scenarios_v5.md) and [`qod_how_to_count_by_hand_v3.md`](../4-How-To-Guides/qod_how_to_count_by_hand_v3.md).
 * **When you write chapters:** the thesis drafts in [`Thesis`](https://github.com/VernonMui/qod-kit/tree/main/Thesis) (Analysis v3, Results v6, Discussion v5), [`QOD_Entry_Change_Log_v1.md`](../2-Export-Data-and-Run/QOD_Entry_Change_Log_v1.md) for the Methods, and the literature review.
 * **Not needed:** the Output Package (the script rebuilds it from the CSV), and any retired version.
