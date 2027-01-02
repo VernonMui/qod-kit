@@ -31,7 +31,7 @@ window.SITE = {
     "2-Export-Data-and-Run": ["QOD_S4_Airtable", "generate_qod_report", "QOD_Entry_Change_Log"],
     "Project-Knowledge": ["qod_working_reference_guide", "QOD_Project_Instructions", "Literature Review",
                           "qod_report_questions_scenarios", "qod_paper_reporting_process",
-                          "qod_how_to_analyze", "qod_how_to_write_discussion", "qod_evolution"],
+                          "qod_how_to_analyze_class_sheet", "qod_how_to_analyze_abc_lens", "qod_how_to_write_discussion", "qod_evolution"],
     "Thesis": ["Introduction/", "Methodology/", "Results_Combined/", "Results/", "Analysis/", "Discussion/", "References/", "Appendices/"]
   },
 
@@ -81,6 +81,7 @@ window.SITE = {
     "QOD_References": "The reference list for the whole thesis, in APA style.",
     "QOD_Appendices": "Appendices A to N. Some pictures are kept in the thesis.",
     "qod_how_to_analyze_class_sheet": "How to read the one-page class sheet and write about it, panel by panel.",
+    "qod_how_to_analyze_abc_lens": "How to turn a number into a point: what I saw, what students may have needed, what a teacher could do.",
     "qod_how_to_write_discussion": "How to write a Discussion: question, method, answer, and how to connect findings to the literature.",
     "qod_discussion_draft": "Discussion chapter draft: what the findings may mean."
   },
@@ -110,6 +111,7 @@ window.SITE = {
     "Project-Knowledge/QOD_Project_Instructions_v3.md",
     "Project-Knowledge/qod_evolution_v1.md",
     "Project-Knowledge/qod_how_to_analyze_class_sheet_v1.md",
+    "Project-Knowledge/qod_how_to_analyze_abc_lens_v1.md",
     "Project-Knowledge/qod_how_to_write_discussion_v1.md",
     "Project-Knowledge/qod_paper_reporting_process_v3.md",
     "Project-Knowledge/qod_report_questions_scenarios_v5.md",

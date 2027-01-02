@@ -64,4 +64,4 @@ One finding can do two of these. For example, it can agree with a study and also
 
 **See it in practice:** section 5.2 of the [Discussion draft](../Thesis/Discussion/qod_discussion_draft_v5.md) follows this guide.
 
-**Next to this guide:** [How to analyze the one-page class sheet](qod_how_to_analyze_class_sheet_v1.md) shows how to get from the sheet to your Results.
+**Before this guide:** [How to analyze the one-page class sheet](qod_how_to_analyze_class_sheet_v1.md) shows how to find the numbers, and [the A-B-C lens](qod_how_to_analyze_abc_lens_v1.md) shows how to decide what they may mean.

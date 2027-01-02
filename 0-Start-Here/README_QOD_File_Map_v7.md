@@ -38,6 +38,7 @@ qod-kit/
     qod_report_questions_scenarios_v5.md
     qod_paper_reporting_process_v3.md
     qod_how_to_analyze_class_sheet_v1.md
+    qod_how_to_analyze_abc_lens_v1.md
     qod_how_to_write_discussion_v1.md
   Thesis/                                       (researcher only)
     Introduction/qod_introduction_draft_v1.md
@@ -70,6 +71,7 @@ qod-kit/
 | [`qod_report_questions_scenarios_v5.md`](../Project-Knowledge/qod_report_questions_scenarios_v5.md) | Rules for the report's questions | Shows what triggers each question and what is built | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_paper_reporting_process_v3.md`](../Project-Knowledge/qod_paper_reporting_process_v3.md) | By-hand counting | Checks the script's counts on a sample. Covers sections 1 to 6 only | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_how_to_analyze_class_sheet_v1.md`](../Project-Knowledge/qod_how_to_analyze_class_sheet_v1.md) | How to read the one-page class sheet and write about it | A worked example, panel by panel | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
+| [`qod_how_to_analyze_abc_lens_v1.md`](../Project-Knowledge/qod_how_to_analyze_abc_lens_v1.md) | The A-B-C lens for analysis | Turns a number into what students may have needed and what a teacher could do | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_how_to_write_discussion_v1.md`](../Project-Knowledge/qod_how_to_write_discussion_v1.md) | How to write a Discussion section | Explains question, method, answer, and how to connect each finding to the literature | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_evolution_v1.md`](../Project-Knowledge/qod_evolution_v1.md) | How QOD changed from October to December, with the turning points and noteworthy moments | Shows how the study developed, and where each idea could go in the thesis | [`Project-Knowledge/`](https://github.com/VernonMui/qod-kit/tree/main/Project-Knowledge) |
 | [`qod_introduction_draft_v1.md`](../Thesis/Introduction/qod_introduction_draft_v1.md) | Introduction chapter | The Introduction text | [`Thesis/Introduction/`](https://github.com/VernonMui/qod-kit/tree/main/Thesis/Introduction) |

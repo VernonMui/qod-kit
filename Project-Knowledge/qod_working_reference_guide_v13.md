@@ -209,7 +209,7 @@ Put this section in front of a new chat. A short copy is in [`QOD_Project_Instru
 **New rules (add below this line)**
 
 13. Use everyday words for actions. Say "delete", not "clear out" or "clear"; say "open", not "pull up"; say "change", not "modify". If a word could be read two ways, use the plainer one.
-14. Before showing numbers, say which question they answer and why it matters. Then give what was recorded, what it suggests students needed, and what a teacher could do.
+14. Before showing numbers, say which question they answer and why it matters. Then give what was recorded, what students may have needed, and what a teacher could do. See [the A-B-C lens](qod_how_to_analyze_abc_lens_v1.md).
 15. Use my terms exactly: individual response, synthesis, and structured peer interaction. Say "support", not "help" or "assistance".
 16. Read [`Literature Review.md`](Literature%20Review.md) before writing or changing anything for QOD. It is the anchor for the ideas and the academic voice. Say in one line which files in this folder were used.
 
